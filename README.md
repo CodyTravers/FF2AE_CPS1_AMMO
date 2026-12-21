@@ -15,6 +15,44 @@ own `megaman.zip`), on your own computer, at build time. The
 repository and its Docker image hold only the game's source code, the conversion tools and a standard Linux
 toolchain.
 
+## Quick start: make the ROMs from the release
+
+You need an Intel or AMD PC with Windows 10/11 or Linux, Docker (on Windows: [Docker Desktop](https://www.docker.com/products/docker-desktop/), started), and your own **Final Fight 2 (USA)** Super NES ROM.
+
+1. Make a folder named `ff2ae`, and inside it a folder named `in`. Put your ROM in `in` and name it `ff2.sfc`.
+   For MAME, also put your own `megaman.zip` in `in` (see "MAME and the PLD files").
+2. Download [`ff2ae-builder.tar.gz`](https://github.com/CodyTravers/FF2AE_CPS1_AMMO/releases/download/v1.0/ff2ae-builder.tar.gz)
+   from the [v1.0 release](https://github.com/CodyTravers/FF2AE_CPS1_AMMO/releases/tag/v1.0) into the `ff2ae` folder.
+3. Open a terminal in the `ff2ae` folder (Windows: PowerShell) and load the builder. You only do this once:
+
+   ```
+   docker load -i ff2ae-builder.tar.gz
+   ```
+
+4. Make the ROMs.
+
+   Windows (PowerShell):
+
+   ```
+   mkdir out
+   docker run --rm -v "${PWD}\in:/in:ro" -v "${PWD}\out:/out" ff2ae-builder
+   ```
+
+   Linux:
+
+   ```
+   mkdir -p out
+   docker run --rm --user "$(id -u):$(id -g)" -v "$PWD/in:/in:ro" -v "$PWD/out:/out" ff2ae-builder
+   ```
+
+   It takes about 15 minutes. The last line should read `RESULT: every file matches the official build`.
+5. The ROMs are in `out`, one folder per system: `MiSTer`, `Darksoft`, `MAME` and `HBMAME`. See "What comes out"
+   for where each one goes. MiSTer, Darksoft and MAME work as they are. HBMAME needs a build that has the `ff2ae`
+   game added: standard HBMAME does not include it, and the source patch for it is `src/tools/hbmame/ff2ae_entry.patch`.
+
+Podman, Fedora and other SELinux systems, and building the image yourself instead of downloading it, are covered in
+"Steps" below.
+
 ## About this port
 
 Final Fight 2 Arcade Edition brings Capcom's 1993 Super NES game Final Fight 2 to the CPS-1 arcade board, the hardware the original Final Fight ran on.
