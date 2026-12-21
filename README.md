@@ -222,6 +222,27 @@ Everything is written to `out/`:
 On every target the game starts as a 2-player cabinet. For 3 players, set DIP switch C5 On ("Players: 3" in HBMAME's
 and MiSTer's DIP menus), or under MAME start it with the environment variable `FF2AE_PLAYERS=3`.
 
+## Continues and the three endings
+
+**Continuing.** When the last player still in play loses their last life, to the enemies or to the clock, the
+CONTINUE countdown starts at once (10 down to 0). Press Start, or button 1 or 2, with a credit in the machine (or with
+free play on) to continue, then choose a fighter in the PLAYER SELECT countdown. Every player who continues drops
+back in where the players fell, with the enemies, the clock and the screen as they were (after a time-out the clock
+starts again at 99). A player who runs out of lives while the others are still playing can continue from their own
+panel and drop straight back in. DIP switch C7 turns continues off; with A7 On a start costs 2 credits and a continue 1.
+
+**The endings.** On the Super NES the ending depends on the difficulty mode. In this arcade edition it depends on
+how many continues were used in the whole game, all players added together:
+
+| Continues used | Ending |
+| --- | --- |
+| none | the full ending: Maki's letter, Guy on the ship and THANK YOU FOR PLAYING |
+| one | the middle ending |
+| two or more | the short ending |
+
+With one or more continues, the last screen reads TRY WITH FEWER CONTINUES! in place of the Super NES's CHALLENGE
+THE OTHER MODE!.
+
 ## DIP switches
 
 Every switch Off is the factory setting. These are the game's own names: HBMAME and MiSTer's DIP menu show them,
