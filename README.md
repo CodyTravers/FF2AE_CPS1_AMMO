@@ -7,6 +7,10 @@ three players at once, and its music and sound on the board's own YM2151 and OKI
 Mega Man: The Power Battle's ROM layout (B-board RCM63B, CPS-B-21, 68000 at 12 MHz), so it plays on a real board, on
 MAME and HBMAME, on MiSTer (JTCPS1 core) and on Darksoft's CPS-1 Multi.
 
+As far as we know, this is the first time a home-console game has been brought to the CPS-1 as a complete arcade
+game: coin-op play from attract mode to ending, up to three players at once, and its own music and sound on the
+board's own sound chips.
+
 This repository builds the game's ROM files from **your own copy of the Super NES game**.
 
 **It contains no Capcom copyrighted material, and it can be freely distributed.** Every Capcom graphic, sound and
