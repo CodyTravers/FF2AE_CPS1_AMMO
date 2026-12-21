@@ -1,5 +1,10 @@
 # Final Fight 2 Arcade Edition: ROM builder
 
+[![Final Fight 2 Arcade Edition V1.0: a 3-player run on MiSTer (JTCPS1)](https://img.youtube.com/vi/qDyi2uDTB10/maxresdefault.jpg)](https://www.youtube.com/watch?v=qDyi2uDTB10)
+
+**[Watch on YouTube](https://www.youtube.com/watch?v=qDyi2uDTB10):** the 1.0 release on MiSTer's JTCPS1 core, three
+players at once, from power-on and attract mode into the game.
+
 Final Fight 2 Arcade Edition (FF2AE) is Capcom's 1993 Super NES game Final Fight 2, ported by AMMO to a real
 Capcom CPS-1 arcade board: the same hardware as Final Fight, Street Fighter II and Mega Man: The Power Battle. The game
 was rebuilt from the ground up as a coin-op game: a new engine in C on the board's 68000, attract mode to ending, up to
