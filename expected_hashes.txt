@@ -1,0 +1,18 @@
+# SHA-256 of every output of build.sh for FF2AE b80dabd (src/SOURCE_COMMIT), the user's ROM = FF2 (USA) CRC32 8c37ff55,
+# with megaman.zip's PLDs (a native reference run). #noplds: the MAME set written without the PLDs.
+6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b  Darksoft/games/ff2ae/config
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Darksoft/games/ff2ae/dash
+802ef7db01bbb818f15153b3c0a94b5cf04667714bbf1314f5a604ef552c9677  Darksoft/games/ff2ae/enckey
+848b769ed4eece0f881ee2fe89fe74fd7e0da78718934617b05f802364a6ca00  Darksoft/games/ff2ae/gfx.01
+d758f4f254c485d42561bc3e08732e478b6ef9cb1615e89493d3ca0e1c1460cf  Darksoft/games/ff2ae/gfx.02
+e7ad8c0cef85ac7b4205609bfe7327998437ed98f4d765f465517fa3d737589b  Darksoft/games/ff2ae/maincpu.03
+c06b854617a77148511c9217782536cb97e2d1c850b4a6c9bdf6a3d1d493a930  Darksoft/games/ff2ae/name
+f9caafdad09910dc9d7228c9b818258b826b71a3ce8f7930981021dba190c053  Darksoft/games/ff2ae/oki.05
+1b225f9f22c1c490d2bc6013618af1b1701a5820445ce847b7d90c6c763db902  Darksoft/games/ff2ae/z80.06
+299af58d6e3861285923777adc24e1c988906f79b262ec4fdc7a48b38b2a7fab  HBMAME/roms/ff2ae.zip
+31b2a60b795a3df027e128a361d35fa813fbd386dedddd3b6722c4f46af043fb  MAME/plugins/ff2ae/init.lua
+f745a9678410a254f8ee5bece42a85a6b902b37e6c8e786da442baa46df2d3a6  MAME/plugins/ff2ae/plugin.json
+93a886fe7122d75a1823b1aed351a87100d26b21311cc4374c6f7dc54946eb13  MAME/roms/megaman.zip
+f3ab9d7d5939b6e388cf6c92cd5f6e83b200d4cdab83a0d4a0c997b06b3bbefa  MiSTer/_Arcade/Final Fight 2 Arcade Edition (CPS-1).mra
+774d9fbb066426a8c9874e72b87cc719d0cc50b6501f6e2453b9f2cff61542d5  MiSTer/games/mame/ff2ae.zip
+#noplds 066c685da85659608832dcadb53d3073390dfbaf1f25ca832d740b23a85177fe  MAME/roms/megaman.zip

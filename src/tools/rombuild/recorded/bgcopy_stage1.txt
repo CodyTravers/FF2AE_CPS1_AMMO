@@ -1,0 +1,25 @@
+# our bot's stage 1 block copies (tools/bot/bot_host.c BGCOPY=1, out/bot/bgcopy.txt):
+# bgcopy <area> <src_x> <src_y> <dst_x> <dst_y> <width> <rows> <keep> <layer> <step>, each copy once
+bgcopy 0 1280 256 680 16 2 5 0 0 550
+bgcopy 0 1296 256 680 16 2 5 0 0 561
+bgcopy 0 680 16 680 16 2 5 0 0 573
+bgcopy 0 1312 256 720 16 2 5 0 0 632
+bgcopy 0 1328 256 720 16 2 5 0 0 643
+bgcopy 0 720 16 720 16 2 5 0 0 655
+bgcopy 0 1472 256 848 104 1 1 0 0 2096
+bgcopy 0 1480 256 808 96 1 2 0 0 2101
+bgcopy 0 848 104 848 104 1 1 0 0 2104
+bgcopy 0 1344 256 880 32 2 5 0 0 2107
+bgcopy 0 1376 256 920 32 2 5 0 0 2115
+bgcopy 0 1360 256 880 32 2 5 0 0 2118
+bgcopy 0 1392 256 920 32 2 5 0 0 2126
+bgcopy 0 880 32 880 32 2 5 0 0 2130
+bgcopy 0 920 32 920 32 2 5 0 0 2138
+bgcopy 0 808 96 808 96 1 2 0 0 2139
+bgcopy 0 1408 256 1144 56 2 5 0 0 3590
+bgcopy 0 1424 256 1144 56 2 5 0 0 3601
+bgcopy 0 1144 56 1144 56 2 5 0 0 3613
+bgcopy 0 1440 256 1248 0 2 5 0 0 3627
+bgcopy 0 1456 256 1248 0 2 5 0 0 3638
+bgcopy 0 1248 0 1248 0 2 5 0 0 3650
+bgcopy 0 1488 256 1488 16 6 22 1 0 8518

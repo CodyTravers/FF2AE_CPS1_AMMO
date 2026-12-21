@@ -1,0 +1,15 @@
+# the ending (stage 6's end): the loops of $80:C26F (type $39), the scenes ($38) and the end ($35, $36),
+# a call a frame, recorded through the chain's segments 50-52 (record_chain_calls.sh ending)
+stage6/ending/s2p_750r 80c2be
+stage6/ending/s2p_751r 80c2be
+stage6/ending/s2p_752r 80c2be
+# the harder endings (the options' difficulty $2000 held at 2 and 3 by options_wrap.lua from the chain's segment 50):
+# the director's states 4-10 ($80:C6C1-$80:CCE7) and the closing words' $80:CDE1
+stage6/ending/s2p_750o2a 80c2be
+stage6/ending/s2p_750o2b 80c2be
+stage6/ending/s2p_750o2c 80c2be
+stage6/ending/s2p_750o2d 80c2be
+stage6/ending/s2p_750o3a 80c2be
+stage6/ending/s2p_750o3b 80c2be
+stage6/ending/s2p_750o3c 80c2be
+stage6/ending/s2p_750o3d 80c2be

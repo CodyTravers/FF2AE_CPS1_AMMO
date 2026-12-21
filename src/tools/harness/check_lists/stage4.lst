@@ -1,0 +1,40 @@
+# stage 4 (areas 9-10) and bonus 2 (area 11): <kind>/<session> <entry>, under captures/m3
+# objects: area 9 ($2D), area 10 ($20, the $0D fight's start), areas 10-11 ($20's end, $13, $1D)
+objects/s2p_720 81824b
+objects/s2p_727 81824b
+# the chain's own game, recorded with $DC6F and the HDMA hooks: the whole $0D fight (726r2300, 727r: its
+# knock-out, $20 braking, area 11's start); area 9's end ($34's whole run, $2D) and area 10's start (723r2300)
+stage4/objects/s2p_723r2300 81824b
+stage4/objects/s2p_726r2300 81824b
+stage4/objects/s2p_727r 81824b
+players/s2p_726 82a2b2
+players/s2p_727 82a2b2
+player_hit/s2p_726 829bd7
+enemy_hit/s2p_724 81896d
+# camera programs 34 (720), 6 and 38 (726); the level script at area 10's start (op $84, a $20 spawn)
+camera/s2p_720 80d938
+camera/s2p_726 80d938
+level/s2p_723 82967d
+# the bonus stages (record_bonus_calls.sh): the car run replayed (1000 frames in, and its end: the time
+# up, the area's end), the car left alone (idle: the time up), bonus 2 replayed (bonus2b: its time up)
+stage4/objects/car_seg0_o1000 81824b
+stage4/objects/car_seg0_o2700 81824b
+stage4/objects/car_idle_seg0 81824b
+stage4/objects/car_idle_seg1 81824b
+stage4/objects/car_idle_seg2 81824b
+stage4/objects/bonus2_seg1_o800 81824b
+stage4/objects/bonus2b_seg0 81824b
+stage4/objects/bonus2_idle_seg1 81824b
+stage4/objects/bonus2_idle_seg2 81824b
+# bonus 2 with one breakable left (bonus_cheat.lua): the all-broken end, the time bonus, the winner and the
+# count-down; camera program 36 at area 10's start (723r)
+stage4/objects/bonus2_cheat_seg1 81824b
+stage4/objects/bonus2_cheat_seg2 81824b
+stage4/camera/s2p_723r 80d938
+# the car wrecked (bonus_cheat.lua): the parts' stages, the wreck, its sinking, the time bonus, the winner and
+# the count-down; bonus 2's shock-back (a player hitting a live type $13: players / player_hit bonus2b)
+stage4/objects/car_cheat_seg0 81824b
+stage4/objects/car_cheat_seg1 81824b
+stage4/objects/car_cheat_seg2 81824b
+stage4/players/bonus2b_seg0 82a2b2
+stage4/player_hit/bonus2b_seg0 829bd7

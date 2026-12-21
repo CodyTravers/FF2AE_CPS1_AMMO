@@ -1,0 +1,2988 @@
+# build_intro's timeline (rb23_screens): FF2's CAPCOM logo and story, frames 368-6611 from power-on with no input; the registers it reads, window 1 at line 112, and the memory changes per dump frame (the loads, the map pages and block copies, the text cells' ROM addresses, the CGRAM sources and steps, the eye flames' OAM entries and ROM cels)
+last	6611
+reg	368	blank	true
+reg	368	bright	15
+reg	368	bg1_hs	0
+reg	368	bg1_vs	1023
+reg	368	bg1_map	20480
+reg	368	bg1_chr	0
+reg	368	bg1_dw	true
+reg	368	bg1_dh	false
+reg	368	bg2_hs	0
+reg	368	bg2_vs	1023
+reg	368	bg2_map	22528
+reg	368	bg2_chr	0
+reg	368	bg2_dw	true
+reg	368	bg2_dh	false
+reg	368	bg3_hs	0
+reg	368	bg3_vs	1007
+reg	368	bg3_map	19456
+reg	368	bg3_chr	16384
+reg	368	bg3_dw	false
+reg	368	bg3_dh	false
+reg	368	objmode	3
+reg	368	objbase	24576
+reg	368	objoff	4096
+reg	368	w1l	0
+reg	368	w1r	0
+reg	370	blank	false
+reg	658	blank	true
+reg	659	bg3_chr	8192
+reg	674	bg2_hs	256
+reg	674	bg3_vs	0
+reg	675	blank	false
+reg	675	bright	0
+reg	678	bright	1
+reg	680	bright	2
+reg	682	bright	3
+reg	684	bright	4
+reg	686	bright	5
+reg	688	bright	6
+reg	690	bright	7
+reg	692	bright	8
+reg	694	bright	9
+reg	696	bright	10
+reg	698	bright	11
+reg	700	bright	12
+reg	702	bright	13
+reg	704	bright	14
+reg	706	bright	15
+reg	890	bright	14
+reg	892	bright	13
+reg	894	bright	12
+reg	896	bright	11
+reg	898	bright	10
+reg	900	bright	9
+reg	902	bright	8
+reg	904	bright	7
+reg	906	bright	6
+reg	908	bright	5
+reg	910	bright	4
+reg	912	bright	3
+reg	914	bright	2
+reg	916	bright	1
+reg	918	bright	0
+reg	920	blank	true
+reg	920	bright	15
+reg	935	bg2_hs	0
+reg	936	blank	false
+reg	936	bright	0
+reg	936	bg2_hs	256
+reg	936	bg3_vs	47
+reg	940	bright	1
+reg	942	bright	2
+reg	944	bright	3
+reg	946	bright	4
+reg	948	bright	5
+reg	950	bright	6
+reg	952	bright	7
+reg	954	bright	8
+reg	956	bright	9
+reg	958	bright	10
+reg	960	bright	11
+reg	962	bright	12
+reg	964	bright	13
+reg	966	bright	14
+reg	968	bright	15
+reg	1157	bg3_vs	815
+reg	1159	bg3_vs	816
+reg	1161	bg3_vs	817
+reg	1163	bg3_vs	818
+reg	1165	bg3_vs	819
+reg	1167	bg3_vs	820
+reg	1169	bg3_vs	821
+reg	1171	bg3_vs	822
+reg	1173	bg3_vs	823
+reg	1175	bg3_vs	824
+reg	1177	bg3_vs	825
+reg	1179	bg3_vs	826
+reg	1181	bg3_vs	827
+reg	1183	bg3_vs	828
+reg	1185	bg3_vs	829
+reg	1187	bg3_vs	830
+reg	1189	bg3_vs	831
+reg	1191	bg3_vs	832
+reg	1193	bg3_vs	833
+reg	1195	bg3_vs	834
+reg	1197	bg3_vs	835
+reg	1199	bg3_vs	836
+reg	1201	bg3_vs	837
+reg	1203	bg3_vs	838
+reg	1205	bg3_vs	839
+reg	1207	bg3_vs	840
+reg	1209	bg3_vs	841
+reg	1211	bg3_vs	842
+reg	1213	bg3_vs	843
+reg	1215	bg3_vs	844
+reg	1217	bg3_vs	845
+reg	1219	bg3_vs	846
+reg	1221	bg3_vs	847
+reg	1223	bg3_vs	848
+reg	1225	bg3_vs	849
+reg	1227	bg3_vs	850
+reg	1229	bg3_vs	851
+reg	1231	bg3_vs	852
+reg	1233	bg3_vs	853
+reg	1235	bg3_vs	854
+reg	1237	bg3_vs	855
+reg	1239	bg3_vs	856
+reg	1241	bg3_vs	857
+reg	1243	bg3_vs	858
+reg	1245	bg3_vs	859
+reg	1247	bg3_vs	860
+reg	1249	bg3_vs	861
+reg	1251	bg3_vs	862
+reg	1253	bg3_vs	863
+reg	1255	bg3_vs	864
+reg	1257	bg3_vs	865
+reg	1259	bg3_vs	866
+reg	1261	bg3_vs	867
+reg	1263	bg3_vs	868
+reg	1265	bg3_vs	869
+reg	1267	bg3_vs	870
+reg	1269	bg3_vs	871
+reg	1271	bg3_vs	872
+reg	1273	bg3_vs	873
+reg	1275	bg3_vs	874
+reg	1277	bg3_vs	875
+reg	1279	bg3_vs	876
+reg	1281	bg3_vs	877
+reg	1283	bg3_vs	878
+reg	1285	bg3_vs	879
+reg	1287	bg3_vs	880
+reg	1289	bg3_vs	881
+reg	1291	bg3_vs	882
+reg	1293	bg3_vs	883
+reg	1295	bg3_vs	884
+reg	1297	bg3_vs	885
+reg	1299	bg3_vs	886
+reg	1301	bg3_vs	887
+reg	1303	bg3_vs	888
+reg	1305	bg3_vs	889
+reg	1307	bg3_vs	890
+reg	1309	bg3_vs	891
+reg	1311	bg3_vs	892
+reg	1313	bg3_vs	893
+reg	1315	bg3_vs	894
+reg	1317	bg3_vs	895
+reg	1319	bg3_vs	896
+reg	1321	bg3_vs	897
+reg	1323	bg3_vs	898
+reg	1325	bg3_vs	899
+reg	1327	bg3_vs	900
+reg	1329	bg3_vs	901
+reg	1331	bg3_vs	902
+reg	1333	bg3_vs	903
+reg	1335	bg3_vs	904
+reg	1337	bg3_vs	905
+reg	1339	bg3_vs	906
+reg	1341	bg3_vs	907
+reg	1343	bg3_vs	908
+reg	1345	bg3_vs	909
+reg	1347	bg3_vs	910
+reg	1349	bg3_vs	911
+reg	1351	bg3_vs	912
+reg	1353	bg3_vs	913
+reg	1355	bg3_vs	914
+reg	1357	bg3_vs	915
+reg	1359	bg3_vs	916
+reg	1361	bg3_vs	917
+reg	1363	bg3_vs	918
+reg	1365	bg3_vs	919
+reg	1367	bg3_vs	920
+reg	1369	bg3_vs	921
+reg	1371	bg3_vs	922
+reg	1373	bg3_vs	923
+reg	1375	bg3_vs	924
+reg	1377	bg3_vs	925
+reg	1379	bg3_vs	926
+reg	1381	bg3_vs	927
+reg	1383	bg3_vs	928
+reg	1385	bg3_vs	929
+reg	1387	bg3_vs	930
+reg	1389	bg3_vs	931
+reg	1391	bg3_vs	932
+reg	1393	bg3_vs	933
+reg	1395	bg3_vs	934
+reg	1397	bg3_vs	935
+reg	1399	bg3_vs	936
+reg	1401	bg3_vs	937
+reg	1403	bg3_vs	938
+reg	1405	bg3_vs	939
+reg	1407	bg3_vs	940
+reg	1409	bg3_vs	941
+reg	1411	bg3_vs	942
+reg	1413	bg3_vs	943
+reg	1415	bg3_vs	944
+reg	1417	bg3_vs	945
+reg	1419	bg3_vs	946
+reg	1421	bg3_vs	947
+reg	1423	bg3_vs	948
+reg	1425	bg3_vs	949
+reg	1427	bg3_vs	950
+reg	1429	bg3_vs	951
+reg	1431	bg3_vs	952
+reg	1433	bg3_vs	953
+reg	1435	bg3_vs	954
+reg	1437	bg3_vs	955
+reg	1439	bg3_vs	956
+reg	1441	bg3_vs	957
+reg	1443	bg3_vs	958
+reg	1445	bg3_vs	959
+reg	1447	bg3_vs	960
+reg	1449	bg3_vs	961
+reg	1451	bg3_vs	962
+reg	1453	bg3_vs	963
+reg	1455	bg3_vs	964
+reg	1457	bg3_vs	965
+reg	1459	bg3_vs	966
+reg	1461	bg3_vs	967
+reg	1463	bg3_vs	968
+reg	1465	bg3_vs	969
+reg	1467	bg3_vs	970
+reg	1469	bg3_vs	971
+reg	1471	bg3_vs	972
+reg	1473	bg3_vs	973
+reg	1475	bg3_vs	974
+reg	1477	bg3_vs	975
+reg	1479	bg3_vs	976
+reg	1481	bg3_vs	977
+reg	1483	bg3_vs	978
+reg	1485	bg3_vs	979
+reg	1487	bg3_vs	980
+reg	1489	bg3_vs	981
+reg	1491	bg3_vs	982
+reg	1493	bg3_vs	983
+reg	1495	bg3_vs	984
+reg	1497	bg3_vs	985
+reg	1499	bg3_vs	986
+reg	1501	bg3_vs	987
+reg	1503	bg3_vs	988
+reg	1505	bg3_vs	989
+reg	1507	bg3_vs	990
+reg	1509	bg3_vs	991
+reg	1511	bg3_vs	992
+reg	1513	bg3_vs	993
+reg	1515	bg3_vs	994
+reg	1517	bg3_vs	995
+reg	1519	bg3_vs	996
+reg	1521	bg3_vs	997
+reg	1523	bg3_vs	998
+reg	1525	bg3_vs	999
+reg	1527	bg3_vs	1000
+reg	1529	bg3_vs	1001
+reg	1531	bg3_vs	1002
+reg	1533	bg3_vs	1003
+reg	1535	bg3_vs	1004
+reg	1537	bg3_vs	1005
+reg	1539	bg3_vs	1006
+reg	1541	bg3_vs	1007
+reg	1543	bg3_vs	1008
+reg	1545	bg3_vs	1009
+reg	1547	bg3_vs	1010
+reg	1549	bg3_vs	1011
+reg	1551	bg3_vs	1012
+reg	1553	bg3_vs	1013
+reg	1555	bg3_vs	1014
+reg	1557	bg3_vs	1015
+reg	1559	bg3_vs	1016
+reg	1561	bg3_vs	1017
+reg	1563	bg3_vs	1018
+reg	1565	bg3_vs	1019
+reg	1567	bg3_vs	1020
+reg	1569	bg3_vs	1021
+reg	1571	bg3_vs	1022
+reg	1573	bg3_vs	1023
+reg	1575	bg3_vs	0
+reg	1577	bg3_vs	1
+reg	1579	bg3_vs	2
+reg	1581	bg3_vs	3
+reg	1583	bg3_vs	4
+reg	1585	bg3_vs	5
+reg	1587	bg3_vs	6
+reg	1589	bg3_vs	7
+reg	1591	bg3_vs	8
+reg	1593	bg3_vs	9
+reg	1595	bg3_vs	10
+reg	1597	bg3_vs	11
+reg	1599	bg3_vs	12
+reg	1601	bg3_vs	13
+reg	1603	bg3_vs	14
+reg	1605	bg3_vs	15
+reg	1607	bg3_vs	16
+reg	1609	bg3_vs	17
+reg	1611	bg3_vs	18
+reg	1613	bg3_vs	19
+reg	1615	bg3_vs	20
+reg	1617	bg3_vs	21
+reg	1619	bg3_vs	22
+reg	1621	bg3_vs	23
+reg	1623	bg3_vs	24
+reg	1625	bg3_vs	25
+reg	1627	bg3_vs	26
+reg	1629	bg3_vs	27
+reg	1631	bg3_vs	28
+reg	1633	bg3_vs	29
+reg	1635	bg3_vs	30
+reg	1637	bg3_vs	31
+reg	1639	bg3_vs	32
+reg	1641	bg3_vs	33
+reg	1643	bg3_vs	34
+reg	1645	bg3_vs	35
+reg	1647	bg3_vs	36
+reg	1649	bg3_vs	37
+reg	1651	bg3_vs	38
+reg	1653	bg3_vs	39
+reg	1655	bg3_vs	40
+reg	1657	bg3_vs	41
+reg	1659	bg3_vs	42
+reg	1661	bg3_vs	43
+reg	1663	bg3_vs	44
+reg	1665	bg3_vs	45
+reg	1667	bg3_vs	46
+reg	1669	bg3_vs	47
+reg	1671	bg3_vs	48
+reg	1673	bg3_vs	49
+reg	1675	bg3_vs	50
+reg	1677	bg3_vs	51
+reg	1679	bg3_vs	52
+reg	1681	bg3_vs	53
+reg	1683	bg3_vs	54
+reg	1685	bg3_vs	55
+reg	1687	bg3_vs	56
+reg	1689	bg3_vs	57
+reg	1691	bg3_vs	58
+reg	1693	bg3_vs	59
+reg	1695	bg3_vs	60
+reg	1697	bg3_vs	61
+reg	1699	bg3_vs	62
+reg	1701	bg3_vs	63
+reg	1703	bg3_vs	64
+reg	1705	bg3_vs	65
+reg	1707	bg3_vs	66
+reg	1709	bg3_vs	67
+reg	1711	bg3_vs	68
+reg	1713	bg3_vs	69
+reg	1715	bg3_vs	70
+reg	1717	bg3_vs	71
+reg	1719	bg3_vs	72
+reg	1721	bg3_vs	73
+reg	1723	bg3_vs	74
+reg	1725	bg3_vs	75
+reg	1727	bg3_vs	76
+reg	1729	bg3_vs	77
+reg	1731	bg3_vs	78
+reg	1733	bg3_vs	79
+reg	1735	bg3_vs	80
+reg	1737	bg3_vs	81
+reg	1739	bg3_vs	82
+reg	1741	bg3_vs	83
+reg	1743	bg3_vs	84
+reg	1745	bg3_vs	85
+reg	1747	bg3_vs	86
+reg	1749	bg3_vs	87
+reg	1751	bg3_vs	88
+reg	1753	bg3_vs	89
+reg	1755	bg3_vs	90
+reg	1757	bg3_vs	91
+reg	1759	bg3_vs	92
+reg	1761	bg3_vs	93
+reg	1763	bg3_vs	94
+reg	1765	bg3_vs	95
+reg	1767	bg3_vs	96
+reg	1769	bg3_vs	97
+reg	1771	bg3_vs	98
+reg	1773	bg3_vs	99
+reg	1775	bg3_vs	100
+reg	1777	bg3_vs	101
+reg	1779	bg3_vs	102
+reg	1781	bg3_vs	103
+reg	1783	bg3_vs	104
+reg	1785	bg3_vs	105
+reg	1787	bg3_vs	106
+reg	1789	bg3_vs	107
+reg	1791	bg3_vs	108
+reg	1793	bg3_vs	109
+reg	1795	bg3_vs	110
+reg	1797	bg3_vs	111
+reg	1799	bg3_vs	112
+reg	1801	bg3_vs	113
+reg	1803	bg3_vs	114
+reg	1805	bg3_vs	115
+reg	1807	bg3_vs	116
+reg	1809	bg3_vs	117
+reg	1811	bg3_vs	118
+reg	1813	bg3_vs	119
+reg	1815	bg3_vs	120
+reg	1817	bg3_vs	121
+reg	1819	bg3_vs	122
+reg	1821	bg3_vs	123
+reg	1823	bg3_vs	124
+reg	1825	bg3_vs	125
+reg	1827	bg3_vs	126
+reg	1829	bg3_vs	127
+reg	1831	bg3_vs	128
+reg	1833	bg3_vs	129
+reg	1835	bg3_vs	130
+reg	1837	bg3_vs	131
+reg	1839	bg3_vs	132
+reg	1841	bg3_vs	133
+reg	1843	bg3_vs	134
+reg	1845	bg3_vs	135
+reg	1847	bg3_vs	136
+reg	1849	bg3_vs	137
+reg	1851	bg3_vs	138
+reg	1853	bg3_vs	139
+reg	1855	bg3_vs	140
+reg	1857	bg3_vs	141
+reg	1859	bg3_vs	142
+reg	1861	bg3_vs	143
+reg	1863	bg3_vs	144
+reg	1865	bg3_vs	145
+reg	1867	bg3_vs	146
+reg	1869	bg3_vs	147
+reg	1871	bg3_vs	148
+reg	1873	bg3_vs	149
+reg	1875	bg3_vs	150
+reg	1877	bg3_vs	151
+reg	1879	bg3_vs	152
+reg	1881	bg3_vs	153
+reg	1883	bg3_vs	154
+reg	1885	bg3_vs	155
+reg	1887	bg3_vs	156
+reg	1889	bg3_vs	157
+reg	1891	bg3_vs	158
+reg	1893	bg3_vs	159
+reg	1895	bg3_vs	160
+reg	1897	bg3_vs	161
+reg	1899	bg3_vs	162
+reg	1901	bg3_vs	163
+reg	1903	bg3_vs	164
+reg	1905	bg3_vs	165
+reg	1907	bg3_vs	166
+reg	1909	bg3_vs	167
+reg	1911	bg3_vs	168
+reg	1913	bg3_vs	169
+reg	1915	bg3_vs	170
+reg	1917	bg3_vs	171
+reg	1919	bg3_vs	172
+reg	1921	bg3_vs	173
+reg	1923	bg3_vs	174
+reg	1925	bg3_vs	175
+reg	1927	bg3_vs	176
+reg	1929	bg3_vs	177
+reg	1931	bg3_vs	178
+reg	1933	bg3_vs	179
+reg	1935	bg3_vs	180
+reg	1937	bg3_vs	181
+reg	1939	bg3_vs	182
+reg	1941	bg3_vs	183
+reg	1943	bg3_vs	184
+reg	1945	bg3_vs	185
+reg	1947	bg3_vs	186
+reg	1949	bg3_vs	187
+reg	1951	bg3_vs	188
+reg	1953	bg3_vs	189
+reg	1955	bg3_vs	190
+reg	1957	bg3_vs	191
+reg	1959	bg3_vs	192
+reg	1961	bg3_vs	193
+reg	1963	bg3_vs	194
+reg	1965	bg3_vs	195
+reg	1967	bg3_vs	196
+reg	1969	bg3_vs	197
+reg	1971	bg3_vs	198
+reg	1973	bg3_vs	199
+reg	1975	bg3_vs	200
+reg	1977	bg3_vs	201
+reg	1979	bg3_vs	202
+reg	1981	bg3_vs	203
+reg	1983	bg3_vs	204
+reg	1985	bg3_vs	205
+reg	1987	bg3_vs	206
+reg	1989	bg3_vs	207
+reg	1991	bg3_vs	208
+reg	1993	bg3_vs	209
+reg	1995	bg3_vs	210
+reg	1997	bg3_vs	211
+reg	1999	bg3_vs	212
+reg	2001	bg3_vs	213
+reg	2003	bg3_vs	214
+reg	2005	bg3_vs	215
+reg	2007	bg3_vs	216
+reg	2009	bg3_vs	217
+reg	2011	bg3_vs	218
+reg	2013	bg3_vs	219
+reg	2015	bg3_vs	220
+reg	2017	bg3_vs	221
+reg	2019	bg3_vs	222
+reg	2021	bg3_vs	223
+reg	2023	bg3_vs	224
+reg	2025	bg3_vs	225
+reg	2027	bg3_vs	226
+reg	2029	bg3_vs	227
+reg	2031	bg3_vs	228
+reg	2033	bg3_vs	229
+reg	2035	bg3_vs	230
+reg	2037	bg3_vs	231
+reg	2039	bg3_vs	232
+reg	2041	bg3_vs	233
+reg	2043	bg3_vs	234
+reg	2045	bg3_vs	235
+reg	2047	bg3_vs	236
+reg	2049	bg3_vs	237
+reg	2051	bg3_vs	238
+reg	2053	bg3_vs	239
+reg	2055	bg3_vs	240
+reg	2057	bg3_vs	241
+reg	2059	bg3_vs	242
+reg	2061	bg3_vs	243
+reg	2063	bg3_vs	244
+reg	2065	bg3_vs	245
+reg	2067	bg3_vs	246
+reg	2069	bg3_vs	247
+reg	2071	bg3_vs	248
+reg	2073	bg3_vs	249
+reg	2075	bg3_vs	250
+reg	2077	bg3_vs	251
+reg	2079	bg3_vs	252
+reg	2081	bg3_vs	253
+reg	2083	bg3_vs	254
+reg	2085	bg3_vs	255
+reg	2149	bright	14
+reg	2151	bright	13
+reg	2153	bright	12
+reg	2155	bright	11
+reg	2157	bright	10
+reg	2159	bright	9
+reg	2161	bright	8
+reg	2163	bright	7
+reg	2165	bright	6
+reg	2167	bright	5
+reg	2169	bright	4
+reg	2171	bright	3
+reg	2173	bright	2
+reg	2175	bright	1
+reg	2177	bright	0
+reg	2180	blank	true
+reg	2180	bright	15
+reg	2186	bg3_vs	0
+reg	2187	blank	false
+reg	2187	bright	0
+reg	2187	w1l	255
+reg	2187	w1r	255
+reg	2188	bright	15
+reg	2189	w1r	254
+reg	2250	w1l	192
+reg	2250	w1r	59
+reg	2259	w1l	255
+reg	2259	w1r	254
+reg	2379	w1l	192
+reg	2379	w1r	59
+reg	2387	w1l	255
+reg	2387	w1r	254
+reg	2627	bright	14
+reg	2629	bright	13
+reg	2631	bright	12
+reg	2633	bright	11
+reg	2635	bright	10
+reg	2637	bright	9
+reg	2639	bright	8
+reg	2641	bright	7
+reg	2643	bright	6
+reg	2645	bright	5
+reg	2647	bright	4
+reg	2649	bright	3
+reg	2651	bright	2
+reg	2653	bright	1
+reg	2655	bright	0
+reg	2667	blank	true
+reg	2667	bright	15
+reg	2677	blank	false
+reg	2677	bright	0
+reg	2682	bright	1
+reg	2684	bright	2
+reg	2686	bright	3
+reg	2688	bright	4
+reg	2690	bright	5
+reg	2692	bright	6
+reg	2694	bright	7
+reg	2696	bright	8
+reg	2698	bright	9
+reg	2700	bright	10
+reg	2702	bright	11
+reg	2704	bright	12
+reg	2706	bright	13
+reg	2708	bright	14
+reg	2710	bright	15
+reg	2833	bg3_vs	815
+reg	2835	bg3_vs	816
+reg	2837	bg3_vs	817
+reg	2839	bg3_vs	818
+reg	2841	bg3_vs	819
+reg	2843	bg3_vs	820
+reg	2845	bg3_vs	821
+reg	2847	bg3_vs	822
+reg	2849	bg3_vs	823
+reg	2851	bg3_vs	824
+reg	2853	bg3_vs	825
+reg	2855	bg3_vs	826
+reg	2857	bg3_vs	827
+reg	2859	bg3_vs	828
+reg	2861	bg3_vs	829
+reg	2863	bg3_vs	830
+reg	2865	bg3_vs	831
+reg	2867	bg3_vs	832
+reg	2869	bg3_vs	833
+reg	2871	bg3_vs	834
+reg	2873	bg3_vs	835
+reg	2875	bg3_vs	836
+reg	2877	bg3_vs	837
+reg	2879	bg3_vs	838
+reg	2881	bg3_vs	839
+reg	2883	bg3_vs	840
+reg	2885	bg3_vs	841
+reg	2887	bg3_vs	842
+reg	2889	bg3_vs	843
+reg	2891	bg3_vs	844
+reg	2893	bg3_vs	845
+reg	2895	bg3_vs	846
+reg	2897	bg3_vs	847
+reg	2899	bg3_vs	848
+reg	2901	bg3_vs	849
+reg	2903	bg3_vs	850
+reg	2905	bg3_vs	851
+reg	2907	bg3_vs	852
+reg	2909	bg3_vs	853
+reg	2911	bg3_vs	854
+reg	2913	bg3_vs	855
+reg	2915	bg3_vs	856
+reg	2917	bg3_vs	857
+reg	2919	bg3_vs	858
+reg	2921	bg3_vs	859
+reg	2923	bg3_vs	860
+reg	2925	bg3_vs	861
+reg	2927	bg3_vs	862
+reg	2929	bg3_vs	863
+reg	2931	bg3_vs	864
+reg	2933	bg3_vs	865
+reg	2935	bg3_vs	866
+reg	2937	bg3_vs	867
+reg	2939	bg3_vs	868
+reg	2941	bg3_vs	869
+reg	2943	bg3_vs	870
+reg	2945	bg3_vs	871
+reg	2947	bg3_vs	872
+reg	2949	bg3_vs	873
+reg	2951	bg3_vs	874
+reg	2953	bg3_vs	875
+reg	2955	bg3_vs	876
+reg	2957	bg3_vs	877
+reg	2959	bg3_vs	878
+reg	2961	bg3_vs	879
+reg	2963	bg3_vs	880
+reg	2965	bg3_vs	881
+reg	2967	bg3_vs	882
+reg	2969	bg3_vs	883
+reg	2971	bg3_vs	884
+reg	2973	bg3_vs	885
+reg	2975	bg3_vs	886
+reg	2977	bg3_vs	887
+reg	2979	bg3_vs	888
+reg	2981	bg3_vs	889
+reg	2983	bg3_vs	890
+reg	2985	bg3_vs	891
+reg	2987	bg3_vs	892
+reg	2989	bg3_vs	893
+reg	2991	bg3_vs	894
+reg	2993	bg3_vs	895
+reg	2995	bg3_vs	896
+reg	2997	bg3_vs	897
+reg	2999	bg3_vs	898
+reg	3001	bg3_vs	899
+reg	3003	bg3_vs	900
+reg	3005	bg3_vs	901
+reg	3007	bg3_vs	902
+reg	3009	bg3_vs	903
+reg	3011	bg3_vs	904
+reg	3013	bg3_vs	905
+reg	3015	bg3_vs	906
+reg	3017	bg3_vs	907
+reg	3019	bg3_vs	908
+reg	3021	bg3_vs	909
+reg	3023	bg3_vs	910
+reg	3025	bg3_vs	911
+reg	3027	bg3_vs	912
+reg	3029	bg3_vs	913
+reg	3031	bg3_vs	914
+reg	3033	bg3_vs	915
+reg	3035	bg3_vs	916
+reg	3037	bg3_vs	917
+reg	3039	bg3_vs	918
+reg	3041	bg3_vs	919
+reg	3043	bg3_vs	920
+reg	3045	bg3_vs	921
+reg	3047	bg3_vs	922
+reg	3049	bg3_vs	923
+reg	3051	bg3_vs	924
+reg	3053	bg3_vs	925
+reg	3055	bg3_vs	926
+reg	3057	bg3_vs	927
+reg	3059	bg3_vs	928
+reg	3061	bg3_vs	929
+reg	3063	bg3_vs	930
+reg	3065	bg3_vs	931
+reg	3067	bg3_vs	932
+reg	3069	bg3_vs	933
+reg	3071	bg3_vs	934
+reg	3073	bg3_vs	935
+reg	3075	bg3_vs	936
+reg	3077	bg3_vs	937
+reg	3079	bg3_vs	938
+reg	3081	bg3_vs	939
+reg	3083	bg3_vs	940
+reg	3085	bg3_vs	941
+reg	3087	bg3_vs	942
+reg	3089	bg3_vs	943
+reg	3091	bg3_vs	944
+reg	3093	bg3_vs	945
+reg	3095	bg3_vs	946
+reg	3097	bg3_vs	947
+reg	3099	bg3_vs	948
+reg	3101	bg3_vs	949
+reg	3103	bg3_vs	950
+reg	3105	bg3_vs	951
+reg	3107	bg3_vs	952
+reg	3109	bg3_vs	953
+reg	3111	bg3_vs	954
+reg	3113	bg3_vs	955
+reg	3115	bg3_vs	956
+reg	3117	bg3_vs	957
+reg	3119	bg3_vs	958
+reg	3121	bg3_vs	959
+reg	3123	bg3_vs	960
+reg	3125	bg3_vs	961
+reg	3127	bg3_vs	962
+reg	3129	bg3_vs	963
+reg	3131	bg3_vs	964
+reg	3133	bg3_vs	965
+reg	3135	bg3_vs	966
+reg	3137	bg3_vs	967
+reg	3139	bg3_vs	968
+reg	3141	bg3_vs	969
+reg	3143	bg3_vs	970
+reg	3145	bg3_vs	971
+reg	3147	bg3_vs	972
+reg	3149	bg3_vs	973
+reg	3151	bg3_vs	974
+reg	3153	bg3_vs	975
+reg	3155	bg3_vs	976
+reg	3157	bg3_vs	977
+reg	3159	bg3_vs	978
+reg	3161	bg3_vs	979
+reg	3163	bg3_vs	980
+reg	3165	bg3_vs	981
+reg	3167	bg3_vs	982
+reg	3169	bg3_vs	983
+reg	3171	bg3_vs	984
+reg	3173	bg3_vs	985
+reg	3175	bg3_vs	986
+reg	3177	bg3_vs	987
+reg	3179	bg3_vs	988
+reg	3181	bg3_vs	989
+reg	3183	bg3_vs	990
+reg	3185	bg3_vs	991
+reg	3187	bg3_vs	992
+reg	3189	bg3_vs	993
+reg	3191	bg3_vs	994
+reg	3193	bg3_vs	995
+reg	3195	bg3_vs	996
+reg	3197	bg3_vs	997
+reg	3199	bg3_vs	998
+reg	3201	bg3_vs	999
+reg	3203	bg3_vs	1000
+reg	3205	bg3_vs	1001
+reg	3207	bg3_vs	1002
+reg	3209	bg3_vs	1003
+reg	3211	bg3_vs	1004
+reg	3213	bg3_vs	1005
+reg	3215	bg3_vs	1006
+reg	3217	bg3_vs	1007
+reg	3219	bg3_vs	1008
+reg	3221	bg3_vs	1009
+reg	3223	bg3_vs	1010
+reg	3225	bg3_vs	1011
+reg	3227	bg3_vs	1012
+reg	3229	bg3_vs	1013
+reg	3231	bg3_vs	1014
+reg	3233	bg3_vs	1015
+reg	3235	bg3_vs	1016
+reg	3237	bg3_vs	1017
+reg	3239	bg3_vs	1018
+reg	3241	bg3_vs	1019
+reg	3243	bg3_vs	1020
+reg	3245	bg3_vs	1021
+reg	3247	bg3_vs	1022
+reg	3249	bg3_vs	1023
+reg	3251	bg3_vs	0
+reg	3253	bg3_vs	1
+reg	3255	bg3_vs	2
+reg	3257	bg3_vs	3
+reg	3259	bg3_vs	4
+reg	3261	bg3_vs	5
+reg	3263	bg3_vs	6
+reg	3265	bg3_vs	7
+reg	3267	bg3_vs	8
+reg	3269	bg3_vs	9
+reg	3271	bg3_vs	10
+reg	3273	bg3_vs	11
+reg	3275	bg3_vs	12
+reg	3277	bg3_vs	13
+reg	3279	bg3_vs	14
+reg	3281	bg3_vs	15
+reg	3283	bg3_vs	16
+reg	3285	bg3_vs	17
+reg	3287	bg3_vs	18
+reg	3289	bg3_vs	19
+reg	3291	bg3_vs	20
+reg	3293	bg3_vs	21
+reg	3295	bg3_vs	22
+reg	3297	bg3_vs	23
+reg	3299	bg3_vs	24
+reg	3301	bg3_vs	25
+reg	3303	bg3_vs	26
+reg	3305	bg3_vs	27
+reg	3307	bg3_vs	28
+reg	3309	bg3_vs	29
+reg	3311	bg3_vs	30
+reg	3313	bg3_vs	31
+reg	3315	bg3_vs	32
+reg	3317	bg3_vs	33
+reg	3319	bg3_vs	34
+reg	3321	bg3_vs	35
+reg	3323	bg3_vs	36
+reg	3325	bg3_vs	37
+reg	3327	bg3_vs	38
+reg	3329	bg3_vs	39
+reg	3331	bg3_vs	40
+reg	3333	bg3_vs	41
+reg	3335	bg3_vs	42
+reg	3337	bg3_vs	43
+reg	3339	bg3_vs	44
+reg	3341	bg3_vs	45
+reg	3343	bg3_vs	46
+reg	3345	bg3_vs	47
+reg	3347	bg3_vs	48
+reg	3349	bg3_vs	49
+reg	3351	bg3_vs	50
+reg	3353	bg3_vs	51
+reg	3355	bg3_vs	52
+reg	3357	bg3_vs	53
+reg	3359	bg3_vs	54
+reg	3361	bg3_vs	55
+reg	3363	bg3_vs	56
+reg	3365	bg3_vs	57
+reg	3367	bg3_vs	58
+reg	3369	bg3_vs	59
+reg	3371	bg3_vs	60
+reg	3373	bg3_vs	61
+reg	3375	bg3_vs	62
+reg	3377	bg3_vs	63
+reg	3379	bg3_vs	64
+reg	3381	bg3_vs	65
+reg	3383	bg3_vs	66
+reg	3385	bg3_vs	67
+reg	3387	bg3_vs	68
+reg	3389	bg3_vs	69
+reg	3391	bg3_vs	70
+reg	3393	bg3_vs	71
+reg	3395	bg3_vs	72
+reg	3397	bg3_vs	73
+reg	3399	bg3_vs	74
+reg	3401	bg3_vs	75
+reg	3403	bg3_vs	76
+reg	3405	bg3_vs	77
+reg	3407	bg3_vs	78
+reg	3409	bg3_vs	79
+reg	3411	bg3_vs	80
+reg	3413	bg3_vs	81
+reg	3415	bg3_vs	82
+reg	3417	bg3_vs	83
+reg	3419	bg3_vs	84
+reg	3421	bg3_vs	85
+reg	3423	bg3_vs	86
+reg	3425	bg3_vs	87
+reg	3427	bg3_vs	88
+reg	3429	bg3_vs	89
+reg	3431	bg3_vs	90
+reg	3433	bg3_vs	91
+reg	3435	bg3_vs	92
+reg	3437	bg3_vs	93
+reg	3439	bg3_vs	94
+reg	3441	bg3_vs	95
+reg	3443	bg3_vs	96
+reg	3445	bg3_vs	97
+reg	3447	bg3_vs	98
+reg	3449	bg3_vs	99
+reg	3451	bg3_vs	100
+reg	3453	bg3_vs	101
+reg	3455	bg3_vs	102
+reg	3457	bg3_vs	103
+reg	3459	bg3_vs	104
+reg	3461	bg3_vs	105
+reg	3463	bg3_vs	106
+reg	3465	bg3_vs	107
+reg	3467	bg3_vs	108
+reg	3469	bg3_vs	109
+reg	3471	bg3_vs	110
+reg	3473	bg3_vs	111
+reg	3475	bg3_vs	112
+reg	3477	bg3_vs	113
+reg	3479	bg3_vs	114
+reg	3481	bg3_vs	115
+reg	3483	bg3_vs	116
+reg	3485	bg3_vs	117
+reg	3487	bg3_vs	118
+reg	3489	bg3_vs	119
+reg	3491	bg3_vs	120
+reg	3493	bg3_vs	121
+reg	3495	bg3_vs	122
+reg	3497	bg3_vs	123
+reg	3499	bg3_vs	124
+reg	3501	bg3_vs	125
+reg	3503	bg3_vs	126
+reg	3505	bg3_vs	127
+reg	3507	bg3_vs	128
+reg	3509	bg3_vs	129
+reg	3511	bg3_vs	130
+reg	3513	bg3_vs	131
+reg	3515	bg3_vs	132
+reg	3517	bg3_vs	133
+reg	3519	bg3_vs	134
+reg	3521	bg3_vs	135
+reg	3523	bg3_vs	136
+reg	3525	bg3_vs	137
+reg	3527	bg3_vs	138
+reg	3529	bg3_vs	139
+reg	3531	bg3_vs	140
+reg	3533	bg3_vs	141
+reg	3535	bg3_vs	142
+reg	3537	bg3_vs	143
+reg	3539	bg3_vs	144
+reg	3541	bg3_vs	145
+reg	3543	bg3_vs	146
+reg	3545	bg3_vs	147
+reg	3547	bg3_vs	148
+reg	3549	bg3_vs	149
+reg	3551	bg3_vs	150
+reg	3553	bg3_vs	151
+reg	3555	bg3_vs	152
+reg	3557	bg3_vs	153
+reg	3559	bg3_vs	154
+reg	3561	bg3_vs	155
+reg	3563	bg3_vs	156
+reg	3565	bg3_vs	157
+reg	3567	bg3_vs	158
+reg	3569	bg3_vs	159
+reg	3571	bg3_vs	160
+reg	3573	bg3_vs	161
+reg	3575	bg3_vs	162
+reg	3577	bg3_vs	163
+reg	3579	bg3_vs	164
+reg	3581	bg3_vs	165
+reg	3583	bg3_vs	166
+reg	3585	bg3_vs	167
+reg	3587	bg3_vs	168
+reg	3589	bg3_vs	169
+reg	3591	bg3_vs	170
+reg	3593	bg3_vs	171
+reg	3595	bg3_vs	172
+reg	3597	bg3_vs	173
+reg	3599	bg3_vs	174
+reg	3601	bg3_vs	175
+reg	3603	bg3_vs	176
+reg	3605	bg3_vs	177
+reg	3607	bg3_vs	178
+reg	3609	bg3_vs	179
+reg	3611	bg3_vs	180
+reg	3613	bg3_vs	181
+reg	3615	bg3_vs	182
+reg	3617	bg3_vs	183
+reg	3619	bg3_vs	184
+reg	3621	bg3_vs	185
+reg	3623	bg3_vs	186
+reg	3625	bg3_vs	187
+reg	3627	bg3_vs	188
+reg	3629	bg3_vs	189
+reg	3631	bg3_vs	190
+reg	3633	bg3_vs	191
+reg	3697	bright	14
+reg	3699	bright	13
+reg	3701	bright	12
+reg	3703	bright	11
+reg	3705	bright	10
+reg	3707	bright	9
+reg	3709	bright	8
+reg	3711	bright	7
+reg	3713	bright	6
+reg	3715	bright	5
+reg	3717	bright	4
+reg	3719	bright	3
+reg	3721	bright	2
+reg	3723	bright	1
+reg	3725	bright	0
+reg	3727	blank	true
+reg	3727	bright	15
+reg	3739	bg1_hs	256
+reg	3739	bg2_hs	512
+reg	3739	bg3_vs	0
+reg	3740	blank	false
+reg	3740	bright	0
+reg	3740	w1r	255
+reg	3742	w1r	254
+reg	3744	bright	1
+reg	3746	bright	2
+reg	3748	bright	3
+reg	3750	bright	4
+reg	3752	bright	5
+reg	3754	bright	6
+reg	3756	bright	7
+reg	3758	bright	8
+reg	3760	bright	9
+reg	3762	bright	10
+reg	3764	bright	11
+reg	3766	bright	12
+reg	3768	bright	13
+reg	3770	bright	14
+reg	3772	bright	15
+reg	5755	bright	14
+reg	5757	bright	13
+reg	5759	bright	12
+reg	5761	bright	11
+reg	5763	bright	10
+reg	5765	bright	9
+reg	5767	bright	8
+reg	5769	bright	7
+reg	5771	bright	6
+reg	5773	bright	5
+reg	5775	bright	4
+reg	5777	bright	3
+reg	5779	bright	2
+reg	5781	bright	1
+reg	5783	bright	0
+reg	5786	blank	true
+reg	5786	bright	15
+reg	5797	bg1_hs	0
+reg	5798	blank	false
+reg	5798	bright	0
+reg	5798	bg1_hs	96
+reg	5798	bg2_hs	256
+reg	5801	bright	1
+reg	5803	bright	2
+reg	5805	bright	3
+reg	5807	bright	4
+reg	5809	bright	5
+reg	5811	bright	6
+reg	5813	bright	7
+reg	5815	bright	8
+reg	5817	bright	9
+reg	5819	bright	10
+reg	5821	bright	11
+reg	5823	bright	12
+reg	5825	bright	13
+reg	5827	bright	14
+reg	5829	bright	15
+reg	5831	bg2_hs	258
+reg	5832	bg2_hs	260
+reg	5833	bg2_hs	262
+reg	5834	bg2_hs	264
+reg	5835	bg2_hs	266
+reg	5836	bg2_hs	268
+reg	5837	bg2_hs	270
+reg	5838	bg2_hs	272
+reg	5839	bg2_hs	274
+reg	5840	bg2_hs	276
+reg	5841	bg2_hs	278
+reg	5842	bg2_hs	280
+reg	5843	bg2_hs	282
+reg	5844	bg2_hs	284
+reg	5845	bg2_hs	286
+reg	5846	bg2_hs	288
+reg	5847	bg1_hs	95
+reg	5847	bg2_hs	290
+reg	5848	bg1_hs	94
+reg	5848	bg2_hs	292
+reg	5849	bg1_hs	93
+reg	5849	bg2_hs	294
+reg	5850	bg1_hs	92
+reg	5850	bg2_hs	296
+reg	5851	bg1_hs	91
+reg	5851	bg2_hs	298
+reg	5852	bg1_hs	90
+reg	5852	bg2_hs	300
+reg	5853	bg1_hs	89
+reg	5853	bg2_hs	302
+reg	5854	bg1_hs	88
+reg	5854	bg2_hs	304
+reg	5855	bg1_hs	87
+reg	5855	bg2_hs	306
+reg	5856	bg1_hs	86
+reg	5856	bg2_hs	308
+reg	5857	bg1_hs	85
+reg	5857	bg2_hs	310
+reg	5858	bg1_hs	84
+reg	5858	bg2_hs	312
+reg	5859	bg1_hs	83
+reg	5859	bg2_hs	314
+reg	5860	bg1_hs	82
+reg	5860	bg2_hs	316
+reg	5861	bg1_hs	81
+reg	5861	bg2_hs	318
+reg	5862	bg1_hs	80
+reg	5862	bg2_hs	320
+reg	5863	bg1_hs	79
+reg	5863	bg2_hs	322
+reg	5864	bg1_hs	78
+reg	5864	bg2_hs	324
+reg	5865	bg1_hs	77
+reg	5865	bg2_hs	326
+reg	5866	bg1_hs	76
+reg	5866	bg2_hs	328
+reg	5867	bg1_hs	75
+reg	5867	bg2_hs	330
+reg	5868	bg1_hs	74
+reg	5868	bg2_hs	332
+reg	5869	bg1_hs	73
+reg	5869	bg2_hs	334
+reg	5870	bg1_hs	72
+reg	5870	bg2_hs	336
+reg	5871	bg1_hs	71
+reg	5871	bg2_hs	338
+reg	5872	bg1_hs	70
+reg	5872	bg2_hs	340
+reg	5873	bg1_hs	69
+reg	5873	bg2_hs	342
+reg	5874	bg1_hs	68
+reg	5874	bg2_hs	344
+reg	5875	bg1_hs	67
+reg	5875	bg2_hs	346
+reg	5876	bg1_hs	66
+reg	5876	bg2_hs	348
+reg	5877	bg1_hs	65
+reg	5877	bg2_hs	350
+reg	5878	bg1_hs	64
+reg	5878	bg2_hs	352
+reg	5879	bg1_hs	63
+reg	5879	bg2_hs	354
+reg	5880	bg1_hs	62
+reg	5880	bg2_hs	356
+reg	5881	bg1_hs	61
+reg	5881	bg2_hs	358
+reg	5882	bg1_hs	60
+reg	5882	bg2_hs	360
+reg	5883	bg1_hs	59
+reg	5883	bg2_hs	362
+reg	5884	bg1_hs	58
+reg	5884	bg2_hs	364
+reg	5885	bg1_hs	57
+reg	5885	bg2_hs	366
+reg	5886	bg1_hs	56
+reg	5886	bg2_hs	368
+reg	5887	bg1_hs	55
+reg	5887	bg2_hs	370
+reg	5888	bg1_hs	54
+reg	5888	bg2_hs	372
+reg	5889	bg1_hs	53
+reg	5889	bg2_hs	374
+reg	5890	bg1_hs	52
+reg	5890	bg2_hs	376
+reg	5891	bg1_hs	51
+reg	5891	bg2_hs	378
+reg	5892	bg1_hs	50
+reg	5892	bg2_hs	380
+reg	5893	bg1_hs	49
+reg	5893	bg2_hs	382
+reg	5894	bg1_hs	48
+reg	5894	bg2_hs	384
+reg	5895	bg1_hs	47
+reg	5895	bg2_hs	386
+reg	5896	bg1_hs	46
+reg	5896	bg2_hs	388
+reg	5897	bg1_hs	45
+reg	5897	bg2_hs	390
+reg	5898	bg1_hs	44
+reg	5898	bg2_hs	392
+reg	5899	bg1_hs	43
+reg	5899	bg2_hs	394
+reg	5900	bg1_hs	42
+reg	5900	bg2_hs	396
+reg	5901	bg1_hs	41
+reg	5901	bg2_hs	398
+reg	5902	bg1_hs	40
+reg	5902	bg2_hs	400
+reg	5903	bg1_hs	39
+reg	5903	bg2_hs	402
+reg	5904	bg1_hs	38
+reg	5904	bg2_hs	404
+reg	5905	bg1_hs	37
+reg	5905	bg2_hs	406
+reg	5906	bg1_hs	36
+reg	5906	bg2_hs	408
+reg	5907	bg1_hs	35
+reg	5907	bg2_hs	410
+reg	5908	bg1_hs	34
+reg	5908	bg2_hs	412
+reg	5909	bg1_hs	33
+reg	5909	bg2_hs	414
+reg	5910	bg1_hs	32
+reg	5910	bg2_hs	416
+reg	5911	bg1_hs	31
+reg	5911	bg2_hs	418
+reg	5912	bg1_hs	30
+reg	5912	bg2_hs	420
+reg	5913	bg1_hs	29
+reg	5913	bg2_hs	422
+reg	5914	bg1_hs	28
+reg	5914	bg2_hs	424
+reg	5915	bg1_hs	27
+reg	5915	bg2_hs	426
+reg	5916	bg1_hs	26
+reg	5916	bg2_hs	428
+reg	5917	bg1_hs	25
+reg	5917	bg2_hs	430
+reg	5918	bg1_hs	24
+reg	5918	bg2_hs	432
+reg	5919	bg1_hs	23
+reg	5919	bg2_hs	434
+reg	5920	bg1_hs	22
+reg	5920	bg2_hs	436
+reg	5921	bg1_hs	21
+reg	5921	bg2_hs	438
+reg	5922	bg1_hs	20
+reg	5922	bg2_hs	440
+reg	5923	bg1_hs	19
+reg	5923	bg2_hs	442
+reg	5924	bg1_hs	18
+reg	5924	bg2_hs	444
+reg	5925	bg1_hs	17
+reg	5925	bg2_hs	446
+reg	5926	bg1_hs	16
+reg	5926	bg2_hs	448
+reg	5927	bg1_hs	15
+reg	5927	bg2_hs	450
+reg	5928	bg1_hs	14
+reg	5928	bg2_hs	452
+reg	5929	bg1_hs	13
+reg	5929	bg2_hs	454
+reg	5930	bg1_hs	12
+reg	5930	bg2_hs	456
+reg	5931	bg1_hs	11
+reg	5931	bg2_hs	458
+reg	5932	bg1_hs	10
+reg	5932	bg2_hs	460
+reg	5933	bg1_hs	9
+reg	5933	bg2_hs	462
+reg	5934	bg1_hs	8
+reg	5934	bg2_hs	464
+reg	5935	bg1_hs	7
+reg	5935	bg2_hs	466
+reg	5936	bg1_hs	6
+reg	5936	bg2_hs	468
+reg	5937	bg1_hs	5
+reg	5937	bg2_hs	470
+reg	5938	bg1_hs	4
+reg	5938	bg2_hs	472
+reg	5939	bg1_hs	3
+reg	5939	bg2_hs	474
+reg	5940	bg1_hs	2
+reg	5940	bg2_hs	476
+reg	5941	bg1_hs	1
+reg	5941	bg2_hs	478
+reg	5942	bg1_hs	0
+reg	5942	bg2_hs	480
+reg	5943	bg2_hs	482
+reg	5944	bg2_hs	484
+reg	5945	bg2_hs	486
+reg	5946	bg2_hs	488
+reg	5947	bg2_hs	490
+reg	5948	bg2_hs	492
+reg	5949	bg2_hs	494
+reg	5950	bg2_hs	496
+reg	5951	bg2_hs	498
+reg	5952	bg2_hs	500
+reg	5953	bg2_hs	502
+reg	5954	bg2_hs	504
+reg	5955	bg2_hs	506
+reg	5956	bg2_hs	508
+win	3738	-	-
+win	3741	255	254
+win	3980	63	65
+win	3981	62	66
+win	3982	61	67
+win	3983	60	68
+win	3984	59	69
+win	3985	58	70
+win	3986	57	71
+win	3987	56	72
+win	3988	55	73
+win	3989	54	74
+win	3990	53	75
+win	3991	52	76
+win	3992	51	77
+win	3993	50	78
+win	3994	49	79
+win	3995	48	80
+win	3996	47	81
+win	3997	46	82
+win	3998	45	83
+win	3999	44	84
+win	4000	43	85
+win	4001	42	86
+win	4002	41	87
+win	4003	40	88
+win	4004	39	89
+win	4005	38	90
+win	4006	37	91
+win	4007	36	92
+win	4008	35	93
+win	4009	34	94
+win	4010	33	95
+win	4011	32	96
+win	4012	31	97
+win	4013	30	98
+win	4014	29	99
+win	4015	28	100
+win	4016	27	101
+win	4017	26	102
+win	4018	25	103
+win	4019	24	104
+win	4020	23	105
+win	4021	22	106
+win	4022	21	107
+win	4023	20	108
+win	4024	19	109
+win	4025	18	110
+win	4026	17	111
+win	4027	16	112
+win	4028	15	113
+win	4029	14	114
+win	4030	13	115
+win	4031	12	116
+win	4032	11	117
+win	4033	10	118
+win	4034	9	119
+job	367	bg3_font
+job	367	licence
+cg	367	0x00	load	hud
+cg	367	0x20	load	title_text
+cg	367	0x40	fill	0x7fff	32
+cg	367	0x60	fill	0x7fff	32
+cg	367	0x80	fill	0x7fff	32
+cg	367	0xa0	fill	0x7fff	32
+cg	367	0xc0	fill	0x7fff	32
+cg	367	0xe0	fill	0x7fff	32
+cg	367	0x100	fill	0x7fff	32
+cg	367	0x120	fill	0x7fff	32
+cg	367	0x140	fill	0x7fff	32
+cg	367	0x160	fill	0x7fff	32
+cg	367	0x180	fill	0x7fff	32
+cg	367	0x1a0	fill	0x7fff	32
+cg	367	0x1c0	fill	0x7fff	32
+cg	367	0x1e0	fill	0x7fff	32
+cg	369	0x20	fill	0x0000	32
+job	370	logo
+rom	370	0x518a	0x83d82a	24
+rom	370	0x51aa	0x83d842	24
+rom	370	0x51ca	0x83d85a	24
+cg	380	0x20	load	bg3_e480	fade	30
+cg	381	0x20	load	bg3_e480	fade	29
+cg	382	0x20	load	bg3_e480	fade	28
+cg	383	0x20	load	bg3_e480	fade	27
+cg	384	0x20	load	bg3_e480	fade	26
+cg	385	0x20	load	bg3_e480	fade	25
+cg	386	0x20	load	bg3_e480	fade	24
+cg	387	0x20	load	bg3_e480	fade	23
+cg	388	0x20	load	bg3_e480	fade	22
+cg	389	0x20	load	bg3_e480	fade	21
+cg	390	0x20	load	bg3_e480	fade	20
+cg	391	0x20	load	bg3_e480	fade	19
+cg	392	0x20	load	bg3_e480	fade	18
+cg	393	0x20	load	bg3_e480	fade	17
+cg	394	0x20	load	bg3_e480	fade	16
+cg	395	0x20	load	bg3_e480	fade	15
+cg	396	0x20	load	bg3_e480	fade	14
+cg	397	0x20	load	bg3_e480	fade	13
+cg	398	0x20	load	bg3_e480	fade	12
+cg	399	0x20	load	bg3_e480	fade	11
+cg	400	0x20	load	bg3_e480	fade	10
+cg	401	0x20	load	bg3_e480	fade	9
+cg	402	0x20	load	bg3_e480	fade	8
+cg	403	0x20	load	bg3_e480	fade	7
+cg	404	0x20	load	bg3_e480	fade	6
+cg	405	0x20	load	bg3_e480	fade	5
+cg	406	0x20	load	bg3_e480	fade	4
+cg	407	0x20	load	bg3_e480	fade	3
+cg	408	0x20	load	bg3_e480	fade	2
+cg	409	0x20	load	bg3_e480	fade	1
+cg	410	0x20	load	bg3_e480
+cg	489	0x20	w7f	0x7fe4a0	32
+cg	494	0x20	w7f	0x7fe4c0	32
+cg	496	0x20	w7f	0x7fe4e0	32
+cg	500	0x20	w7f	0x7fe4c0	32
+cg	502	0x20	w7f	0x7fe4a0	32
+cg	507	0x20	load	bg3_e480
+cg	627	0x20	load	bg3_e480	fade	1
+cg	628	0x20	load	bg3_e480	fade	2
+cg	629	0x20	load	bg3_e480	fade	3
+cg	630	0x20	load	bg3_e480	fade	4
+cg	631	0x20	load	bg3_e480	fade	5
+cg	632	0x20	load	bg3_e480	fade	6
+cg	633	0x20	load	bg3_e480	fade	7
+cg	634	0x20	load	bg3_e480	fade	8
+cg	635	0x20	load	bg3_e480	fade	9
+cg	636	0x20	load	bg3_e480	fade	10
+cg	637	0x20	load	bg3_e480	fade	11
+cg	638	0x20	load	bg3_e480	fade	12
+cg	639	0x20	load	bg3_e480	fade	13
+cg	640	0x20	load	bg3_e480	fade	14
+cg	641	0x20	load	bg3_e480	fade	15
+cg	642	0x20	load	bg3_e480	fade	16
+cg	643	0x20	load	bg3_e480	fade	17
+cg	644	0x20	load	bg3_e480	fade	18
+cg	645	0x20	load	bg3_e480	fade	19
+cg	646	0x20	load	bg3_e480	fade	20
+cg	647	0x20	load	bg3_e480	fade	21
+cg	648	0x20	load	bg3_e480	fade	22
+cg	649	0x20	load	bg3_e480	fade	23
+cg	650	0x20	load	bg3_e480	fade	24
+cg	651	0x20	load	bg3_e480	fade	25
+cg	652	0x20	load	bg3_e480	fade	26
+cg	653	0x20	load	bg3_e480	fade	27
+cg	654	0x20	load	bg3_e480	fade	28
+cg	655	0x20	load	bg3_e480	fade	29
+cg	656	0x20	load	bg3_e480	fade	30
+cg	657	0x20	fill	0x0000	32
+page	659	0x5000	0	-1
+job	662	scene_font
+cg	662	0x20	load	title_text
+job	671	area	26
+page	673	0x5000	26	0
+page	673	0x5c00	26	1
+cg	673	0x40	setrow	59	0
+cg	673	0x60	setrow	59	1
+cg	673	0x80	setrow	59	2
+cg	673	0xa0	setrow	59	3
+cg	673	0xc0	fill	0x0000	32
+cg	673	0xe0	fill	0x0000	32
+page	920	0x5000	26	-1
+page	920	0x5c00	26	-1
+job	930	area	27
+page	933	0x5000	27	0
+page	934	0x5800	27	0
+cg	934	0x40	setrow	60	0
+cg	934	0x60	setrow	60	1
+cg	934	0x80	setrow	60	2
+cg	934	0xa0	setrow	60	3
+cg	1091	0x40	blend	60	65	240
+cg	1091	0x60	blend	60	65	240
+cg	1091	0x80	blend	60	65	240
+cg	1091	0xa0	blend	60	65	240
+cg	1091	0xc0	blend	60	65	239
+cg	1095	0x40	blend	60	65	224
+cg	1095	0x60	blend	60	65	224
+cg	1095	0x80	blend	60	65	224
+cg	1095	0xa0	blend	60	65	224
+cg	1095	0xc0	blend	60	65	223
+cg	1099	0x40	blend	60	65	208
+cg	1099	0x60	blend	60	65	208
+cg	1099	0x80	blend	60	65	207
+cg	1099	0xa0	blend	60	65	208
+cg	1099	0xc0	blend	60	65	208
+cg	1103	0x40	blend	60	65	192
+cg	1103	0x60	blend	60	65	192
+cg	1103	0x80	blend	60	65	192
+cg	1103	0xa0	blend	60	65	192
+cg	1103	0xc0	blend	60	65	190
+cg	1107	0x40	blend	60	65	176
+cg	1107	0x60	blend	60	65	176
+cg	1107	0x80	blend	60	65	176
+cg	1107	0xa0	blend	60	65	176
+cg	1107	0xc0	blend	60	65	176
+cg	1111	0x40	blend	60	65	160
+cg	1111	0x60	blend	60	65	160
+cg	1111	0x80	blend	60	65	160
+cg	1111	0xa0	blend	60	65	160
+cg	1111	0xc0	blend	60	65	159
+cg	1115	0x40	blend	60	65	144
+cg	1115	0x60	blend	60	65	144
+cg	1115	0x80	blend	60	65	144
+cg	1115	0xa0	blend	60	65	144
+cg	1115	0xc0	blend	60	65	144
+cg	1119	0x40	blend	60	65	128
+cg	1119	0x60	blend	60	65	128
+cg	1119	0x80	blend	60	65	128
+cg	1119	0xa0	blend	60	65	128
+cg	1119	0xc0	blend	60	65	123
+cg	1123	0x40	blend	60	65	112
+cg	1123	0x60	blend	60	65	112
+cg	1123	0x80	blend	60	65	112
+cg	1123	0xa0	blend	60	65	112
+cg	1123	0xc0	blend	60	65	112
+cg	1127	0x40	blend	60	65	96
+cg	1127	0x60	blend	60	65	96
+cg	1127	0x80	blend	60	65	96
+cg	1127	0xa0	blend	60	65	96
+cg	1127	0xc0	blend	60	65	95
+cg	1131	0x40	blend	60	65	80
+cg	1131	0x60	blend	60	65	80
+cg	1131	0x80	blend	60	65	80
+cg	1131	0xa0	blend	60	65	80
+cg	1131	0xc0	blend	60	65	79
+cg	1135	0x40	blend	60	65	64
+cg	1135	0x60	blend	60	65	64
+cg	1135	0x80	blend	60	65	64
+cg	1135	0xa0	blend	60	65	64
+cg	1135	0xc0	blend	60	65	62
+cg	1139	0x40	blend	60	65	48
+cg	1139	0x60	blend	60	65	48
+cg	1139	0x80	blend	60	65	47
+cg	1139	0xa0	blend	60	65	48
+cg	1139	0xc0	blend	60	65	46
+cg	1143	0x40	blend	60	65	32
+cg	1143	0x60	blend	60	65	32
+cg	1143	0x80	blend	60	65	32
+cg	1143	0xa0	blend	60	65	32
+cg	1143	0xc0	blend	60	65	31
+cg	1147	0x40	blend	60	65	16
+cg	1147	0x60	blend	60	65	16
+cg	1147	0x80	blend	60	65	16
+cg	1147	0xa0	blend	60	65	16
+cg	1147	0xc0	blend	60	65	15
+cg	1150	0x40	setrow	65	0
+cg	1150	0x60	setrow	65	1
+cg	1150	0x80	setrow	65	2
+cg	1150	0xa0	setrow	65	3
+cg	1150	0xc0	setrow	65	4
+cg	1154	0xc0	fill	0x0000	32
+chars	1157	0x4c04	0x83dcf4	24	0x3000	pair
+block	1164	0x5dc0	27	512	112	32	12
+block	1172	0x5dc0	27	768	112	32	12
+block	1180	0x5dc0	27	256	112	32	12
+block	1188	0x5dc0	27	512	112	32	12
+chars	1189	0x4c44	0x83dd0c	24	0x3000	pair
+block	1196	0x5dc0	27	768	112	32	12
+block	1204	0x5dc0	27	256	112	32	12
+block	1212	0x5dc0	27	512	112	32	12
+block	1220	0x5dc0	27	768	112	32	12
+chars	1221	0x4c84	0x83dd24	24	0x3000	pair
+block	1228	0x5dc0	27	256	112	32	12
+block	1236	0x5dc0	27	512	112	32	12
+block	1244	0x5dc0	27	768	112	32	12
+block	1252	0x5dc0	27	256	112	32	12
+chars	1253	0x4cc4	0x83dd3c	24	0x3000	pair
+block	1260	0x5dc0	27	512	112	32	12
+block	1268	0x5dc0	27	768	112	32	12
+block	1276	0x5dc0	27	256	112	32	12
+block	1284	0x5dc0	27	512	112	32	12
+fill	1285	0x4d04	24	0x3000
+fill	1285	0x4d24	24	0x3040
+block	1292	0x5dc0	27	768	112	32	12
+block	1300	0x5dc0	27	256	112	32	12
+block	1308	0x5dc0	27	512	112	32	12
+block	1316	0x5dc0	27	768	112	32	12
+chars	1317	0x4d44	0x83dd54	24	0x3000	pair
+block	1324	0x5dc0	27	256	112	32	12
+block	1332	0x5dc0	27	512	112	32	12
+block	1340	0x5dc0	27	768	112	32	12
+cg	1345	0xc0	setrow	65	4	fade	29
+block	1348	0x5dc0	27	256	112	32	12
+chars	1349	0x4d84	0x83dd6c	24	0x3000	pair
+cg	1349	0xc0	setrow	65	4	fade	28
+cg	1353	0xc0	setrow	65	4	fade	27
+block	1356	0x5dc0	27	512	112	32	12
+cg	1357	0xc0	setrow	65	4	fade	26
+cg	1361	0xc0	setrow	65	4	fade	25
+block	1364	0x5dc0	27	768	112	32	12
+cg	1365	0xc0	setrow	65	4	fade	24
+cg	1369	0xc0	setrow	65	4	fade	23
+block	1372	0x5dc0	27	256	112	32	12
+cg	1373	0xc0	setrow	65	4	fade	22
+cg	1377	0xc0	setrow	65	4	fade	21
+block	1380	0x5dc0	27	512	112	32	12
+chars	1381	0x4dc4	0x83dd84	24	0x3000	pair
+cg	1381	0xc0	setrow	65	4	fade	20
+cg	1385	0xc0	setrow	65	4	fade	19
+block	1388	0x5dc0	27	768	112	32	12
+cg	1389	0xc0	setrow	65	4	fade	18
+cg	1393	0xc0	setrow	65	4	fade	17
+block	1396	0x5dc0	27	256	112	32	12
+cg	1397	0xc0	setrow	65	4	fade	16
+cg	1401	0xc0	setrow	65	4	fade	15
+block	1404	0x5dc0	27	512	112	32	12
+cg	1405	0xc0	setrow	65	4	fade	14
+cg	1409	0xc0	setrow	65	4	fade	13
+block	1412	0x5dc0	27	768	112	32	12
+chars	1413	0x4e04	0x83dd9c	24	0x3000	pair
+cg	1413	0xc0	setrow	65	4	fade	12
+cg	1417	0xc0	setrow	65	4	fade	11
+block	1420	0x5dc0	27	256	112	32	12
+cg	1421	0xc0	setrow	65	4	fade	10
+cg	1425	0xc0	setrow	65	4	fade	9
+block	1428	0x5dc0	27	512	112	32	12
+cg	1429	0xc0	setrow	65	4	fade	8
+cg	1433	0xc0	setrow	65	4	fade	7
+block	1436	0x5dc0	27	768	112	32	12
+cg	1437	0xc0	setrow	65	4	fade	6
+cg	1441	0xc0	setrow	65	4	fade	5
+block	1444	0x5dc0	27	256	112	32	12
+fill	1445	0x4e44	24	0x3000
+fill	1445	0x4e64	24	0x3040
+cg	1445	0xc0	setrow	65	4	fade	4
+cg	1449	0xc0	setrow	65	4	fade	3
+block	1452	0x5dc0	27	512	112	32	12
+cg	1453	0xc0	setrow	65	4	fade	2
+cg	1457	0xc0	setrow	65	4	fade	1
+block	1460	0x5dc0	27	768	112	32	12
+cg	1461	0xc0	setrow	65	4
+block	1468	0x5dc0	27	256	112	32	12
+block	1476	0x5dc0	27	512	112	32	12
+chars	1477	0x4e84	0x83ddb4	24	0x3000	pair
+block	1484	0x5dc0	27	768	112	32	12
+block	1492	0x5dc0	27	256	112	32	12
+block	1500	0x5dc0	27	512	112	32	12
+block	1508	0x5dc0	27	768	112	32	12
+chars	1509	0x4ec4	0x83ddcc	24	0x3000	pair
+block	1516	0x5dc0	27	256	112	32	12
+block	1524	0x5dc0	27	512	112	32	12
+block	1532	0x5dc0	27	768	112	32	12
+block	1540	0x5dc0	27	256	112	32	12
+chars	1541	0x4f04	0x83dde4	24	0x3000	pair
+block	1548	0x5dc0	27	512	112	32	12
+block	1556	0x5dc0	27	768	112	32	12
+block	1564	0x5dc0	27	256	112	32	12
+block	1572	0x5dc0	27	512	112	32	12
+chars	1573	0x4f44	0x83ddfc	24	0x3000	pair
+block	1580	0x5dc0	27	768	112	32	12
+block	1588	0x5dc0	27	256	112	32	12
+block	1596	0x5dc0	27	512	112	32	12
+block	1604	0x5dc0	27	768	112	32	12
+chars	1605	0x4f84	0x83de14	24	0x3000	pair
+block	1612	0x5dc0	27	256	112	32	12
+block	1620	0x5dc0	27	512	112	32	12
+block	1628	0x5dc0	27	768	112	32	12
+block	1636	0x5dc0	27	256	112	32	12
+chars	1637	0x4fc4	0x83de2c	24	0x3000	pair
+block	1644	0x5dc0	27	512	112	32	12
+block	1652	0x5dc0	27	768	112	32	12
+block	1660	0x5dc0	27	256	112	32	12
+block	1668	0x5dc0	27	512	112	32	12
+fill	1669	0x4c04	24	0x3000
+fill	1669	0x4c24	24	0x3040
+block	1676	0x5dc0	27	768	112	32	12
+block	1684	0x5dc0	27	256	112	32	12
+block	1692	0x5dc0	27	512	112	32	12
+block	1700	0x5dc0	27	768	112	32	12
+fill	1701	0x4c44	24	0x3000
+fill	1701	0x4c64	24	0x3040
+block	1708	0x5dc0	27	256	112	32	12
+block	1716	0x5dc0	27	512	112	32	12
+block	1724	0x5dc0	27	768	112	32	12
+block	1732	0x5dc0	27	256	112	32	12
+fill	1733	0x4c84	23	0x3000
+fill	1733	0x4ca4	23	0x3040
+block	1740	0x5dc0	27	512	112	32	12
+block	1748	0x5dc0	27	768	112	32	12
+block	1756	0x5dc0	27	256	112	32	12
+block	1764	0x5dc0	27	512	112	32	12
+fill	1765	0x4cc4	7	0x3000
+fill	1765	0x4ce4	7	0x3040
+block	1772	0x5dc0	27	768	112	32	12
+block	1780	0x5dc0	27	256	112	32	12
+block	1788	0x5dc0	27	512	112	32	12
+block	1796	0x5dc0	27	768	112	32	12
+block	1804	0x5dc0	27	256	112	32	12
+block	1812	0x5dc0	27	512	112	32	12
+block	1820	0x5dc0	27	768	112	32	12
+block	1828	0x5dc0	27	256	112	32	12
+fill	1829	0x4d44	24	0x3000
+fill	1829	0x4d64	24	0x3040
+block	1836	0x5dc0	27	512	112	32	12
+block	1844	0x5dc0	27	768	112	32	12
+block	1852	0x5dc0	27	256	112	32	12
+block	1860	0x5dc0	27	512	112	32	12
+fill	1861	0x4d84	23	0x3000
+fill	1861	0x4da4	23	0x3040
+block	1868	0x5dc0	27	768	112	32	12
+block	1876	0x5dc0	27	256	112	32	12
+block	1884	0x5dc0	27	512	112	32	12
+block	1892	0x5dc0	27	768	112	32	12
+fill	1893	0x4dc4	20	0x3000
+fill	1893	0x4de4	20	0x3040
+block	1900	0x5dc0	27	256	112	32	12
+block	1908	0x5dc0	27	512	112	32	12
+block	1916	0x5dc0	27	768	112	32	12
+block	1924	0x5dc0	27	256	112	32	12
+fill	1925	0x4e04	18	0x3000
+fill	1925	0x4e24	18	0x3040
+block	1932	0x5dc0	27	512	112	32	12
+block	1940	0x5dc0	27	768	112	32	12
+block	1948	0x5dc0	27	256	112	32	12
+block	1956	0x5dc0	27	512	112	32	12
+block	1964	0x5dc0	27	768	112	32	12
+block	1972	0x5dc0	27	256	112	32	12
+block	1980	0x5dc0	27	512	112	32	12
+block	1988	0x5dc0	27	768	112	32	12
+fill	1989	0x4e84	20	0x3000
+fill	1989	0x4ea4	20	0x3040
+block	1996	0x5dc0	27	256	112	32	12
+block	2004	0x5dc0	27	512	112	32	12
+block	2012	0x5dc0	27	768	112	32	12
+block	2020	0x5dc0	27	256	112	32	12
+fill	2021	0x4ec4	21	0x3000
+fill	2021	0x4ee4	21	0x3040
+block	2028	0x5dc0	27	512	112	32	12
+block	2036	0x5dc0	27	768	112	32	12
+block	2044	0x5dc0	27	256	112	32	12
+block	2052	0x5dc0	27	512	112	32	12
+fill	2053	0x4f04	18	0x3000
+fill	2053	0x4f24	18	0x3040
+block	2060	0x5dc0	27	768	112	32	12
+block	2068	0x5dc0	27	256	112	32	12
+block	2076	0x5dc0	27	512	112	32	12
+block	2084	0x5dc0	27	768	112	32	12
+block	2092	0x5dc0	27	256	112	32	12
+block	2100	0x5dc0	27	512	112	32	12
+block	2108	0x5dc0	27	768	112	32	12
+block	2116	0x5dc0	27	256	112	32	12
+block	2124	0x5dc0	27	512	112	32	12
+block	2132	0x5dc0	27	768	112	32	12
+block	2140	0x5dc0	27	256	112	32	12
+block	2148	0x5dc0	27	512	112	32	12
+block	2156	0x5dc0	27	768	112	32	12
+block	2164	0x5dc0	27	256	112	32	12
+block	2172	0x5dc0	27	512	112	32	12
+page	2180	0x5000	27	-1
+page	2180	0x5800	27	-1
+page	2180	0x5c00	27	-1
+fill	2180	0x4c04	24	0x0000
+fill	2180	0x4c24	24	0x0000
+fill	2180	0x4c44	24	0x0000
+fill	2180	0x4c64	24	0x0000
+fill	2180	0x4c84	24	0x0000
+fill	2180	0x4ca4	24	0x0000
+fill	2180	0x4cc4	24	0x0000
+fill	2180	0x4ce4	24	0x0000
+fill	2180	0x4d04	24	0x0000
+fill	2180	0x4d24	24	0x0000
+fill	2180	0x4d44	24	0x0000
+fill	2180	0x4d64	24	0x0000
+fill	2180	0x4d84	24	0x0000
+fill	2180	0x4da4	24	0x0000
+fill	2180	0x4dc4	24	0x0000
+fill	2180	0x4de4	24	0x0000
+fill	2180	0x4e04	24	0x0000
+fill	2180	0x4e24	24	0x0000
+fill	2180	0x4e44	24	0x0000
+fill	2180	0x4e64	24	0x0000
+fill	2180	0x4e84	24	0x0000
+fill	2180	0x4ea4	24	0x0000
+fill	2180	0x4ec4	24	0x0000
+fill	2180	0x4ee4	24	0x0000
+fill	2180	0x4f04	24	0x0000
+fill	2180	0x4f24	24	0x0000
+fill	2180	0x4f44	18	0x0000
+fill	2181	0x4c00	1024	0x0000
+job	2184	area	28
+page	2185	0x5000	28	0
+cg	2185	0x40	setrow	61	0
+cg	2185	0x60	setrow	61	1
+cg	2185	0x80	fill	0x0000	32
+cg	2185	0xa0	fill	0x0000	32
+cg	2185	0xc0	fill	0x0000	32
+cg	2187	0x40	fill	0x0000	32
+cg	2402	0x40	setrow	61	0
+cg	2410	0x40	setrow	61	1
+cg	2418	0x40	fill	0x0000	32
+cg	2450	0x40	setrow	61	0
+cg	2458	0x40	setrow	61	1
+cg	2466	0x40	fill	0x0000	32
+cg	2474	0x40	setrow	61	0
+cg	2482	0x40	setrow	61	1
+cg	2490	0x40	fill	0x0000	32
+cg	2498	0x40	setrow	61	0
+cg	2506	0x40	setrow	61	1
+cg	2514	0x40	fill	0x0000	32
+page	2667	0x5000	28	-1
+job	2673	area	29
+page	2674	0x5000	29	0
+page	2675	0x5c00	29	1
+cg	2675	0x40	setrow	62	0
+cg	2675	0x60	setrow	62	1
+cg	2675	0x80	setrow	62	2
+cg	2675	0xa0	setrow	62	3
+cg	2675	0xc0	setrow	62	4
+cg	2675	0xe0	setrow	62	5
+chars	2833	0x4c04	0x83de78	24	0x3000	pair
+chars	2865	0x4c44	0x83de90	24	0x3000	pair
+chars	2897	0x4c84	0x83dea8	24	0x3000	pair
+chars	2929	0x4cc4	0x83dec0	24	0x3000	pair
+chars	2961	0x4d04	0x83ded8	24	0x3000	pair
+chars	2993	0x4d44	0x83def0	24	0x3000	pair
+chars	3025	0x4d84	0x83df08	24	0x3000	pair
+fill	3057	0x4dc4	24	0x3000
+fill	3057	0x4de4	24	0x3040
+chars	3089	0x4e04	0x83df20	24	0x3000	pair
+chars	3121	0x4e44	0x83df38	24	0x3000	pair
+chars	3153	0x4e84	0x83df50	24	0x3000	pair
+chars	3185	0x4ec4	0x83df68	24	0x3000	pair
+fill	3217	0x4f04	24	0x3000
+fill	3217	0x4f24	24	0x3040
+fill	3249	0x4f44	24	0x3000
+fill	3249	0x4f64	24	0x3040
+fill	3281	0x4f84	24	0x3000
+fill	3281	0x4fa4	24	0x3040
+fill	3313	0x4fc4	24	0x3000
+fill	3313	0x4fe4	24	0x3040
+fill	3345	0x4c04	22	0x3000
+fill	3345	0x4c24	22	0x3040
+fill	3377	0x4c44	24	0x3000
+fill	3377	0x4c64	24	0x3040
+fill	3409	0x4c84	20	0x3000
+fill	3409	0x4ca4	20	0x3040
+fill	3441	0x4cc4	22	0x3000
+fill	3441	0x4ce4	22	0x3040
+fill	3473	0x4d04	18	0x3000
+fill	3473	0x4d24	18	0x3040
+fill	3505	0x4d44	21	0x3000
+fill	3505	0x4d64	21	0x3040
+fill	3537	0x4d84	18	0x3000
+fill	3537	0x4da4	18	0x3040
+fill	3601	0x4e04	23	0x3000
+fill	3601	0x4e24	23	0x3040
+page	3727	0x5000	29	-1
+page	3727	0x5c00	29	-1
+fill	3727	0x4c04	24	0x0000
+fill	3727	0x4c24	24	0x0000
+fill	3727	0x4c44	24	0x0000
+fill	3727	0x4c64	24	0x0000
+fill	3727	0x4c84	24	0x0000
+fill	3727	0x4ca4	24	0x0000
+fill	3727	0x4cc4	24	0x0000
+fill	3727	0x4ce4	24	0x0000
+fill	3727	0x4d04	24	0x0000
+fill	3727	0x4d24	24	0x0000
+fill	3727	0x4d44	24	0x0000
+fill	3727	0x4d64	24	0x0000
+fill	3727	0x4d84	24	0x0000
+fill	3727	0x4da4	24	0x0000
+fill	3727	0x4dc4	24	0x0000
+fill	3727	0x4de4	24	0x0000
+fill	3727	0x4e04	24	0x0000
+fill	3727	0x4e24	24	0x0000
+fill	3727	0x4e44	24	0x0000
+fill	3727	0x4e64	24	0x0000
+fill	3727	0x4e84	24	0x0000
+fill	3727	0x4ea4	24	0x0000
+fill	3727	0x4ec4	24	0x0000
+fill	3727	0x4ee4	24	0x0000
+fill	3727	0x4f04	24	0x0000
+fill	3727	0x4f24	24	0x0000
+fill	3727	0x4f44	20	0x0000
+fill	3728	0x4c00	1024	0x0000
+job	3735	area	30
+page	3737	0x5400	30	1
+page	3738	0x5800	30	2
+cg	3738	0x40	setrow	63	0
+cg	3738	0x60	setrow	63	1
+cg	3738	0x80	setrow	63	2
+cg	3738	0xa0	setrow	63	3
+cg	3738	0xc0	setrow	63	4
+cg	3738	0xe0	setrow	63	5
+fill	3842	0x4c00	1024	0x2000
+chars	3847	0x4e84	0x83df81	1	0x3800	pair
+chars	3851	0x4e85	0x83df82	1	0x3800	pair
+block	3853	0x5575	30	0	0	4	3
+chars	3855	0x4e86	0x83df83	1	0x3800	pair
+chars	3859	0x4e87	0x83df84	1	0x3800	pair
+chars	3863	0x4e88	0x83df85	1	0x3800	pair
+page	3866	0x5400	30	1
+chars	3867	0x4e89	0x83df86	1	0x3800	pair
+fill	3871	0x4e8a	1	0x3800
+chars	3871	0x4eaa	0x83df87	1	0x3800	bottom
+chars	3875	0x4e8b	0x83df88	1	0x3800	pair
+block	3877	0x5575	30	0	0	4	3
+chars	3879	0x4e8c	0x83df89	1	0x3800	pair
+page	3883	0x5400	30	1
+chars	3883	0x4e8d	0x83df8a	1	0x3800	pair
+chars	3887	0x4e8e	0x83df8b	1	0x3800	pair
+block	3891	0x5575	30	0	0	4	3
+fill	3891	0x4e8f	1	0x3800
+chars	3891	0x4eaf	0x83df8c	1	0x3800	bottom
+chars	3895	0x4e90	0x83df8d	1	0x3800	pair
+chars	3899	0x4e91	0x83df8e	1	0x3800	pair
+page	3903	0x5400	30	1
+fill	3903	0x4e92	1	0x3800
+chars	3903	0x4eb2	0x83df8f	1	0x3800	bottom
+chars	3907	0x4e93	0x83df90	1	0x3800	pair
+chars	3911	0x4e94	0x83df91	1	0x3800	pair
+chars	3915	0x4e95	0x83df92	1	0x3800	pair
+block	3919	0x5575	30	0	0	4	3
+chars	3919	0x4e96	0x83df93	1	0x3800	pair
+chars	3923	0x4e97	0x83df94	1	0x3800	pair
+chars	3931	0x4ec4	0x83df96	1	0x3800	pair
+chars	3935	0x4ec5	0x83df97	1	0x3800	pair
+chars	3939	0x4ec6	0x83df98	1	0x3800	pair
+chars	3943	0x4ec7	0x83df99	1	0x3800	pair
+page	3946	0x5400	30	1
+fill	3947	0x4ec8	1	0x3800
+chars	3947	0x4ee8	0x83df9a	1	0x3800	bottom
+chars	3951	0x4ec9	0x83df9b	1	0x3800	pair
+chars	3955	0x4eca	0x83df9c	1	0x3800	pair
+block	3959	0x5575	30	0	0	4	3
+chars	3959	0x4ecb	0x83df9d	1	0x3800	pair
+chars	3963	0x4ecc	0x83df9e	1	0x3800	pair
+chars	3967	0x4ecd	0x83df9f	1	0x3800	pair
+page	3969	0x5400	30	1
+chars	3971	0x4ece	0x83dfa0	1	0x3800	pair
+chars	3975	0x4ecf	0x83dfa1	1	0x3800	pair
+fill	4044	0x4c00	1024	0x2000
+chars	4049	0x4e84	0x83dfa4	1	0x3400	pair
+chars	4053	0x4e85	0x83dfa5	1	0x3400	pair
+block	4055	0x59a9	30	64	8	2	1
+chars	4057	0x4e86	0x83dfa6	1	0x3400	pair
+chars	4061	0x4e87	0x83dfa7	1	0x3400	pair
+chars	4065	0x4e88	0x83dfa8	1	0x3400	pair
+page	4068	0x5800	30	2
+fill	4069	0x4e89	1	0x3400
+chars	4069	0x4ea9	0x83dfa9	1	0x3400	bottom
+chars	4073	0x4e8a	0x83dfaa	1	0x3400	pair
+chars	4077	0x4e8b	0x83dfab	1	0x3400	pair
+chars	4081	0x4e8c	0x83dfac	1	0x3400	pair
+block	4083	0x59a9	30	64	8	2	1
+chars	4085	0x4e8d	0x83dfad	1	0x3400	pair
+page	4089	0x5800	30	2
+fill	4089	0x4e8e	1	0x3400
+chars	4089	0x4eae	0x83dfae	1	0x3400	bottom
+chars	4093	0x4e8f	0x83dfaf	1	0x3400	pair
+chars	4097	0x4e90	0x83dfb0	1	0x3400	pair
+fill	4101	0x4e91	1	0x3400
+chars	4101	0x4eb1	0x83dfb1	1	0x3400	bottom
+block	4102	0x59a9	30	64	8	2	1
+chars	4105	0x4e92	0x83dfb2	1	0x3400	pair
+chars	4109	0x4e93	0x83dfb3	1	0x3400	pair
+chars	4113	0x4e94	0x83dfb4	1	0x3400	pair
+chars	4117	0x4e95	0x83dfb5	1	0x3400	pair
+chars	4121	0x4e96	0x83dfb6	1	0x3400	pair
+page	4129	0x5800	30	2
+chars	4129	0x4ec4	0x83dfb8	1	0x3400	pair
+chars	4133	0x4ec5	0x83dfb9	1	0x3400	pair
+chars	4137	0x4ec6	0x83dfba	1	0x3400	pair
+block	4139	0x59a9	30	64	8	2	1
+fill	4141	0x4ec7	1	0x3400
+chars	4141	0x4ee7	0x83dfbb	1	0x3400	bottom
+chars	4145	0x4ec8	0x83dfbc	1	0x3400	pair
+page	4147	0x5800	30	2
+chars	4149	0x4ec9	0x83dfbd	1	0x3400	pair
+chars	4153	0x4eca	0x83dfbe	1	0x3400	pair
+block	4155	0x59a9	30	64	8	2	1
+chars	4157	0x4ecb	0x83dfbf	1	0x3400	pair
+fill	4161	0x4ecc	1	0x3400
+chars	4161	0x4eec	0x83dfc0	1	0x3400	bottom
+chars	4165	0x4ecd	0x83dfc1	1	0x3400	pair
+page	4168	0x5800	30	2
+chars	4169	0x4ece	0x83dfc2	1	0x3400	pair
+fill	4173	0x4ecf	1	0x3400
+chars	4173	0x4eef	0x83dfc3	1	0x3400	bottom
+chars	4177	0x4ed0	0x83dfc4	1	0x3400	pair
+chars	4181	0x4ed1	0x83dfc5	1	0x3400	pair
+block	4183	0x59a9	30	64	8	2	1
+chars	4185	0x4ed2	0x83dfc6	1	0x3400	pair
+page	4189	0x5800	30	2
+chars	4189	0x4ed3	0x83dfc7	1	0x3400	pair
+fill	4193	0x4ed4	1	0x3400
+chars	4193	0x4ef4	0x83dfc8	1	0x3400	bottom
+chars	4197	0x4ed5	0x83dfc9	1	0x3400	pair
+chars	4201	0x4ed6	0x83dfca	1	0x3400	pair
+block	4202	0x59a9	30	64	8	2	1
+chars	4205	0x4ed7	0x83dfcb	1	0x3400	pair
+page	4209	0x5800	30	2
+fill	4265	0x4c00	1024	0x2000
+block	4266	0x59a9	30	64	8	2	1
+chars	4266	0x4e84	0x83dfcd	1	0x3400	pair
+chars	4270	0x4e85	0x83dfce	1	0x3400	pair
+page	4274	0x5800	30	2
+chars	4274	0x4e86	0x83dfcf	1	0x3400	pair
+fill	4278	0x4e87	1	0x3400
+chars	4278	0x4ea7	0x83dfd0	1	0x3400	bottom
+chars	4282	0x4e88	0x83dfd1	1	0x3400	pair
+chars	4286	0x4e89	0x83dfd2	1	0x3400	pair
+block	4287	0x59a9	30	64	8	2	1
+chars	4290	0x4e8a	0x83dfd3	1	0x3400	pair
+fill	4294	0x4e8b	1	0x3400
+chars	4294	0x4eab	0x83dfd4	1	0x3400	bottom
+chars	4298	0x4e8c	0x83dfd5	1	0x3400	pair
+page	4302	0x5800	30	2
+chars	4302	0x4e8d	0x83dfd6	1	0x3400	pair
+chars	4306	0x4e8e	0x83dfd7	1	0x3400	pair
+block	4308	0x59a9	30	64	8	2	1
+chars	4310	0x4e8f	0x83dfd8	1	0x3400	pair
+fill	4314	0x4e90	1	0x3400
+chars	4314	0x4eb0	0x83dfd9	1	0x3400	bottom
+chars	4318	0x4e91	0x83dfda	1	0x3400	pair
+page	4321	0x5800	30	2
+chars	4322	0x4e92	0x83dfdb	1	0x3400	pair
+chars	4326	0x4e93	0x83dfdc	1	0x3400	pair
+chars	4330	0x4e94	0x83dfdd	1	0x3400	pair
+fill	4334	0x4e95	1	0x3400
+chars	4334	0x4eb5	0x83dfde	1	0x3400	bottom
+chars	4338	0x4e96	0x83dfdf	1	0x3400	pair
+chars	4342	0x4e97	0x83dfe0	1	0x3400	pair
+chars	4346	0x4e98	0x83dfe1	1	0x3400	pair
+block	4348	0x59a9	30	64	8	2	1
+chars	4350	0x4e99	0x83dfe2	1	0x3400	pair
+page	4358	0x5800	30	2
+chars	4358	0x4ec4	0x83dfe4	1	0x3400	pair
+chars	4362	0x4ec5	0x83dfe5	1	0x3400	pair
+block	4366	0x59a9	30	64	8	2	1
+chars	4366	0x4ec6	0x83dfe6	1	0x3400	pair
+chars	4370	0x4ec7	0x83dfe7	1	0x3400	pair
+page	4374	0x5800	30	2
+chars	4374	0x4ec8	0x83dfe8	1	0x3400	pair
+chars	4378	0x4ec9	0x83dfe9	1	0x3400	pair
+chars	4382	0x4eca	0x83dfea	1	0x3400	pair
+chars	4386	0x4ecb	0x83dfeb	1	0x3400	pair
+block	4387	0x59a9	30	64	8	2	1
+chars	4390	0x4ecc	0x83dfec	1	0x3400	pair
+fill	4394	0x4ecd	1	0x3400
+chars	4394	0x4eed	0x83dfed	1	0x3400	bottom
+chars	4398	0x4ece	0x83dfee	1	0x3400	pair
+page	4402	0x5800	30	2
+chars	4402	0x4ecf	0x83dfef	1	0x3400	pair
+fill	4406	0x4ed0	1	0x3400
+chars	4406	0x4ef0	0x83dff0	1	0x3400	bottom
+block	4408	0x59a9	30	64	8	2	1
+chars	4410	0x4ed1	0x83dff1	1	0x3400	pair
+chars	4414	0x4ed2	0x83dff2	1	0x3400	pair
+chars	4418	0x4ed3	0x83dff3	1	0x3400	pair
+page	4421	0x5800	30	2
+chars	4422	0x4ed4	0x83dff4	1	0x3400	pair
+chars	4426	0x4ed5	0x83dff5	1	0x3400	pair
+chars	4430	0x4ed6	0x83dff6	1	0x3400	pair
+fill	4434	0x4ed7	1	0x3400
+chars	4434	0x4ef7	0x83dff7	1	0x3400	bottom
+chars	4438	0x4ed8	0x83dff8	1	0x3400	pair
+chars	4442	0x4ed9	0x83dff9	1	0x3400	pair
+chars	4446	0x4eda	0x83dffa	1	0x3400	pair
+block	4448	0x59a9	30	64	8	2	1
+chars	4454	0x4f04	0x83dffc	1	0x3400	pair
+page	4458	0x5800	30	2
+chars	4458	0x4f05	0x83dffd	1	0x3400	pair
+chars	4462	0x4f06	0x83dffe	1	0x3400	pair
+block	4466	0x59a9	30	64	8	2	1
+chars	4466	0x4f07	0x83dfff	1	0x3400	pair
+chars	4470	0x4f08	0x83e000	1	0x3400	pair
+page	4474	0x5800	30	2
+chars	4474	0x4f09	0x83e001	1	0x3400	pair
+chars	4478	0x4f0a	0x83e002	1	0x3400	pair
+fill	4538	0x4c00	1024	0x2000
+block	4543	0x5515	30	32	0	4	3
+chars	4547	0x4e84	0x83e006	1	0x3800	pair
+chars	4551	0x4e85	0x83e007	1	0x3800	pair
+chars	4555	0x4e86	0x83e008	1	0x3800	pair
+chars	4559	0x4e87	0x83e009	1	0x3800	pair
+block	4560	0x5575	30	0	0	4	3
+chars	4563	0x4e88	0x83e00a	1	0x3800	pair
+chars	4567	0x4e89	0x83e00b	1	0x3800	pair
+block	4571	0x5575	30	424	88	4	3
+fill	4571	0x4e8a	1	0x3800
+chars	4571	0x4eaa	0x83e00c	1	0x3800	bottom
+chars	4575	0x4e8b	0x83e00d	1	0x3800	pair
+block	4577	0x5575	30	0	0	4	3
+chars	4579	0x4e8c	0x83e00e	1	0x3800	pair
+chars	4583	0x4e8d	0x83e00f	1	0x3800	pair
+block	4585	0x5575	30	424	88	4	3
+fill	4587	0x4e8e	1	0x3800
+chars	4587	0x4eae	0x83e010	1	0x3800	bottom
+chars	4591	0x4e8f	0x83e011	1	0x3800	pair
+chars	4595	0x4e90	0x83e012	1	0x3800	pair
+block	4597	0x5575	30	0	0	4	3
+chars	4599	0x4e91	0x83e013	1	0x3800	pair
+fill	4603	0x4e92	1	0x3800
+chars	4603	0x4eb2	0x83e014	1	0x3800	bottom
+chars	4607	0x4e93	0x83e015	1	0x3800	pair
+chars	4611	0x4e94	0x83e016	1	0x3800	pair
+block	4613	0x5575	30	424	88	4	3
+chars	4615	0x4e95	0x83e017	1	0x3800	pair
+chars	4619	0x4e96	0x83e018	1	0x3800	pair
+fill	4623	0x4e97	1	0x3800
+chars	4623	0x4eb7	0x83e019	1	0x3800	bottom
+chars	4627	0x4e98	0x83e01a	1	0x3800	pair
+chars	4631	0x4e99	0x83e01b	1	0x3800	pair
+chars	4635	0x4e9a	0x83e01c	1	0x3800	pair
+block	4640	0x5575	30	0	0	4	3
+chars	4643	0x4ec4	0x83e01e	1	0x3800	pair
+chars	4647	0x4ec5	0x83e01f	1	0x3800	pair
+chars	4651	0x4ec6	0x83e020	1	0x3800	pair
+block	4653	0x5575	30	424	88	4	3
+chars	4655	0x4ec7	0x83e021	1	0x3800	pair
+chars	4659	0x4ec8	0x83e022	1	0x3800	pair
+block	4663	0x5575	30	0	0	4	3
+fill	4663	0x4ec9	1	0x3800
+chars	4663	0x4ee9	0x83e023	1	0x3800	bottom
+chars	4667	0x4eca	0x83e024	1	0x3800	pair
+chars	4671	0x4ecb	0x83e025	1	0x3800	pair
+block	4675	0x5575	30	424	88	4	3
+chars	4675	0x4ecc	0x83e026	1	0x3800	pair
+fill	4679	0x4ecd	1	0x3800
+chars	4679	0x4eed	0x83e027	1	0x3800	bottom
+block	4683	0x5575	30	0	0	4	3
+chars	4683	0x4ece	0x83e028	1	0x3800	pair
+chars	4687	0x4ecf	0x83e029	1	0x3800	pair
+chars	4691	0x4ed0	0x83e02a	1	0x3800	pair
+block	4693	0x5575	30	424	88	4	3
+chars	4695	0x4ed1	0x83e02b	1	0x3800	pair
+chars	4699	0x4ed2	0x83e02c	1	0x3800	pair
+chars	4703	0x4ed3	0x83e02d	1	0x3800	pair
+block	4706	0x5575	30	0	0	4	3
+chars	4707	0x4ed4	0x83e02e	1	0x3800	pair
+block	4711	0x5575	30	424	88	4	3
+fill	4767	0x4c00	1024	0x2000
+chars	4772	0x4e84	0x83e031	1	0x3400	pair
+chars	4776	0x4e85	0x83e032	1	0x3400	pair
+block	4778	0x59a9	30	64	8	2	1
+chars	4780	0x4e86	0x83e033	1	0x3400	pair
+chars	4784	0x4e87	0x83e034	1	0x3400	pair
+fill	4788	0x4e88	1	0x3400
+chars	4788	0x4ea8	0x83e035	1	0x3400	bottom
+page	4791	0x5800	30	2
+chars	4792	0x4e89	0x83e036	1	0x3400	pair
+chars	4796	0x4e8a	0x83e037	1	0x3400	pair
+chars	4800	0x4e8b	0x83e038	1	0x3400	pair
+chars	4804	0x4e8c	0x83e039	1	0x3400	pair
+block	4806	0x59a9	30	64	8	2	1
+chars	4808	0x4e8d	0x83e03a	1	0x3400	pair
+page	4812	0x5800	30	2
+chars	4812	0x4e8e	0x83e03b	1	0x3400	pair
+chars	4816	0x4e8f	0x83e03c	1	0x3400	pair
+fill	4820	0x4e90	1	0x3400
+chars	4820	0x4eb0	0x83e03d	1	0x3400	bottom
+chars	4824	0x4e91	0x83e03e	1	0x3400	pair
+block	4825	0x59a9	30	64	8	2	1
+chars	4828	0x4e92	0x83e03f	1	0x3400	pair
+chars	4832	0x4e93	0x83e040	1	0x3400	pair
+chars	4836	0x4e94	0x83e041	1	0x3400	pair
+chars	4840	0x4e95	0x83e042	1	0x3400	pair
+chars	4844	0x4e96	0x83e043	1	0x3400	pair
+chars	4848	0x4e97	0x83e044	1	0x3400	pair
+page	4852	0x5800	30	2
+chars	4856	0x4ec4	0x83e046	1	0x3400	pair
+fill	4860	0x4ec5	1	0x3400
+chars	4860	0x4ee5	0x83e047	1	0x3400	bottom
+block	4862	0x59a9	30	64	8	2	1
+chars	4864	0x4ec6	0x83e048	1	0x3400	pair
+chars	4868	0x4ec7	0x83e049	1	0x3400	pair
+page	4870	0x5800	30	2
+chars	4872	0x4ec8	0x83e04a	1	0x3400	pair
+chars	4876	0x4ec9	0x83e04b	1	0x3400	pair
+block	4878	0x59a9	30	64	8	2	1
+chars	4880	0x4eca	0x83e04c	1	0x3400	pair
+fill	4884	0x4ecb	1	0x3400
+chars	4884	0x4eeb	0x83e04d	1	0x3400	bottom
+chars	4888	0x4ecc	0x83e04e	1	0x3400	pair
+page	4891	0x5800	30	2
+chars	4892	0x4ecd	0x83e04f	1	0x3400	pair
+chars	4896	0x4ece	0x83e050	1	0x3400	pair
+fill	4900	0x4ecf	1	0x3400
+chars	4900	0x4eef	0x83e051	1	0x3400	bottom
+chars	4904	0x4ed0	0x83e052	1	0x3400	pair
+block	4906	0x59a9	30	64	8	2	1
+chars	4908	0x4ed1	0x83e053	1	0x3400	pair
+page	4912	0x5800	30	2
+chars	4912	0x4ed2	0x83e054	1	0x3400	pair
+chars	4916	0x4ed3	0x83e055	1	0x3400	pair
+fill	4920	0x4ed4	1	0x3400
+chars	4920	0x4ef4	0x83e056	1	0x3400	bottom
+chars	4924	0x4ed5	0x83e057	1	0x3400	pair
+block	4925	0x59a9	30	64	8	2	1
+chars	4928	0x4ed6	0x83e058	1	0x3400	pair
+chars	4932	0x4ed7	0x83e059	1	0x3400	pair
+fill	4936	0x4ed8	1	0x3400
+chars	4936	0x4ef8	0x83e05a	1	0x3400	bottom
+chars	4940	0x4ed9	0x83e05b	1	0x3400	pair
+chars	4944	0x4eda	0x83e05c	1	0x3400	pair
+chars	4948	0x4edb	0x83e05d	1	0x3400	pair
+page	4952	0x5800	30	2
+chars	4952	0x4f04	0x83e05e	1	0x3400	pair
+chars	4956	0x4f05	0x83e05f	1	0x3400	pair
+chars	4960	0x4f06	0x83e060	1	0x3400	pair
+block	4962	0x59a9	30	64	8	2	1
+chars	4964	0x4f07	0x83e061	1	0x3400	pair
+fill	4968	0x4f08	1	0x3400
+chars	4968	0x4f28	0x83e062	1	0x3400	bottom
+page	4970	0x5800	30	2
+chars	4972	0x4f09	0x83e063	1	0x3400	pair
+chars	4976	0x4f0a	0x83e064	1	0x3400	pair
+block	4978	0x59a9	30	64	8	2	1
+chars	4980	0x4f0b	0x83e065	1	0x3400	pair
+fill	4984	0x4f0c	1	0x3400
+chars	4984	0x4f2c	0x83e066	1	0x3400	bottom
+chars	4988	0x4f0d	0x83e067	1	0x3400	pair
+page	4991	0x5800	30	2
+chars	4992	0x4f0e	0x83e068	1	0x3400	pair
+chars	4996	0x4f0f	0x83e069	1	0x3400	pair
+chars	5000	0x4f10	0x83e06a	1	0x3400	pair
+chars	5004	0x4f11	0x83e06b	1	0x3400	pair
+block	5006	0x59a9	30	64	8	2	1
+chars	5008	0x4f12	0x83e06c	1	0x3400	pair
+page	5012	0x5800	30	2
+chars	5012	0x4f13	0x83e06d	1	0x3400	pair
+fill	5016	0x4f14	1	0x3400
+chars	5016	0x4f34	0x83e06e	1	0x3400	bottom
+chars	5020	0x4f15	0x83e06f	1	0x3400	pair
+chars	5024	0x4f16	0x83e070	1	0x3400	pair
+block	5025	0x59a9	30	64	8	2	1
+chars	5028	0x4f17	0x83e071	1	0x3400	pair
+page	5032	0x5800	30	2
+fill	5088	0x4c00	1024	0x2000
+block	5089	0x59a9	30	64	8	2	1
+chars	5089	0x4e84	0x83e073	1	0x3400	pair
+chars	5093	0x4e85	0x83e074	1	0x3400	pair
+page	5097	0x5800	30	2
+chars	5097	0x4e86	0x83e075	1	0x3400	pair
+chars	5101	0x4e87	0x83e076	1	0x3400	pair
+fill	5105	0x4e88	1	0x3400
+chars	5105	0x4ea8	0x83e077	1	0x3400	bottom
+chars	5109	0x4e89	0x83e078	1	0x3400	pair
+block	5110	0x59a9	30	64	8	2	1
+chars	5113	0x4e8a	0x83e079	1	0x3400	pair
+chars	5117	0x4e8b	0x83e07a	1	0x3400	pair
+chars	5121	0x4e8c	0x83e07b	1	0x3400	pair
+page	5125	0x5800	30	2
+fill	5125	0x4e8d	1	0x3400
+chars	5125	0x4ead	0x83e07c	1	0x3400	bottom
+chars	5129	0x4e8e	0x83e07d	1	0x3400	pair
+block	5131	0x59a9	30	64	8	2	1
+chars	5133	0x4e8f	0x83e07e	1	0x3400	pair
+chars	5137	0x4e90	0x83e07f	1	0x3400	pair
+fill	5141	0x4e91	1	0x3400
+chars	5141	0x4eb1	0x83e080	1	0x3400	bottom
+page	5144	0x5800	30	2
+chars	5145	0x4e92	0x83e081	1	0x3400	pair
+chars	5149	0x4e93	0x83e082	1	0x3400	pair
+chars	5153	0x4e94	0x83e083	1	0x3400	pair
+fill	5157	0x4e95	1	0x3400
+chars	5157	0x4eb5	0x83e084	1	0x3400	bottom
+chars	5161	0x4e96	0x83e085	1	0x3400	pair
+chars	5165	0x4e97	0x83e086	1	0x3400	pair
+chars	5169	0x4e98	0x83e087	1	0x3400	pair
+block	5171	0x59a9	30	64	8	2	1
+chars	5173	0x4e99	0x83e088	1	0x3400	pair
+chars	5177	0x4e9a	0x83e089	1	0x3400	pair
+page	5181	0x5800	30	2
+chars	5185	0x4ec4	0x83e08b	1	0x3400	pair
+block	5189	0x59a9	30	64	8	2	1
+chars	5189	0x4ec5	0x83e08c	1	0x3400	pair
+chars	5193	0x4ec6	0x83e08d	1	0x3400	pair
+page	5197	0x5800	30	2
+chars	5197	0x4ec7	0x83e08e	1	0x3400	pair
+chars	5201	0x4ec8	0x83e08f	1	0x3400	pair
+fill	5205	0x4ec9	1	0x3400
+chars	5205	0x4ee9	0x83e090	1	0x3400	bottom
+chars	5209	0x4eca	0x83e091	1	0x3400	pair
+block	5210	0x59a9	30	64	8	2	1
+chars	5213	0x4ecb	0x83e092	1	0x3400	pair
+chars	5217	0x4ecc	0x83e093	1	0x3400	pair
+chars	5221	0x4ecd	0x83e094	1	0x3400	pair
+page	5225	0x5800	30	2
+chars	5225	0x4ece	0x83e095	1	0x3400	pair
+fill	5285	0x4c00	1024	0x2000
+chars	5290	0x4e84	0x83e098	1	0x3800	pair
+block	5294	0x5575	30	0	0	4	3
+chars	5294	0x4e85	0x83e099	1	0x3800	pair
+chars	5298	0x4e86	0x83e09a	1	0x3800	pair
+fill	5302	0x4e87	1	0x3800
+chars	5302	0x4ea7	0x83e09b	1	0x3800	bottom
+chars	5306	0x4e88	0x83e09c	1	0x3800	pair
+block	5307	0x5575	30	424	88	4	3
+chars	5310	0x4e89	0x83e09d	1	0x3800	pair
+chars	5314	0x4e8a	0x83e09e	1	0x3800	pair
+block	5318	0x5575	30	0	0	4	3
+fill	5318	0x4e8b	1	0x3800
+chars	5318	0x4eab	0x83e09f	1	0x3800	bottom
+chars	5322	0x4e8c	0x83e0a0	1	0x3800	pair
+block	5324	0x5575	30	424	88	4	3
+chars	5326	0x4e8d	0x83e0a1	1	0x3800	pair
+chars	5330	0x4e8e	0x83e0a2	1	0x3800	pair
+block	5332	0x5575	30	0	0	4	3
+chars	5334	0x4e8f	0x83e0a3	1	0x3800	pair
+fill	5338	0x4e90	1	0x3800
+chars	5338	0x4eb0	0x83e0a4	1	0x3800	bottom
+chars	5342	0x4e91	0x83e0a5	1	0x3800	pair
+block	5344	0x5575	30	424	88	4	3
+chars	5346	0x4e92	0x83e0a6	1	0x3800	pair
+chars	5350	0x4e93	0x83e0a7	1	0x3800	pair
+chars	5354	0x4e94	0x83e0a8	1	0x3800	pair
+fill	5358	0x4e95	1	0x3800
+chars	5358	0x4eb5	0x83e0a9	1	0x3800	bottom
+block	5360	0x5575	30	0	0	4	3
+chars	5362	0x4e96	0x83e0aa	1	0x3800	pair
+chars	5366	0x4e97	0x83e0ab	1	0x3800	pair
+chars	5370	0x4e98	0x83e0ac	1	0x3800	pair
+chars	5374	0x4e99	0x83e0ad	1	0x3800	pair
+chars	5382	0x4ec4	0x83e0af	1	0x3800	pair
+chars	5386	0x4ec5	0x83e0b0	1	0x3800	pair
+block	5387	0x5575	30	424	88	4	3
+chars	5390	0x4ec6	0x83e0b1	1	0x3800	pair
+fill	5394	0x4ec7	1	0x3800
+chars	5394	0x4ee7	0x83e0b2	1	0x3800	bottom
+chars	5398	0x4ec8	0x83e0b3	1	0x3800	pair
+block	5400	0x5575	30	0	0	4	3
+chars	5402	0x4ec9	0x83e0b4	1	0x3800	pair
+chars	5406	0x4eca	0x83e0b5	1	0x3800	pair
+block	5410	0x5575	30	424	88	4	3
+fill	5410	0x4ecb	1	0x3800
+chars	5410	0x4eeb	0x83e0b6	1	0x3800	bottom
+chars	5414	0x4ecc	0x83e0b7	1	0x3800	pair
+chars	5418	0x4ecd	0x83e0b8	1	0x3800	pair
+block	5422	0x5575	30	0	0	4	3
+chars	5422	0x4ece	0x83e0b9	1	0x3800	pair
+chars	5426	0x4ecf	0x83e0ba	1	0x3800	pair
+block	5430	0x5575	30	424	88	4	3
+chars	5430	0x4ed0	0x83e0bb	1	0x3800	pair
+fill	5434	0x4ed1	1	0x3800
+chars	5434	0x4ef1	0x83e0bc	1	0x3800	bottom
+chars	5438	0x4ed2	0x83e0bd	1	0x3800	pair
+block	5440	0x5575	30	0	0	4	3
+chars	5442	0x4ed3	0x83e0be	1	0x3800	pair
+chars	5446	0x4ed4	0x83e0bf	1	0x3800	pair
+chars	5450	0x4ed5	0x83e0c0	1	0x3800	pair
+block	5453	0x5575	30	424	88	4	3
+chars	5454	0x4ed6	0x83e0c1	1	0x3800	pair
+chars	5458	0x4ed7	0x83e0c2	1	0x3800	pair
+chars	5462	0x4ed8	0x83e0c3	1	0x3800	pair
+block	5464	0x5575	30	0	0	4	3
+block	5466	0x5575	30	424	88	4	3
+fill	5522	0x4c00	1024	0x2000
+block	5523	0x5575	30	0	0	4	3
+chars	5523	0x4e84	0x83e0c5	1	0x3800	pair
+chars	5527	0x4e85	0x83e0c6	1	0x3800	pair
+chars	5531	0x4e86	0x83e0c7	1	0x3800	pair
+block	5533	0x5575	30	424	88	4	3
+chars	5535	0x4e87	0x83e0c8	1	0x3800	pair
+fill	5539	0x4e88	1	0x3800
+chars	5539	0x4ea8	0x83e0c9	1	0x3800	bottom
+chars	5543	0x4e89	0x83e0ca	1	0x3800	pair
+block	5546	0x5575	30	0	0	4	3
+chars	5547	0x4e8a	0x83e0cb	1	0x3800	pair
+chars	5551	0x4e8b	0x83e0cc	1	0x3800	pair
+chars	5555	0x4e8c	0x83e0cd	1	0x3800	pair
+block	5557	0x5575	30	424	88	4	3
+fill	5559	0x4e8d	1	0x3800
+chars	5559	0x4ead	0x83e0ce	1	0x3800	bottom
+block	5563	0x5575	30	0	0	4	3
+chars	5563	0x4e8e	0x83e0cf	1	0x3800	pair
+chars	5567	0x4e8f	0x83e0d0	1	0x3800	pair
+block	5571	0x5575	30	424	88	4	3
+chars	5571	0x4e90	0x83e0d1	1	0x3800	pair
+fill	5575	0x4e91	1	0x3800
+chars	5575	0x4eb1	0x83e0d2	1	0x3800	bottom
+chars	5579	0x4e92	0x83e0d3	1	0x3800	pair
+block	5583	0x5575	30	0	0	4	3
+chars	5583	0x4e93	0x83e0d4	1	0x3800	pair
+fill	5587	0x4e94	1	0x3800
+chars	5587	0x4eb4	0x83e0d5	1	0x3800	bottom
+chars	5591	0x4e95	0x83e0d6	1	0x3800	pair
+chars	5595	0x4e96	0x83e0d7	1	0x3800	pair
+block	5599	0x5575	30	424	88	4	3
+chars	5599	0x4e97	0x83e0d8	1	0x3800	pair
+chars	5603	0x4e98	0x83e0d9	1	0x3800	pair
+chars	5611	0x4ec4	0x83e0db	1	0x3800	pair
+chars	5615	0x4ec5	0x83e0dc	1	0x3800	pair
+chars	5619	0x4ec6	0x83e0dd	1	0x3800	pair
+chars	5623	0x4ec7	0x83e0de	1	0x3800	pair
+block	5626	0x5575	30	0	0	4	3
+chars	5627	0x4ec8	0x83e0df	1	0x3800	pair
+block	5631	0x5575	30	424	88	4	3
+page	5786	0x5400	30	-1
+page	5786	0x5800	30	-1
+fill	5786	0x4c00	32	0x0000
+fill	5786	0x4c20	32	0x0000
+fill	5786	0x4c40	32	0x0000
+fill	5786	0x4c60	32	0x0000
+fill	5786	0x4c80	32	0x0000
+fill	5786	0x4ca0	32	0x0000
+fill	5786	0x4cc0	32	0x0000
+fill	5786	0x4ce0	32	0x0000
+fill	5786	0x4d00	32	0x0000
+fill	5786	0x4d20	32	0x0000
+fill	5786	0x4d40	32	0x0000
+fill	5786	0x4d60	32	0x0000
+fill	5786	0x4d80	32	0x0000
+fill	5786	0x4da0	32	0x0000
+fill	5786	0x4dc0	32	0x0000
+fill	5786	0x4de0	32	0x0000
+fill	5786	0x4e00	32	0x0000
+fill	5786	0x4e20	32	0x0000
+fill	5786	0x4e40	32	0x0000
+fill	5786	0x4e60	32	0x0000
+fill	5786	0x4e80	32	0x0000
+fill	5786	0x4ea0	32	0x0000
+fill	5786	0x4ec0	32	0x0000
+fill	5786	0x4ee0	32	0x0000
+fill	5786	0x4f00	32	0x0000
+fill	5786	0x4f20	32	0x0000
+fill	5786	0x4f40	23	0x0000
+fill	5787	0x4c00	1024	0x0000
+job	5793	area	31
+page	5795	0x5000	31	0
+page	5796	0x5800	31	2
+cg	5796	0x40	setrow	64	0
+cg	5796	0x60	setrow	64	1
+cg	5796	0x80	setrow	64	2
+cg	5796	0xa0	setrow	64	3
+cg	5796	0xc0	setrow	64	4
+cg	5796	0xe0	setrow	64	5
+page	5797	0x5c00	31	1
+fill	5965	0x4c00	1024	0x2000
+chars	5966	0x4e84	0x83e0e1	1	0x3800	pair
+fill	5970	0x4e85	1	0x3800
+chars	5970	0x4ea5	0x83e0e2	1	0x3800	bottom
+chars	5974	0x4e86	0x83e0e3	1	0x3800	pair
+chars	5978	0x4e87	0x83e0e4	1	0x3800	pair
+chars	5982	0x4e88	0x83e0e5	1	0x3800	pair
+fill	5986	0x4e89	1	0x3800
+chars	5986	0x4ea9	0x83e0e6	1	0x3800	bottom
+chars	5990	0x4e8a	0x83e0e7	1	0x3800	pair
+chars	5994	0x4e8b	0x83e0e8	1	0x3800	pair
+chars	5998	0x4e8c	0x83e0e9	1	0x3800	pair
+fill	6002	0x4e8d	1	0x3800
+chars	6002	0x4ead	0x83e0ea	1	0x3800	bottom
+chars	6006	0x4e8e	0x83e0eb	1	0x3800	pair
+chars	6010	0x4e8f	0x83e0ec	1	0x3800	pair
+chars	6014	0x4e90	0x83e0ed	1	0x3800	pair
+fill	6018	0x4e91	1	0x3800
+chars	6018	0x4eb1	0x83e0ee	1	0x3800	bottom
+chars	6022	0x4e92	0x83e0ef	1	0x3800	pair
+chars	6026	0x4e93	0x83e0f0	1	0x3800	pair
+chars	6030	0x4e94	0x83e0f1	1	0x3800	pair
+fill	6034	0x4e95	1	0x3800
+chars	6034	0x4eb5	0x83e0f2	1	0x3800	bottom
+chars	6038	0x4e96	0x83e0f3	1	0x3800	pair
+chars	6042	0x4e97	0x83e0f4	1	0x3800	pair
+chars	6050	0x4ec4	0x83e0f6	1	0x3800	pair
+chars	6054	0x4ec5	0x83e0f7	1	0x3800	pair
+chars	6058	0x4ec6	0x83e0f8	1	0x3800	pair
+chars	6062	0x4ec7	0x83e0f9	1	0x3800	pair
+chars	6066	0x4ec8	0x83e0fa	1	0x3800	pair
+fill	6070	0x4ec9	1	0x3800
+chars	6070	0x4ee9	0x83e0fb	1	0x3800	bottom
+chars	6074	0x4eca	0x83e0fc	1	0x3800	pair
+chars	6078	0x4ecb	0x83e0fd	1	0x3800	pair
+chars	6082	0x4ecc	0x83e0fe	1	0x3800	pair
+chars	6086	0x4ecd	0x83e0ff	1	0x3800	pair
+chars	6090	0x4ece	0x83e100	1	0x3800	pair
+chars	6094	0x4ecf	0x83e101	1	0x3800	pair
+fill	6098	0x4ed0	1	0x3800
+chars	6098	0x4ef0	0x83e102	1	0x3800	bottom
+chars	6102	0x4ed1	0x83e103	1	0x3800	pair
+chars	6106	0x4ed2	0x83e104	1	0x3800	pair
+chars	6110	0x4ed3	0x83e105	1	0x3800	pair
+fill	6114	0x4ed4	1	0x3800
+chars	6114	0x4ef4	0x83e106	1	0x3800	bottom
+chars	6118	0x4ed5	0x83e107	1	0x3800	pair
+chars	6122	0x4ed6	0x83e108	1	0x3800	pair
+fill	6126	0x4ed7	1	0x3800
+chars	6126	0x4ef7	0x83e109	1	0x3800	bottom
+chars	6130	0x4ed8	0x83e10a	1	0x3800	pair
+chars	6134	0x4ed9	0x83e10b	1	0x3800	pair
+chars	6142	0x4f04	0x83e10d	1	0x3800	pair
+chars	6146	0x4f05	0x83e10e	1	0x3800	pair
+chars	6150	0x4f06	0x83e10f	1	0x3800	pair
+chars	6154	0x4f07	0x83e110	1	0x3800	pair
+fill	6158	0x4f08	1	0x3800
+chars	6158	0x4f28	0x83e111	1	0x3800	bottom
+chars	6162	0x4f09	0x83e112	1	0x3800	pair
+chars	6166	0x4f0a	0x83e113	1	0x3800	pair
+chars	6170	0x4f0b	0x83e114	1	0x3800	pair
+fill	6174	0x4f0c	1	0x3800
+chars	6174	0x4f2c	0x83e115	1	0x3800	bottom
+chars	6178	0x4f0d	0x83e116	1	0x3800	pair
+chars	6182	0x4f0e	0x83e117	1	0x3800	pair
+chars	6186	0x4f0f	0x83e118	1	0x3800	pair
+chars	6190	0x4f10	0x83e119	1	0x3800	pair
+chars	6194	0x4f11	0x83e11a	1	0x3800	pair
+fill	6198	0x4f12	1	0x3800
+chars	6198	0x4f32	0x83e11b	1	0x3800	bottom
+chars	6202	0x4f13	0x83e11c	1	0x3800	pair
+chars	6206	0x4f14	0x83e11d	1	0x3800	pair
+chars	6210	0x4f15	0x83e11e	1	0x3800	pair
+chars	6214	0x4f16	0x83e11f	1	0x3800	pair
+chars	6218	0x4f17	0x83e120	1	0x3800	pair
+chars	6222	0x4f18	0x83e121	1	0x3800	pair
+chars	6226	0x4f19	0x83e122	1	0x3800	pair
+chars	6230	0x4f1a	0x83e123	1	0x3800	pair
+fill	6290	0x4c00	1024	0x2000
+chars	6291	0x4e84	0x83e125	1	0x3800	pair
+fill	6295	0x4e85	1	0x3800
+chars	6295	0x4ea5	0x83e126	1	0x3800	bottom
+chars	6299	0x4e86	0x83e127	1	0x3800	pair
+chars	6303	0x4e87	0x83e128	1	0x3800	pair
+chars	6307	0x4e88	0x83e129	1	0x3800	pair
+chars	6311	0x4e89	0x83e12a	1	0x3800	pair
+fill	6315	0x4e8a	1	0x3800
+chars	6315	0x4eaa	0x83e12b	1	0x3800	bottom
+chars	6319	0x4e8b	0x83e12c	1	0x3800	pair
+chars	6323	0x4e8c	0x83e12d	1	0x3800	pair
+chars	6327	0x4e8d	0x83e12e	1	0x3800	pair
+chars	6331	0x4e8e	0x83e12f	1	0x3800	pair
+chars	6335	0x4e8f	0x83e130	1	0x3800	pair
+chars	6339	0x4e90	0x83e131	1	0x3800	pair
+fill	6343	0x4e91	1	0x3800
+chars	6343	0x4eb1	0x83e132	1	0x3800	bottom
+chars	6347	0x4e92	0x83e133	1	0x3800	pair
+chars	6351	0x4e93	0x83e134	1	0x3800	pair
+chars	6355	0x4e94	0x83e135	1	0x3800	pair
+chars	6359	0x4e95	0x83e136	1	0x3800	pair
+chars	6363	0x4e96	0x83e137	1	0x3800	pair
+cg	6368	0x1e0	fill	0x0000	32
+oamoff	6368
+oam	6368	0	0x0a0	0x48	0x20	0x2c	0
+oam	6368	1	0x0b0	0x48	0x20	0x2c	0
+obj	6368	0x6200	0x9bb700	128
+obj	6368	0x6300	0x9bb780	128
+cg	6369	0x1c0	fill	0x0000	32
+oamoff	6369
+oam	6369	0	0x0a0	0x48	0x20	0x2a	0
+oam	6369	1	0x0b0	0x48	0x20	0x2a	0
+cg	6370	0x1a0	fill	0x0000	32
+oamoff	6370
+oam	6370	0	0x0a0	0x48	0x20	0x28	0
+oam	6370	1	0x0b0	0x48	0x20	0x28	0
+cg	6371	0x180	fill	0x0000	32
+oamoff	6371
+oam	6371	0	0x0a0	0x48	0x20	0x26	0
+oam	6371	1	0x0b0	0x48	0x20	0x26	0
+cg	6372	0x140	pid	28	fade	29	upto	10
+cg	6372	0x160	fill	0x0000	32
+oamoff	6372
+oam	6372	0	0x0a0	0x48	0x20	0x24	0
+oam	6372	1	0x0b0	0x48	0x20	0x24	0
+cg	6373	0x120	pid	28	fade	29
+cg	6373	0x140	pid	28	fade	29
+oamoff	6373
+oam	6373	0	0x0a0	0x48	0x20	0x22	0
+oam	6373	1	0x0b0	0x48	0x20	0x22	0
+cg	6374	0x100	pid	28	fade	28
+oamoff	6374
+oam	6374	0	0x0a0	0x48	0x20	0x20	0
+oam	6374	1	0x0b0	0x48	0x20	0x20	0
+oamoff	6375
+oam	6375	0	0x0a0	0x48	0x22	0x2e	0
+oam	6375	1	0x0b0	0x48	0x22	0x2e	0
+cg	6376	0x1e0	pid	28	fade	28
+oamoff	6376
+oam	6376	0	0x0a0	0x48	0x22	0x2c	0
+oam	6376	1	0x0b0	0x48	0x22	0x2c	0
+cg	6377	0x1c0	pid	28	fade	27
+oamoff	6377
+oam	6377	0	0x0a0	0x48	0x22	0x2a	0
+oam	6377	1	0x0b0	0x48	0x22	0x2a	0
+cg	6378	0x1a0	pid	28	fade	27
+oamoff	6378
+oam	6378	0	0x0a0	0x48	0x22	0x28	0
+oam	6378	1	0x0b0	0x48	0x22	0x28	0
+cg	6379	0x180	pid	28	fade	26
+oamoff	6379
+oam	6379	0	0x0a0	0x48	0x22	0x26	0
+oam	6379	1	0x0b0	0x48	0x22	0x26	0
+cg	6380	0x140	pid	28	fade	25
+cg	6380	0x160	pid	28	fade	26
+oamoff	6380
+oam	6380	0	0x0a0	0x48	0x22	0x24	0
+oam	6380	1	0x0b0	0x48	0x22	0x24	0
+cg	6381	0x120	pid	28	fade	25
+oamoff	6381
+oam	6381	0	0x0a0	0x48	0x22	0x22	0
+oam	6381	1	0x0b0	0x48	0x22	0x22	0
+cg	6382	0x100	pid	28	fade	24
+oamoff	6382
+oam	6382	0	0x0a0	0x48	0x22	0x20	0
+oam	6382	1	0x0b0	0x48	0x22	0x20	0
+oamoff	6383
+oam	6383	0	0x0a0	0x48	0x22	0x2e	0
+oam	6383	1	0x0b0	0x48	0x22	0x2e	0
+cg	6384	0x1e0	pid	28	fade	24
+cg	6385	0x1c0	pid	28	fade	23
+oamoff	6385
+oam	6385	0	0x0a0	0x48	0x04	0x2a	0
+oam	6385	1	0x0b0	0x48	0x04	0x2a	0
+obj	6385	0x6040	0x9bb800	128
+obj	6385	0x6140	0x9bb880	128
+cg	6386	0x1a0	pid	28	fade	23
+oamoff	6386
+oam	6386	0	0x0a0	0x48	0x04	0x28	0
+oam	6386	1	0x0b0	0x48	0x04	0x28	0
+cg	6387	0x180	pid	28	fade	22
+oamoff	6387
+oam	6387	0	0x0a0	0x48	0x04	0x26	0
+oam	6387	1	0x0b0	0x48	0x04	0x26	0
+cg	6388	0x140	pid	28	fade	21
+cg	6388	0x160	pid	28	fade	22
+oamoff	6388
+oam	6388	0	0x0a0	0x48	0x04	0x24	0
+oam	6388	1	0x0b0	0x48	0x04	0x24	0
+cg	6389	0x120	pid	28	fade	21
+oamoff	6389
+oam	6389	0	0x0a0	0x48	0x04	0x22	0
+oam	6389	1	0x0b0	0x48	0x04	0x22	0
+cg	6390	0x100	pid	28	fade	20
+oamoff	6390
+oam	6390	0	0x0a0	0x48	0x04	0x20	0
+oam	6390	1	0x0b0	0x48	0x04	0x20	0
+oamoff	6391
+oam	6391	0	0x0a0	0x48	0x04	0x2e	0
+oam	6391	1	0x0b0	0x48	0x04	0x2e	0
+cg	6392	0x1e0	pid	28	fade	20
+oamoff	6392
+oam	6392	0	0x0a0	0x48	0x04	0x2c	0
+oam	6392	1	0x0b0	0x48	0x04	0x2c	0
+cg	6393	0x1c0	pid	28	fade	19
+oamoff	6393
+oam	6393	0	0x0a0	0x48	0x20	0x2a	0
+oam	6393	1	0x0b0	0x48	0x20	0x2a	0
+cg	6394	0x1a0	pid	28	fade	19
+oamoff	6394
+oam	6394	0	0x0a0	0x48	0x20	0x28	0
+oam	6394	1	0x0b0	0x48	0x20	0x28	0
+cg	6395	0x180	pid	28	fade	18
+oamoff	6395
+oam	6395	0	0x0a0	0x48	0x20	0x26	0
+oam	6395	1	0x0b0	0x48	0x20	0x26	0
+cg	6396	0x140	pid	28	fade	17
+cg	6396	0x160	pid	28	fade	18
+oamoff	6396
+oam	6396	0	0x0a0	0x48	0x20	0x24	0
+oam	6396	1	0x0b0	0x48	0x20	0x24	0
+cg	6397	0x120	pid	28	fade	17
+oamoff	6397
+oam	6397	0	0x0a0	0x48	0x20	0x22	0
+oam	6397	1	0x0b0	0x48	0x20	0x22	0
+cg	6398	0x100	pid	28	fade	16
+oamoff	6398
+oam	6398	0	0x0a0	0x48	0x20	0x20	0
+oam	6398	1	0x0b0	0x48	0x20	0x20	0
+oamoff	6399
+oam	6399	0	0x0a0	0x48	0x20	0x2e	0
+oam	6399	1	0x0b0	0x48	0x20	0x2e	0
+cg	6400	0x1e0	pid	28	fade	16
+oamoff	6400
+oam	6400	0	0x0a0	0x48	0x20	0x2c	0
+oam	6400	1	0x0b0	0x48	0x20	0x2c	0
+cg	6401	0x1c0	pid	28	fade	15
+oamoff	6401
+oam	6401	0	0x0a0	0x48	0x20	0x2a	0
+oam	6401	1	0x0b0	0x48	0x20	0x2a	0
+cg	6402	0x1a0	pid	28	fade	15
+oamoff	6402
+oam	6402	0	0x0a0	0x48	0x22	0x28	0
+oam	6402	1	0x0b0	0x48	0x22	0x28	0
+cg	6403	0x180	pid	28	fade	14
+oamoff	6403
+oam	6403	0	0x0a0	0x48	0x22	0x26	0
+oam	6403	1	0x0b0	0x48	0x22	0x26	0
+cg	6404	0x140	pid	28	fade	13
+cg	6404	0x160	pid	28	fade	14
+oamoff	6404
+oam	6404	0	0x0a0	0x48	0x22	0x24	0
+oam	6404	1	0x0b0	0x48	0x22	0x24	0
+cg	6405	0x120	pid	28	fade	13
+oamoff	6405
+oam	6405	0	0x0a0	0x48	0x22	0x22	0
+oam	6405	1	0x0b0	0x48	0x22	0x22	0
+cg	6406	0x100	pid	28	fade	12
+oamoff	6406
+oam	6406	0	0x0a0	0x48	0x22	0x20	0
+oam	6406	1	0x0b0	0x48	0x22	0x20	0
+oamoff	6407
+oam	6407	0	0x0a0	0x48	0x22	0x2e	0
+oam	6407	1	0x0b0	0x48	0x22	0x2e	0
+cg	6408	0x1e0	pid	28	fade	12
+oamoff	6408
+oam	6408	0	0x0a0	0x48	0x22	0x2c	0
+oam	6408	1	0x0b0	0x48	0x22	0x2c	0
+cg	6409	0x1c0	pid	28	fade	11
+oamoff	6409
+oam	6409	0	0x0a0	0x48	0x22	0x2a	0
+oam	6409	1	0x0b0	0x48	0x22	0x2a	0
+cg	6410	0x1a0	pid	28	fade	11
+oamoff	6410
+oam	6410	0	0x0a0	0x48	0x22	0x28	0
+oam	6410	1	0x0b0	0x48	0x22	0x28	0
+cg	6411	0x180	pid	28	fade	10
+oamoff	6411
+oam	6411	0	0x0a0	0x48	0x04	0x26	0
+oam	6411	1	0x0b0	0x48	0x04	0x26	0
+cg	6412	0x140	pid	28	fade	9	upto	10
+cg	6412	0x160	pid	28	fade	10
+oamoff	6412
+oam	6412	0	0x0a0	0x48	0x04	0x24	0
+oam	6412	1	0x0b0	0x48	0x04	0x24	0
+cg	6413	0x120	pid	28	fade	9
+cg	6413	0x140	pid	28	fade	9
+oamoff	6413
+oam	6413	0	0x0a0	0x48	0x04	0x22	0
+oam	6413	1	0x0b0	0x48	0x04	0x22	0
+cg	6414	0x100	pid	28	fade	8
+oamoff	6414
+oam	6414	0	0x0a0	0x48	0x04	0x20	0
+oam	6414	1	0x0b0	0x48	0x04	0x20	0
+oamoff	6415
+oam	6415	0	0x0a0	0x48	0x04	0x2e	0
+oam	6415	1	0x0b0	0x48	0x04	0x2e	0
+cg	6416	0x1e0	pid	28	fade	8
+oamoff	6416
+oam	6416	0	0x0a0	0x48	0x04	0x2c	0
+oam	6416	1	0x0b0	0x48	0x04	0x2c	0
+cg	6417	0x1c0	pid	28	fade	7
+oamoff	6417
+oam	6417	0	0x0a0	0x48	0x04	0x2a	0
+oam	6417	1	0x0b0	0x48	0x04	0x2a	0
+cg	6418	0x1a0	pid	28	fade	7
+oamoff	6418
+oam	6418	0	0x0a0	0x48	0x04	0x28	0
+oam	6418	1	0x0b0	0x48	0x04	0x28	0
+cg	6419	0x180	pid	28	fade	6
+oamoff	6419
+oam	6419	0	0x0a0	0x48	0x04	0x26	0
+oam	6419	1	0x0b0	0x48	0x04	0x26	0
+cg	6420	0x140	pid	28	fade	5	upto	10
+cg	6420	0x160	pid	28	fade	6
+oamoff	6420
+oam	6420	0	0x0a0	0x48	0x20	0x24	0
+oam	6420	1	0x0b0	0x48	0x20	0x24	0
+cg	6421	0x120	pid	28	fade	5
+cg	6421	0x140	pid	28	fade	5
+oamoff	6421
+oam	6421	0	0x0a0	0x48	0x20	0x22	0
+oam	6421	1	0x0b0	0x48	0x20	0x22	0
+cg	6422	0x100	pid	28	fade	4
+oamoff	6422
+oam	6422	0	0x0a0	0x48	0x20	0x20	0
+oam	6422	1	0x0b0	0x48	0x20	0x20	0
+oamoff	6423
+oam	6423	0	0x0a0	0x48	0x20	0x2e	0
+oam	6423	1	0x0b0	0x48	0x20	0x2e	0
+cg	6424	0x1e0	pid	28	fade	4
+oamoff	6424
+oam	6424	0	0x0a0	0x48	0x20	0x2c	0
+oam	6424	1	0x0b0	0x48	0x20	0x2c	0
+cg	6425	0x1c0	pid	28	fade	3
+oamoff	6425
+oam	6425	0	0x0a0	0x48	0x20	0x2a	0
+oam	6425	1	0x0b0	0x48	0x20	0x2a	0
+cg	6426	0x1a0	pid	28	fade	3
+oamoff	6426
+oam	6426	0	0x0a0	0x48	0x20	0x28	0
+oam	6426	1	0x0b0	0x48	0x20	0x28	0
+cg	6427	0x180	pid	28	fade	2
+oamoff	6427
+oam	6427	0	0x0a0	0x48	0x20	0x26	0
+oam	6427	1	0x0b0	0x48	0x20	0x26	0
+cg	6428	0x140	pid	28	fade	1
+cg	6428	0x160	pid	28	fade	2
+oamoff	6428
+oam	6428	0	0x0a0	0x48	0x20	0x24	0
+oam	6428	1	0x0b0	0x48	0x20	0x24	0
+cg	6429	0x120	pid	28	fade	1
+oamoff	6429
+oam	6429	0	0x0a0	0x48	0x22	0x22	0
+oam	6429	1	0x0b0	0x48	0x22	0x22	0
+cg	6430	0x100	pid	28
+oamoff	6430
+oam	6430	0	0x0a0	0x48	0x22	0x20	0
+oam	6430	1	0x0b0	0x48	0x22	0x20	0
+oamoff	6431
+oam	6431	0	0x0a0	0x48	0x22	0x2e	0
+oam	6431	1	0x0b0	0x48	0x22	0x2e	0
+cg	6432	0x1e0	pid	28
+fill	6434	0x4c00	1024	0x2000
+oamoff	6438
+oam	6438	0	0x0a0	0x48	0x04	0x2e	0
+oam	6438	1	0x0b0	0x48	0x04	0x2e	0
+oamoff	6447
+oam	6447	0	0x0a0	0x48	0x20	0x2e	0
+oam	6447	1	0x0b0	0x48	0x20	0x2e	0
+oamoff	6456
+oam	6456	0	0x0a0	0x48	0x22	0x2e	0
+oam	6456	1	0x0b0	0x48	0x22	0x2e	0
+oamoff	6465
+oam	6465	0	0x0a0	0x48	0x04	0x2e	0
+oam	6465	1	0x0b0	0x48	0x04	0x2e	0
+oamoff	6474
+oam	6474	0	0x0a0	0x48	0x20	0x2e	0
+oam	6474	1	0x0b0	0x48	0x20	0x2e	0
+oamoff	6483
+oam	6483	0	0x0a0	0x48	0x22	0x2e	0
+oam	6483	1	0x0b0	0x48	0x22	0x2e	0
+oamoff	6492
+oam	6492	0	0x0a0	0x48	0x04	0x2e	0
+oam	6492	1	0x0b0	0x48	0x04	0x2e	0
+cg	6496	0x40	setrow	64	0	fade	1
+cg	6496	0x60	setrow	64	1	fade	1
+cg	6496	0x80	setrow	64	2	fade	1
+cg	6496	0xa0	setrow	64	3	fade	1
+cg	6496	0xc0	setrow	64	4	fade	1
+cg	6496	0xe0	setrow	64	5	fade	1
+cg	6497	0x40	setrow	64	0	fade	2
+cg	6497	0x60	setrow	64	1	fade	2
+cg	6497	0x80	setrow	64	2	fade	2
+cg	6497	0xa0	setrow	64	3	fade	2
+cg	6497	0xc0	setrow	64	4	fade	2
+cg	6497	0xe0	setrow	64	5	fade	2
+cg	6498	0x40	setrow	64	0	fade	3
+cg	6498	0x60	setrow	64	1	fade	3
+cg	6498	0x80	setrow	64	2	fade	3
+cg	6498	0xa0	setrow	64	3	fade	3
+cg	6498	0xc0	setrow	64	4	fade	3
+cg	6498	0xe0	setrow	64	5	fade	3
+cg	6499	0x40	setrow	64	0	fade	4
+cg	6499	0x60	fill	0x0000	32
+cg	6499	0x80	fill	0x0000	32
+cg	6499	0xa0	fill	0x0000	32
+cg	6499	0xc0	fill	0x0000	32
+cg	6499	0xe0	setrow	64	5	fade	4
+cg	6500	0x40	setrow	64	0	fade	5
+cg	6500	0xe0	setrow	64	5	fade	5
+cg	6501	0x40	setrow	64	0	fade	6
+cg	6501	0xe0	setrow	64	5	fade	6
+oamoff	6501
+oam	6501	0	0x0a0	0x48	0x20	0x2e	0
+oam	6501	1	0x0b0	0x48	0x20	0x2e	0
+cg	6502	0x40	setrow	64	0	fade	7
+cg	6502	0xe0	setrow	64	5	fade	7
+cg	6503	0x40	setrow	64	0	fade	8
+cg	6503	0xe0	setrow	64	5	fade	8
+cg	6504	0x40	setrow	64	0	fade	9
+cg	6504	0xe0	setrow	64	5	fade	9
+cg	6505	0x40	setrow	64	0	fade	10
+cg	6505	0xe0	setrow	64	5	fade	10
+cg	6506	0x40	setrow	64	0	fade	11
+cg	6506	0xe0	setrow	64	5	fade	11
+cg	6507	0x40	setrow	64	0	fade	12
+cg	6507	0xe0	setrow	64	5	fade	12
+cg	6508	0x40	setrow	64	0	fade	13
+cg	6508	0xe0	setrow	64	5	fade	13
+cg	6509	0x40	setrow	64	0	fade	14
+cg	6509	0xe0	setrow	64	5	fade	14
+cg	6510	0x40	setrow	64	0	fade	15
+cg	6510	0xe0	setrow	64	5	fade	15
+oamoff	6510
+oam	6510	0	0x0a0	0x48	0x22	0x2e	0
+oam	6510	1	0x0b0	0x48	0x22	0x2e	0
+cg	6511	0x40	setrow	64	0	fade	16
+cg	6511	0xe0	setrow	64	5	fade	16
+cg	6512	0x40	setrow	64	0	fade	17
+cg	6512	0xe0	setrow	64	5	fade	17
+cg	6513	0x40	setrow	64	0	fade	18
+cg	6513	0xe0	setrow	64	5	fade	18
+cg	6514	0x40	setrow	64	0	fade	19
+cg	6514	0xe0	setrow	64	5	fade	19
+cg	6515	0x40	setrow	64	0	fade	20
+cg	6515	0xe0	setrow	64	5	fade	20
+cg	6516	0x40	setrow	64	0	fade	21
+cg	6516	0xe0	setrow	64	5	fade	21
+cg	6517	0x40	setrow	64	0	fade	22
+cg	6517	0xe0	setrow	64	5	fade	22
+cg	6518	0x40	setrow	64	0	fade	23
+cg	6518	0xe0	setrow	64	5	fade	23
+cg	6519	0x40	setrow	64	0	fade	24
+cg	6519	0xe0	setrow	64	5	fade	24
+oamoff	6519
+oam	6519	0	0x0a0	0x48	0x04	0x2e	0
+oam	6519	1	0x0b0	0x48	0x04	0x2e	0
+cg	6520	0x40	setrow	64	0	fade	25
+cg	6520	0xe0	setrow	64	5	fade	25
+cg	6521	0x40	setrow	64	0	fade	26
+cg	6521	0xe0	setrow	64	5	fade	26
+cg	6522	0x40	setrow	64	0	fade	27
+cg	6522	0xe0	setrow	64	5	fade	27
+cg	6523	0x40	setrow	64	0	fade	28
+cg	6523	0xe0	setrow	64	5	fade	28
+cg	6524	0x40	setrow	64	0	fade	29
+cg	6524	0xe0	setrow	64	5	fade	29
+cg	6525	0x40	setrow	64	0	fade	30
+cg	6525	0xe0	setrow	64	5	fade	30
+cg	6526	0x40	fill	0x0000	32
+cg	6526	0xe0	fill	0x0000	32
+oamoff	6528
+oam	6528	0	0x0a0	0x48	0x20	0x2e	0
+oam	6528	1	0x0b0	0x48	0x20	0x2e	0
+oamoff	6537
+oam	6537	0	0x0a0	0x48	0x22	0x2e	0
+oam	6537	1	0x0b0	0x48	0x22	0x2e	0
+oamoff	6546
+oam	6546	0	0x0a0	0x48	0x04	0x2e	0
+oam	6546	1	0x0b0	0x48	0x04	0x2e	0
+oamoff	6555
+oam	6555	0	0x0a0	0x48	0x20	0x2e	0
+oam	6555	1	0x0b0	0x48	0x20	0x2e	0
+oamoff	6564
+oam	6564	0	0x0a0	0x48	0x22	0x2e	0
+oam	6564	1	0x0b0	0x48	0x22	0x2e	0
+oamoff	6573
+oam	6573	0	0x0a0	0x48	0x04	0x2e	0
+oam	6573	1	0x0b0	0x48	0x04	0x2e	0
+oamoff	6580
+oam	6580	0	0x0a0	0x48	0x04	0x2e	0
+oam	6580	1	0x0af	0x48	0x04	0x2e	0
+oamoff	6582
+oam	6582	0	0x0a0	0x48	0x20	0x2e	0
+oam	6582	1	0x0ae	0x48	0x20	0x2e	0
+oamoff	6584
+oam	6584	0	0x0a0	0x48	0x20	0x2e	0
+oam	6584	1	0x0ad	0x48	0x20	0x2e	0
+oamoff	6586
+oam	6586	0	0x0a0	0x48	0x20	0x2e	0
+oam	6586	1	0x0ac	0x48	0x20	0x2e	0
+oamoff	6588
+oam	6588	0	0x0a0	0x48	0x20	0x2e	0
+oam	6588	1	0x0ab	0x48	0x20	0x2e	0
+oamoff	6590
+oam	6590	0	0x0a0	0x48	0x20	0x2e	0
+oam	6590	1	0x0aa	0x48	0x20	0x2e	0
+oamoff	6591
+oam	6591	0	0x0a0	0x48	0x22	0x2e	0
+oam	6591	1	0x0aa	0x48	0x22	0x2e	0
+oamoff	6592
+oam	6592	0	0x0a0	0x48	0x22	0x2e	0
+oam	6592	1	0x0a9	0x48	0x22	0x2e	0
+oamoff	6594
+oam	6594	0	0x0a0	0x48	0x22	0x2e	0
+oam	6594	1	0x0a8	0x48	0x22	0x2e	0
+oamoff	6596
+oam	6596	0	0x0a0	0x48	0x22	0x2e	0
+oam	6596	1	0x0a7	0x48	0x22	0x2e	0
+oamoff	6598
+oam	6598	0	0x0a0	0x48	0x22	0x2e	0
+oam	6598	1	0x0a6	0x48	0x22	0x2e	0
+oamoff	6600
+oam	6600	0	0x0a0	0x48	0x04	0x2e	0
+oam	6600	1	0x0a5	0x48	0x04	0x2e	0
+oamoff	6602
+oam	6602	0	0x0a0	0x48	0x04	0x2e	0
+oam	6602	1	0x0a4	0x48	0x04	0x2e	0
+oamoff	6604
+oam	6604	0	0x0a0	0x48	0x04	0x2e	0
+oam	6604	1	0x0a3	0x48	0x04	0x2e	0
+oamoff	6606
+oam	6606	0	0x0a0	0x48	0x04	0x2e	0
+oam	6606	1	0x0a2	0x48	0x04	0x2e	0
+oamoff	6608
+oam	6608	0	0x0a0	0x48	0x04	0x2e	0
+oam	6608	1	0x0a1	0x48	0x04	0x2e	0
+oamoff	6609
+oam	6609	0	0x0a0	0x48	0x20	0x2e	0
+oam	6609	1	0x0a1	0x48	0x20	0x2e	0
+oamoff	6610
+oam	6610	0	0x0a0	0x48	0x20	0x2e	0
+oam	6610	1	0x0a0	0x48	0x20	0x2e	0

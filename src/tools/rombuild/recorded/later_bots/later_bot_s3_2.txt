@@ -1,0 +1,23 @@
+# later areas' bot log later_bot_s3_2.txt (tools/bot/bot_host.c MISSCHECK=1 BGCOPY=1, tools/build/build_assets.sh): its bgcopy lines (each copy once) and MISSING lines
+bgcopy 7 512 0 344 352 2 3 0 0 49
+bgcopy 7 528 0 392 336 2 3 0 0 49
+bgcopy 7 544 0 472 352 2 3 0 0 49
+bgcopy 7 560 0 512 304 2 3 0 0 49
+bgcopy 7 344 352 344 352 2 3 0 0 64
+bgcopy 7 392 336 392 336 2 3 0 0 64
+bgcopy 7 472 352 472 352 2 3 0 0 64
+bgcopy 7 512 304 512 304 2 3 0 0 64
+bgcopy 7 576 0 568 376 2 3 0 0 571
+bgcopy 7 568 376 568 376 2 3 0 0 586
+bgcopy 7 592 0 608 344 2 3 0 0 777
+bgcopy 7 608 344 608 344 2 3 0 0 792
+bgcopy 7 608 0 776 264 2 3 0 0 1415
+bgcopy 7 776 264 776 264 2 3 0 0 1430
+bgcopy 7 416 120 1440 120 12 15 0 0 11275
+bgcopy 7 1440 120 1440 120 12 15 0 0 11517
+f25986 MISSING frame key 0983b1d7 (object $194d state 00/00 chr 255)
+f26011 MISSING frame key 0983b16f (object $194d state 00/12 chr 255)
+f26035 MISSING frame key 0983b177 (object $194d state 00/12 chr 255)
+bgcopy 8 1712 824 1712 824 4 3 0 0 27275
+bgcopy 8 0 0 1712 824 4 3 0 0 27289
+bgcopy 8 176 0 1688 808 10 14 1 0 27328

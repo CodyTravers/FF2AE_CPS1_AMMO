@@ -1,0 +1,55 @@
+# stage 5 (areas 12-16): the area objects $22 $23 $2E $2F, the camera programs 8 10 40 42 44 48,
+# the stage collision shapes (area 15), boss $0E with its afterimages and charges ($1C)
+# (objects/s2p_732 is in stage3.lst)
+objects/s2p_729 81824b
+objects/s2p_731 81824b
+objects/s2p_733 81824b
+players/s2p_729 82a2b2
+players/s2p_731 82a2b2
+players/s2p_732 82a2b2
+players/s2p_733 82a2b2
+player_hit/s2p_733 829bd7
+camera/s2p_730 80d938
+camera/s2p_731 80d938
+camera/s2p_732 80d938
+camera/s2p_733 80d938
+level/s2p_733 82967d
+# the chain's own game with the water's offsets recorded (DC6F:12)
+stage5/objects/s2p_731r 81824b
+# boss $0E with its health lowered to $90 (tools/capture/boss_hp_wrap.lua): its low-health scripts
+# 16 and 18 and its charges (type $1C)
+stage5/objects/s2p_733h 81824b
+stage5/players/s2p_733h 82a2b2
+stage5/player_hit/s2p_733h 829bd7
+stage5/enemy_hit/s2p_733h 81896d
+# the chain's whole $0E fight in parts (tools/capture/record_parts.sh: 237300-243300, the knock-out
+# at about 242300, area 17 from 242772; wf's type $32 calls are stage 6's)
+stage5/objects/s2p_733wa 81824b
+stage5/objects/s2p_733wb 81824b
+stage5/objects/s2p_733wc 81824b
+stage5/objects/s2p_733wd 81824b
+stage5/objects/s2p_733we 81824b
+stage5/objects/s2p_733wf 81824b
+stage5/players/s2p_733wa 82a2b2
+stage5/players/s2p_733wb 82a2b2
+stage5/players/s2p_733wc 82a2b2
+stage5/players/s2p_733wd 82a2b2
+stage5/players/s2p_733we 82a2b2
+stage5/players/s2p_733wf 82a2b2
+# the chain's own game: camera program 40 (to the area's end), the level script of areas 12-15 (the
+# spawns of $23, $22, $2F, $2E) with the water's offsets, the hits of the $0E fight
+stage5/camera/s2p_730r 80d938
+stage5/camera/s2p_730ma 80d938
+stage5/level/s2p_730r 82967d
+stage5/level/s2p_732r 82967d
+stage5/player_hit/s2p_733r 829bd7
+stage5/player_hit/s2p_734r 829bd7
+stage5/enemy_hit/s2p_733r 81896d
+stage5/enemy_hit/s2p_734r 81896d
+# area 14 made to scroll (tools/capture/area14_wrap.lua): its enemy script's 14 commands
+stage5/level/s2p_732a 82967d
+stage5/camera/s2p_732a 80d938
+stage5/objects/s2p_732aa 81824b
+stage5/objects/s2p_732ab 81824b
+stage5/objects/s2p_732ac 81824b
+stage5/objects/s2p_732ad 81824b

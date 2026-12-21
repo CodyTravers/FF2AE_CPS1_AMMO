@@ -1,0 +1,10 @@
+{
+  "plugin": {
+	"name": "ff2ae_p3",
+	"description": "Final Fight 2 Arcade Edition: player 3 from MAME's Player 3 controls",
+	"version": "1.0",
+	"author": "AMMO",
+	"type": "plugin",
+	"start": "true"
+  }
+}

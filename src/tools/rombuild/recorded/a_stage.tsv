@@ -1,0 +1,552 @@
+# the stage backgrounds' recorded moments (tools/rombuild/grp_a_stage.py has the format; written and checked
+# by tools/rombuild/grp_a_tables.py from the recordings): camera values, kept block copies and which palette
+# set / cycle state / pick / sprite id each CGRAM row held
+area	s2p_502.wram_015060	0
+cam	s2p_502.wram_015060	906	8	581	264	4	49787
+area	s2p_508.wram_051060	1
+cam	s2p_508.wram_051060	352	8	352	520	2	48692
+area	s2p_516.wram_099120	2
+cam	s2p_516.wram_099120	769	8	512	264	4	32772
+area	f03400	0
+pal	f03400	0	hud	0
+pal	f03400	1	hud	1
+pal	f03400	2	set	0
+pal	f03400	3	set	0
+pal	f03400	4	set	0
+pal	f03400	5	set	0
+pal	f03400	6	set	0
+pal	f03400	7	set	0
+pal	f03400	8	sprite	50
+pal	f03400	9	sprite	10
+pal	f03400	10	sprite	4
+pal	f03400	11	sprite	3
+pal	f03400	12	sprite	0
+pal	f03400	13	sprite	1
+pal	f03400	14	sprite	22
+pal	f03400	15	sprite	5
+area	f51064	1
+pal	f51064	0	hud	0
+pal	f51064	1	hud	1
+pal	f51064	2	set	3
+pal	f51064	3	set	3
+pal	f51064	4	set	3
+pal	f51064	5	set	3
+pal	f51064	6	set	3
+pal	f51064	7	set	3
+pal	f51064	8	sprite	37
+pal	f51064	9	sprite	3
+pal	f51064	10	sprite	22
+pal	f51064	11	sprite	0
+pal	f51064	12	sprite	4
+pal	f51064	13	sprite	1
+pal	f51064	14	sprite	50
+pal	f51064	15	sprite	56
+area	f99120	2
+pal	f99120	0	hud	0
+pal	f99120	1	hud	1
+pal	f99120	2	cycle	2
+pal	f99120	3	set	6
+pal	f99120	4	set	6
+pal	f99120	5	set	4
+pal	f99120	6	cycle	2
+pal	f99120	7	set	4
+pal	f99120	8	sprite	6
+pal	f99120	9	sprite	50
+pal	f99120	10	sprite	48
+pal	f99120	11	sprite	0
+pal	f99120	12	sprite	56
+pal	f99120	13	sprite	1
+pal	f99120	14	sprite	23
+pal	f99120	15	sprite	37
+area	a03_play_f111864	3
+cam	a03_play_f111864	256	8	256	264	4	32772
+area	a03.s0	3
+area	a03.s1	3
+pal	a03_play_f111864	0	hud	0
+pal	a03_play_f111864	1	hud	1
+pal	a03_play_f111864	2	set	7
+pal	a03_play_f111864	3	set	7
+pal	a03_play_f111864	4	set	7
+pal	a03_play_f111864	5	set	7
+pal	a03_play_f111864	6	set	7
+pal	a03_play_f111864	7	set	7
+pal	a03.s0	2	set	7
+pal	a03.s0	3	set	7
+pal	a03.s0	4	set	7
+pal	a03.s0	5	set	7
+pal	a03.s0	6	set	7
+pal	a03.s0	7	set	7
+pal	a03.s1	0	hud	0
+pal	a03.s1	1	hud	1
+pal	a03.s1	2	set	7
+pal	a03.s1	3	set	8
+pal	a03.s1	4	set	7
+pal	a03.s1	5	set	7
+pal	a03.s1	6	set	7
+pal	a03.s1	7	set	7
+area	a04_play_f119948	4
+cam	a04_play_f119948	311	8	283	264	4	26973
+area	a04.s0	4
+area	a04.s1	4
+area	a04.s2	4
+area	a04.s3	4
+area	a04.s4	4
+area	a04.s5	4
+area	a04.s6	4
+area	a04.s7	4
+area	a04.s8	4
+pal	a04_play_f119948	0	hud	0
+pal	a04_play_f119948	1	hud	1
+pal	a04_play_f119948	2	set	11
+pal	a04_play_f119948	3	set	11
+pal	a04_play_f119948	4	set	11
+pal	a04_play_f119948	5	set	11
+pal	a04_play_f119948	6	set	11
+pal	a04_play_f119948	7	set	11
+pal	a04.s0	0	hud	0
+pal	a04.s0	1	hud	1
+pal	a04.s0	2	set	11
+pal	a04.s0	3	set	11
+pal	a04.s0	4	set	11
+pal	a04.s0	5	set	11
+pal	a04.s0	6	set	11
+pal	a04.s0	7	set	11
+pal	a04.s1	0	hud	0
+pal	a04.s1	1	hud	1
+pal	a04.s1	2	set	11
+pal	a04.s1	3	set	11
+pal	a04.s1	4	set	11
+pal	a04.s1	5	set	11
+pal	a04.s1	6	set	11
+pal	a04.s1	7	pick	1	1
+pal	a04.s2	0	hud	0
+pal	a04.s2	1	hud	1
+pal	a04.s2	2	set	11
+pal	a04.s2	3	set	11
+pal	a04.s2	4	set	11
+pal	a04.s2	5	set	11
+pal	a04.s2	6	set	11
+pal	a04.s2	7	pick	1	2
+pal	a04.s3	0	hud	0
+pal	a04.s3	1	hud	1
+pal	a04.s3	2	set	11
+pal	a04.s3	3	set	11
+pal	a04.s3	4	set	11
+pal	a04.s3	5	set	11
+pal	a04.s3	6	set	11
+pal	a04.s3	7	pick	1	3
+pal	a04.s4	0	hud	0
+pal	a04.s4	1	hud	1
+pal	a04.s4	2	set	11
+pal	a04.s4	3	set	11
+pal	a04.s4	4	set	11
+pal	a04.s4	5	set	11
+pal	a04.s4	6	set	11
+pal	a04.s4	7	pick	1	4
+pal	a04.s5	0	hud	0
+pal	a04.s5	1	hud	1
+pal	a04.s5	2	set	11
+pal	a04.s5	3	set	11
+pal	a04.s5	4	set	11
+pal	a04.s5	5	set	11
+pal	a04.s5	6	set	11
+pal	a04.s5	7	pick	1	5
+pal	a04.s6	0	hud	0
+pal	a04.s6	1	hud	1
+pal	a04.s6	2	set	11
+pal	a04.s6	3	set	11
+pal	a04.s6	4	set	11
+pal	a04.s6	5	set	11
+pal	a04.s6	6	set	14
+pal	a04.s6	7	set	12
+pal	a04.s7	0	hud	0
+pal	a04.s7	1	hud	1
+pal	a04.s7	2	set	11
+pal	a04.s7	3	set	11
+pal	a04.s7	4	set	11
+pal	a04.s7	5	set	11
+pal	a04.s7	6	set	14
+pal	a04.s7	7	pick	1	7
+pal	a04.s8	0	hud	0
+pal	a04.s8	1	hud	1
+pal	a04.s8	2	set	11
+pal	a04.s8	3	set	11
+pal	a04.s8	4	set	11
+pal	a04.s8	5	set	11
+pal	a04.s8	6	set	14
+pal	a04.s8	7	pick	1	8
+area	a05_play_f131145	5
+cam	a05_play_f131145	256	8	256	264	6	32769
+kept	a05_play_f131145	128	0	256	24	7	25
+area	a05.s0	5
+area	a05.s1	5
+pal	a05_play_f131145	0	hud	0
+pal	a05_play_f131145	1	hud	1
+pal	a05_play_f131145	2	set	9
+pal	a05_play_f131145	3	set	9
+pal	a05_play_f131145	4	set	9
+pal	a05_play_f131145	5	set	9
+pal	a05_play_f131145	6	set	9
+pal	a05_play_f131145	7	set	9
+pal	a05.s0	0	hud	0
+pal	a05.s0	1	hud	1
+pal	a05.s0	2	set	9
+pal	a05.s0	3	set	9
+pal	a05.s0	4	set	9
+pal	a05.s0	5	set	9
+pal	a05.s0	6	set	9
+pal	a05.s0	7	set	9
+pal	a05.s1	0	hud	0
+pal	a05.s1	1	hud	1
+pal	a05.s1	2	set	10
+pal	a05.s1	3	set	10
+pal	a05.s1	4	set	10
+pal	a05.s1	5	set	10
+pal	a05.s1	6	set	10
+pal	a05.s1	7	set	10
+area	a06_play_f146076	6
+cam	a06_play_f146076	256	12	256	268	0	32769
+area	a06.s0	6
+pal	a06_play_f146076	0	hud	0
+pal	a06_play_f146076	1	bonus	0
+pal	a06_play_f146076	2	set	57
+pal	a06_play_f146076	3	set	57
+pal	a06_play_f146076	4	set	57
+pal	a06_play_f146076	5	set	57
+pal	a06_play_f146076	6	set	57
+pal	a06_play_f146076	7	set	57
+pal	a06.s0	0	hud	0
+pal	a06.s0	1	bonus	0
+pal	a06.s0	2	set	57
+pal	a06.s0	3	set	57
+pal	a06.s0	4	set	57
+pal	a06.s0	5	set	57
+pal	a06.s0	6	set	57
+pal	a06.s0	7	set	57
+area	a07_play_f148527	7
+cam	a07_play_f148527	288	264	264	1032	6	35950
+area	a07.s0	7
+area	a07.s1	7
+area	a07.s2	7
+pal	a07_play_f148527	0	hud	0
+pal	a07_play_f148527	1	hud	1
+pal	a07_play_f148527	2	set	15
+pal	a07_play_f148527	3	set	15
+pal	a07_play_f148527	4	set	15
+pal	a07_play_f148527	5	set	15
+pal	a07_play_f148527	6	set	15
+pal	a07_play_f148527	7	set	15
+pal	a07.s0	2	set	15
+pal	a07.s0	3	set	15
+pal	a07.s0	4	set	15
+pal	a07.s0	5	set	15
+pal	a07.s0	6	set	15
+pal	a07.s0	7	set	15
+pal	a07.s1	0	hud	0
+pal	a07.s1	1	hud	1
+pal	a07.s1	2	set	15
+pal	a07.s1	3	set	15
+pal	a07.s1	4	set	15
+pal	a07.s1	5	set	15
+pal	a07.s1	6	set	16
+pal	a07.s1	7	set	16
+pal	a07.s2	0	hud	0
+pal	a07.s2	1	hud	1
+pal	a07.s2	2	set	17
+pal	a07.s2	3	set	17
+pal	a07.s2	4	set	17
+pal	a07.s2	5	set	17
+pal	a07.s2	6	set	17
+pal	a07.s2	7	set	17
+area	a08_play_f166874	8
+cam	a08_play_f166874	425	520	362	1288	6	32769
+area	a08.s0	8
+area	a08.s1	8
+pal	a08_play_f166874	0	hud	0
+pal	a08_play_f166874	1	hud	1
+pal	a08_play_f166874	2	set	18
+pal	a08_play_f166874	3	set	18
+pal	a08_play_f166874	4	set	18
+pal	a08_play_f166874	5	set	18
+pal	a08_play_f166874	6	set	18
+pal	a08_play_f166874	7	set	18
+pal	a08.s0	0	hud	0
+pal	a08.s0	1	hud	1
+pal	a08.s0	2	set	18
+pal	a08.s0	3	set	18
+pal	a08.s0	4	set	18
+pal	a08.s0	5	set	18
+pal	a08.s0	6	set	18
+pal	a08.s0	7	set	18
+pal	a08.s1	0	hud	0
+pal	a08.s1	1	hud	1
+pal	a08.s1	2	set	19
+pal	a08.s1	3	set	19
+pal	a08.s1	4	set	19
+pal	a08.s1	5	set	19
+pal	a08.s1	6	set	19
+pal	a08.s1	7	set	18
+area	a09_play_f184190	9
+cam	a09_play_f184190	277	8	10	264	4	32769
+area	a09.s0	9
+area	a09.s1	9
+pal	a09_play_f184190	0	hud	0
+pal	a09_play_f184190	1	hud	1
+pal	a09_play_f184190	2	set	20
+pal	a09_play_f184190	3	set	20
+pal	a09_play_f184190	4	set	20
+pal	a09_play_f184190	5	set	20
+pal	a09_play_f184190	6	set	20
+pal	a09_play_f184190	7	set	20
+pal	a09.s0	2	set	20
+pal	a09.s0	3	set	20
+pal	a09.s0	4	set	20
+pal	a09.s0	5	set	20
+pal	a09.s0	6	set	20
+pal	a09.s0	7	set	20
+pal	a09.s1	0	hud	0
+pal	a09.s1	1	hud	1
+pal	a09.s1	2	set	20
+pal	a09.s1	3	set	20
+pal	a09.s1	4	set	21
+pal	a09.s1	5	set	20
+pal	a09.s1	6	set	20
+pal	a09.s1	7	set	20
+area	a10_play_f200620	10
+cam	a10_play_f200620	319	0	114	256	0	32769
+band	a10_play_f200620	20480	0	1	39
+area	a10.s0	10
+pal	a10_play_f200620	0	hud	0
+pal	a10_play_f200620	1	hud	1
+pal	a10_play_f200620	2	set	22
+pal	a10_play_f200620	3	set	22
+pal	a10_play_f200620	4	set	22
+pal	a10_play_f200620	5	set	22
+pal	a10_play_f200620	6	set	22
+pal	a10_play_f200620	7	set	22
+pal	a10.s0	0	hud	0
+pal	a10.s0	1	hud	1
+pal	a10.s0	2	set	22
+pal	a10.s0	3	set	22
+pal	a10.s0	4	set	22
+pal	a10.s0	5	set	22
+pal	a10.s0	6	set	22
+pal	a10.s0	7	set	22
+area	a11_play_f216119	11
+cam	a11_play_f216119	320	8	288	264	4	32769
+area	a11.s0	11
+pal	a11_play_f216119	0	hud	0
+pal	a11_play_f216119	1	bonus	0
+pal	a11_play_f216119	2	set	58
+pal	a11_play_f216119	3	set	58
+pal	a11_play_f216119	4	set	58
+pal	a11_play_f216119	5	set	58
+pal	a11_play_f216119	6	set	58
+pal	a11_play_f216119	7	set	58
+pal	a11.s0	0	hud	0
+pal	a11.s0	1	bonus	0
+pal	a11.s0	2	set	58
+pal	a11.s0	3	set	58
+pal	a11.s0	4	set	58
+pal	a11.s0	5	set	58
+pal	a11.s0	6	set	58
+pal	a11.s0	7	set	58
+area	a12_play_f218584	12
+cam	a12_play_f218584	256	8	128	520	4	32769
+area	a12.s0	12
+area	a12.s1	12
+pal	a12_play_f218584	0	hud	0
+pal	a12_play_f218584	1	hud	1
+pal	a12_play_f218584	2	set	23
+pal	a12_play_f218584	3	set	23
+pal	a12_play_f218584	4	set	23
+pal	a12_play_f218584	5	set	23
+pal	a12_play_f218584	6	set	23
+pal	a12_play_f218584	7	set	23
+pal	a12.s0	2	set	23
+pal	a12.s0	3	set	23
+pal	a12.s0	4	set	23
+pal	a12.s0	5	set	23
+pal	a12.s0	6	set	23
+pal	a12.s0	7	set	23
+pal	a12.s1	0	hud	0
+pal	a12.s1	1	hud	1
+pal	a12.s1	2	set	23
+pal	a12.s1	3	set	24
+pal	a12.s1	4	set	24
+pal	a12.s1	5	set	24
+pal	a12.s1	6	set	24
+pal	a12.s1	7	set	24
+area	a13_play_f229236	13
+cam	a13_play_f229236	349	8	46	264	4	32769
+area	a13.s0	13
+pal	a13_play_f229236	0	hud	0
+pal	a13_play_f229236	1	hud	1
+pal	a13_play_f229236	2	set	25
+pal	a13_play_f229236	3	set	25
+pal	a13_play_f229236	4	set	25
+pal	a13_play_f229236	5	set	25
+pal	a13_play_f229236	6	set	25
+pal	a13_play_f229236	7	set	25
+pal	a13.s0	0	hud	0
+pal	a13.s0	1	hud	1
+pal	a13.s0	2	set	25
+pal	a13.s0	3	set	25
+pal	a13.s0	4	set	25
+pal	a13.s0	5	set	25
+pal	a13.s0	6	set	25
+pal	a13.s0	7	set	25
+area	a14_start_f233908	14
+cam	a14_start_f233908	256	8	0	264	4	32769
+pal	a14_start_f233908	0	hud	0
+pal	a14_start_f233908	1	hud	1
+pal	a14_start_f233908	2	set	26
+pal	a14_start_f233908	3	set	26
+pal	a14_start_f233908	4	set	26
+pal	a14_start_f233908	5	set	26
+pal	a14_start_f233908	6	set	26
+pal	a14_start_f233908	7	set	26
+area	a15_play_f234579	15
+cam	a15_play_f234579	256	8	768	689	2	32769
+area	a15.s0	15
+pal	a15_play_f234579	0	hud	0
+pal	a15_play_f234579	1	hud	1
+pal	a15_play_f234579	2	set	27
+pal	a15_play_f234579	3	set	27
+pal	a15_play_f234579	4	set	27
+pal	a15_play_f234579	5	set	27
+pal	a15_play_f234579	6	set	27
+pal	a15_play_f234579	7	set	27
+pal	a15.s0	0	hud	0
+pal	a15.s0	1	hud	1
+pal	a15.s0	2	set	27
+pal	a15.s0	3	set	27
+pal	a15.s0	4	set	27
+pal	a15.s0	5	set	27
+pal	a15.s0	6	set	27
+pal	a15.s0	7	set	27
+area	a16_play_f237473	16
+cam	a16_play_f237473	288	8	32	264	2	32769
+kept	a16_play_f237473	0	0	256	64	10	19
+area	a16.s0	16
+pal	a16_play_f237473	0	hud	0
+pal	a16_play_f237473	2	set	28
+pal	a16_play_f237473	3	set	28
+pal	a16_play_f237473	4	set	28
+pal	a16_play_f237473	5	set	28
+pal	a16_play_f237473	6	set	28
+pal	a16_play_f237473	7	set	28
+pal	a16.s0	0	hud	0
+pal	a16.s0	1	hud	1
+pal	a16.s0	2	set	28
+pal	a16.s0	3	set	28
+pal	a16.s0	4	set	28
+pal	a16.s0	5	set	28
+pal	a16.s0	6	set	28
+pal	a16.s0	7	set	28
+area	a17_play_f243510	17
+cam	a17_play_f243510	279	8	279	264	0	32769
+area	a17.s0	17
+pal	a17_play_f243510	0	hud	0
+pal	a17_play_f243510	1	hud	1
+pal	a17_play_f243510	2	set	29
+pal	a17_play_f243510	3	set	29
+pal	a17_play_f243510	4	set	29
+pal	a17_play_f243510	5	set	29
+pal	a17_play_f243510	6	set	29
+pal	a17_play_f243510	7	pick	1	110
+pal	a17.s0	2	set	29
+pal	a17.s0	3	set	29
+pal	a17.s0	4	set	29
+pal	a17.s0	5	set	29
+pal	a17.s0	6	set	29
+pal	a17.s0	7	set	29
+area	a18_play_f250475	18
+cam	a18_play_f250475	336	264	336	776	2	35950
+area	a18.s0	18
+pal	a18_play_f250475	0	hud	0
+pal	a18_play_f250475	1	hud	1
+pal	a18_play_f250475	2	set	31
+pal	a18_play_f250475	3	set	31
+pal	a18_play_f250475	4	set	31
+pal	a18_play_f250475	5	set	31
+pal	a18_play_f250475	6	set	31
+pal	a18_play_f250475	7	set	31
+pal	a18.s0	0	hud	0
+pal	a18.s0	1	hud	1
+pal	a18.s0	2	set	31
+pal	a18.s0	3	set	31
+pal	a18.s0	4	set	31
+pal	a18.s0	5	set	31
+pal	a18.s0	6	set	31
+pal	a18.s0	7	set	31
+area	a19_play_f269194	19
+cam	a19_play_f269194	256	8	256	264	2	32769
+kept	a19_play_f269194	0	0	256	16	12	25
+area	a19.s0	19
+pal	a19_play_f269194	0	hud	0
+pal	a19_play_f269194	1	hud	1
+pal	a19_play_f269194	2	set	32
+pal	a19_play_f269194	3	set	32
+pal	a19_play_f269194	4	set	32
+pal	a19_play_f269194	5	set	32
+pal	a19_play_f269194	6	set	32
+pal	a19_play_f269194	7	set	32
+pal	a19.s0	0	hud	0
+pal	a19.s0	1	hud	1
+pal	a19.s0	2	set	32
+pal	a19.s0	3	set	32
+pal	a19.s0	4	set	32
+pal	a19.s0	5	set	32
+pal	a19.s0	6	set	32
+pal	a19.s0	7	set	32
+area	a20_play_f281608	20
+cam	a20_play_f281608	303	8	303	264	2	32769
+area	a20.s0	20
+pal	a20_play_f281608	0	hud	0
+pal	a20_play_f281608	1	hud	1
+pal	a20_play_f281608	2	set	33
+pal	a20_play_f281608	3	set	33
+pal	a20_play_f281608	4	set	34
+pal	a20_play_f281608	5	set	33
+pal	a20_play_f281608	6	set	33
+pal	a20_play_f281608	7	pick	1	136
+pal	a20.s0	0	hud	0
+pal	a20.s0	1	hud	1
+pal	a20.s0	2	set	33
+pal	a20.s0	3	set	33
+pal	a20.s0	4	set	34
+pal	a20.s0	5	set	33
+pal	a20.s0	6	set	33
+pal	a20.s0	7	pick	1	136
+area	a21_play_f295455	21
+cam	a21_play_f295455	391	8	391	264	2	32769
+area	a21.s0	21
+area	a21.s1	21
+# a21.s1: build_later_areas replaces this state's colours (PCYCLE): count only
+area	a21.s2	21
+# a21.s2: build_later_areas replaces this state's colours (PCYCLE): count only
+pal	a21_play_f295455	0	hud	0
+pal	a21_play_f295455	2	set	35
+pal	a21_play_f295455	3	set	35
+pal	a21_play_f295455	4	set	35
+pal	a21_play_f295455	5	set	35
+pal	a21_play_f295455	6	set	35
+pal	a21_play_f295455	7	set	35
+pal	a21.s0	0	hud	0
+pal	a21.s0	2	set	35
+pal	a21.s0	3	set	35
+pal	a21.s0	4	set	35
+pal	a21.s0	5	set	35
+pal	a21.s0	6	set	35
+pal	a21.s0	7	set	35
+area	a22_start_f305634	22
+cam	a22_start_f305634	512	8	512	264	0	32769
+pal	a22_start_f305634	0	hud	0
+pal	a22_start_f305634	1	hud	1
+pal	a22_start_f305634	2	set	37
+pal	a22_start_f305634	3	set	37
+pal	a22_start_f305634	4	set	37
+pal	a22_start_f305634	5	set	37
+pal	a22_start_f305634	6	set	37
+pal	a22_start_f305634	7	set	33

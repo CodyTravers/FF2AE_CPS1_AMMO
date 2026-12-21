@@ -1,0 +1,247 @@
+diff --git a/scripts/target/hbmame/ff2ae.lua b/scripts/target/hbmame/ff2ae.lua
+new file mode 100644
+index 00000000..3cadfccd
+--- /dev/null
++++ b/scripts/target/hbmame/ff2ae.lua
+@@ -0,0 +1,66 @@
++-- license:GPL_2.0
++---------------------------------------------------------------------------
++--   ff2ae.lua: a small HBMAME with only the CPS-1 drivers
++--   (cps1.cpp, cps1_v.cpp, cps1mis.cpp); driver filter src/hbmame/ff2ae.flt ("+name" for each set of the cps1.cpp and cps1mis.cpp sections of hbmame.lst)
++--   make TARGET=hbmame SUBTARGET=ff2ae
++---------------------------------------------------------------------------
++
++CPUS["M680X0"] = true
++CPUS["Z80"] = true
++CPUS["PIC16C5X"] = true
++CPUS["DSP16"] = true -- qsound
++
++SOUNDS["YM2151"] = true
++SOUNDS["OKIM6295"] = true
++SOUNDS["MSM5205"] = true
++SOUNDS["QSOUND"] = true
++
++MACHINES["TTL74157"] = true
++MACHINES["EEPROMDEV"] = true
++MACHINES["GEN_LATCH"] = true
++MACHINES["TIMEKPR"] = true
++MACHINES["UPD4701"] = true
++MACHINES["Z80DAISY"] = true -- z80.cpp
++
++function linkProjects_hbmame_ff2ae(_target, _subtarget)
++	links {
++		"capcom",
++	}
++end
++
++function createProjects_hbmame_ff2ae(_target, _subtarget)
++	createHBMAMEProjects(_target, _subtarget, "capcom")
++	files {
++		MAME_DIR .. "src/hbmame/drivers/cps1.cpp",
++		MAME_DIR .. "src/hbmame/drivers/cps1_v.cpp",
++		MAME_DIR .. "src/hbmame/drivers/cps1mis.cpp",
++		MAME_DIR .. "src/mame/capcom/kabuki.cpp",
++	}
++end
++
++function createHBMAMEProjects(_target, _subtarget, _name)
++	project (_name)
++	targetsubdir(_target .."_" .. _subtarget)
++	kind (LIBTYPE)
++	uuid (os.uuid("drv-" .. _target .."_" .. _subtarget .. "_" .._name))
++	precompiledheaders()
++
++	includedirs {
++		MAME_DIR .. "src/osd",
++		MAME_DIR .. "src/emu",
++		MAME_DIR .. "src/devices",
++		MAME_DIR .. "src/hbmame/includes",
++		MAME_DIR .. "src/hbmame",
++		MAME_DIR .. "src/mame",
++		MAME_DIR .. "src/mame/shared",
++		MAME_DIR .. "src/lib",
++		MAME_DIR .. "src/lib/util",
++		MAME_DIR .. "3rdparty",
++		MAME_DIR .. "3rdparty/zlib",
++		GEN_DIR  .. "mame/layout",
++		GEN_DIR  .. "hbmame/layout",
++	}
++	includedirs {
++		ext_includedir("flac"),
++	}
++end
+diff --git a/src/hbmame/ff2ae.flt b/src/hbmame/ff2ae.flt
+new file mode 100644
+index 00000000..14ea3096
+--- /dev/null
++++ b/src/hbmame/ff2ae.flt
+@@ -0,0 +1,131 @@
++// a source pattern (any file under src/mame) so the filter starts from no driver; then the CPS-1 sets by name
++capcom/cps1.cpp
+++3wonders
+++captcomm
+++cawing
+++dino
+++ffight
+++forgottn
+++ghouls
+++knights
+++kod
+++mbombrd
+++megaman
+++mercs
+++mercsur1
+++pnickj
+++punisher
+++sf2
+++sf2ce
+++sf2hf
+++sfach
+++sfzbch
+++sfzch
+++slammast
+++strider
+++unsquad
+++varth
+++willow
+++wof
+++wofch
+++3wonders01
+++3wonders02
+++3wonders03
+++3wonders04
+++area88rk
+++area88rka
+++cawing01
+++cps1demo
+++cps1frog
+++cps1testm
+++cps1testma
+++daimakb
+++daimakaik
+++ghoulsmaiden
+++ghoulsknight
+++ghoulsumaiden
+++ghoulsuknight
+++daimakaimaiden
+++daimakaiknight
+++ffightae
+++ffightae01
+++ffightae02
+++ffightae03
+++ffightae04
+++ffightaek
+++ffight01
+++ffight02
+++ffight03
+++ffight04
+++ffightj01
+++ffightj2s01
+++ffightj2s02
+++ffightj2s03
+++ffightj2s04
+++ffightj1s01
+++ffightjk
+++ffightjs01
+++ffightus01
+++ff2ae
+++forgottnsf2
+++ghoulsf2
+++kodjk
+++kodr01
+++kodr02
+++kodu01
+++kodu02
+++kodu03
+++kodu04
+++knights01
+++knights02
+++knights03
+++knights04
+++knights05
+++knights06
+++knights07
+++knights08
+++knights09
+++knights10
+++knights11
+++knights12
+++knights13
+++knights14
+++knights15
+++knights16
+++knights17
+++knights18
+++knights19
+++knights20
+++knights21
+++knights22
+++knights23
+++knights24
+++knights25
+++knights26
+++knights27
+++knights28
+++knights29
+++mercs01
+++mercjs01
+++mbombrd01
+++mbombrd02
+++mbombrd03
+++mbombrd04
+++pnicku
+++rockmank
+++slammast01
+++slammast02
+++slammast03
+++slammast04
+++slammast05
+++slammast06
+++strider01
+++strider02
+++strider04
+++strider05
+++striderjs01
+++striderus01
+++varth01
+++varth02
+++willow01
+++willow02
+diff --git a/build-local/include/SDL2/SDL_ttf.h b/build-local/include/SDL2/SDL_ttf.h
+new file mode 100644
+index 00000000..14a76d81
+--- /dev/null
++++ b/build-local/include/SDL2/SDL_ttf.h
+@@ -0,0 +1,32 @@
++/* Local build aid: the SDL2_ttf 2.22 declarations MAME's font_sdl.cpp uses (the system has the runtime library
++   libSDL2_ttf-2.0.so.0 but not its development header). */
++#ifndef SDL_TTF_H_
++#define SDL_TTF_H_
++#include <SDL2/SDL.h>
++#ifdef __cplusplus
++extern "C" {
++#endif
++#define SDL_TTF_MAJOR_VERSION 2
++#define SDL_TTF_MINOR_VERSION 22
++#define SDL_TTF_PATCHLEVEL 0
++#define TTF_MAJOR_VERSION SDL_TTF_MAJOR_VERSION
++#define TTF_MINOR_VERSION SDL_TTF_MINOR_VERSION
++#define TTF_PATCHLEVEL SDL_TTF_PATCHLEVEL
++#define TTF_STYLE_NORMAL 0x00
++#define TTF_STYLE_BOLD 0x01
++#define TTF_STYLE_ITALIC 0x02
++#define TTF_STYLE_UNDERLINE 0x04
++#define TTF_STYLE_STRIKETHROUGH 0x08
++typedef struct _TTF_Font TTF_Font;
++extern DECLSPEC int SDLCALL TTF_Init(void);
++extern DECLSPEC void SDLCALL TTF_Quit(void);
++extern DECLSPEC TTF_Font * SDLCALL TTF_OpenFontIndex(const char *file, int ptsize, long index);
++extern DECLSPEC void SDLCALL TTF_CloseFont(TTF_Font *font);
++extern DECLSPEC void SDLCALL TTF_SetFontStyle(TTF_Font *font, int style);
++extern DECLSPEC int SDLCALL TTF_FontLineSkip(const TTF_Font *font);
++extern DECLSPEC SDL_Surface * SDLCALL TTF_RenderUTF8_Solid(TTF_Font *font, const char *text, SDL_Color fg);
++#define TTF_GetError SDL_GetError
++#ifdef __cplusplus
++}
++#endif
++#endif

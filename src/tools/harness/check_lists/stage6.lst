@@ -1,0 +1,89 @@
+# stage 6 (areas 17-22): the area objects $30-$33, the camera programs 50-64, the up sections,
+# op $87, boss $0F (shrineboss.c); later-stage recordings: <kind>/<session> <entry>
+# the census's recordings of stage 6 (hunting bot from the chain's states)
+objects/s2p_736 81824b
+objects/s2p_747 81824b
+objects/s2p_748 81824b
+players/s2p_742 82a2b2
+players/s2p_747 82a2b2
+players/s2p_748 82a2b2
+player_hit/s2p_747 829bd7
+player_hit/s2p_748 829bd7
+enemy_hit/s2p_736 81896d
+level/s2p_740 82967d
+level/s2p_747 82967d
+level/s2p_750 82967d
+camera/s2p_735 80d938
+camera/s2p_743 80d938
+camera/s2p_746 80d938
+camera/s2p_747 80d938
+camera/s2p_750 80d938
+# the chain's own game (record_chain_calls.sh, M3_OUT=captures/m3/stage6): area 18's up sections
+stage6/camera/s2p_737r 80d938
+stage6/camera/s2p_738r 80d938
+stage6/camera/s2p_739r 80d938
+# the chain's $0F fight from segment 47's state in parts (record_parts.sh - 47 294800 1000 6 p):
+# the entrance to the knock-out and the removal, then $39 and $3C
+stage6/objects/s2p_747pa 81824b
+stage6/objects/s2p_747pb 81824b
+stage6/objects/s2p_747pc 81824b
+stage6/objects/s2p_747pd 81824b
+stage6/objects/s2p_747pe 81824b
+stage6/objects/s2p_747pf 81824b
+stage6/camera/s2p_744r 80d938
+stage6/players/s2p_747pa 82a2b2
+stage6/players/s2p_747pb 82a2b2
+stage6/players/s2p_747pc 82a2b2
+stage6/players/s2p_747pd 82a2b2
+stage6/players/s2p_747pe 82a2b2
+# the fight with the boss's health lowered to $98 after its entrance (boss_hp_wrap.lua, POKE_DESC=d5cf
+# POKE_HP=98): the low-health leaps back to the shrine
+stage6/objects/s2p_747ha 81824b
+stage6/objects/s2p_747hb 81824b
+stage6/objects/s2p_747hc 81824b
+# area 19's start (ops $84 x 2, $87, the $30 spawn): record_parts.sh - 40 268000 1000 1 r level
+stage6/level/s2p_740ra 82967d
+# area 18 with the section-walking bot (BOT_SECTION=1, PART_LEN=3000; from part d on SEED=1736):
+# sections 4 and 8 (the camera's up move), the far half, camera program 54, into area 19
+stage6/a18/camera/s2p_736 80d938
+stage6/a18/camera/s2p_736b 80d938
+stage6/a18/camera/s2p_736c 80d938
+stage6/a18/camera/s2p_1736d 80d938
+stage6/a18/camera/s2p_1736e 80d938
+stage6/a18/camera/s2p_1736f 80d938
+stage6/a18/camera/s2p_1736g 80d938
+stage6/a18/level/s2p_1736d 82967d
+stage6/a18/level/s2p_1736e 82967d
+stage6/a18/level/s2p_1736f 82967d
+stage6/a18/level/s2p_1736g 82967d
+stage6/a18/objects/s2p_1736d 81824b
+stage6/a18/objects/s2p_1736e 81824b
+stage6/a18/objects/s2p_1736f 81824b
+stage6/a18/objects/s2p_1736g 81824b
+stage6/a18/players/s2p_1736d 82a2b2
+stage6/a18/players/s2p_1736e 82a2b2
+stage6/a18/players/s2p_1736f 82a2b2
+stage6/a18/players/s2p_1736g 82a2b2
+# boss $0F's paths from the chain's area 21 state (record_parts.sh tools/capture/boss6_wrap.lua 47 294800
+# 1000 4 <suffix> objects): i POKE_HP=98 (the leap back, the dash, the special death), j IDLE=300
+# KILL_AFTER_LEAP=1 BOT_HUNT_ANY=1 (the fall off the shrine; its hit and removal too), k POKE_HP=0
+# IDLE=3000 (the script's leaps), n POKE_HP=0 IDLE=3000 OCC_SCRIPT=1 (the dash's other side, $81:8719)
+stage6/objects/s2p_747ia 81824b
+stage6/objects/s2p_747ib 81824b
+stage6/objects/s2p_747ic 81824b
+stage6/objects/s2p_747id 81824b
+stage6/objects/s2p_747ja 81824b
+stage6/objects/s2p_747jb 81824b
+stage6/objects/s2p_747jc 81824b
+stage6/objects/s2p_747jd 81824b
+stage6/objects/s2p_747ka 81824b
+stage6/objects/s2p_747kb 81824b
+stage6/objects/s2p_747kc 81824b
+stage6/objects/s2p_747kd 81824b
+stage6/objects/s2p_747na 81824b
+stage6/objects/s2p_747nb 81824b
+stage6/objects/s2p_747nc 81824b
+stage6/objects/s2p_747nd 81824b
+stage6/enemy_hit/s2p_747jb 81896d
+stage6/removal/s2p_747jb 80f309
+stage6/removal/s2p_748r 80f309

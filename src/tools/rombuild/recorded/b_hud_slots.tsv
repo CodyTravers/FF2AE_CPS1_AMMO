@@ -1,0 +1,9 @@
+# The BG3 portrait slots at the HUD moment the HUD builders read (stage 1, two players, the moment of
+# tools/convert/hud_template.c's HUD_SHOWN): VRAM $4080 + 32 slot (BG3 characters $10 + 4 slot), the portrait id
+# $82:CB2A had loaded into each. Slots 0-1: the players' own portraits (Haggar, Maki: their name records' byte 0),
+# slot 2: object panel 0's (BULL, record $82:EA87 byte 0). Slot 3 (object panel 1's, cleared) is read by no
+# builder. A recorded measurement; checked by tools/rombuild/b_check_hud.py.
+# rows: "slot", the slot number, the portrait id (tab-separated)
+slot	0	1
+slot	1	0
+slot	2	5

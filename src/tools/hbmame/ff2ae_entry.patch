@@ -1,0 +1,144 @@
+diff --git a/src/hbmame/drivers/cps1mis.cpp b/src/hbmame/drivers/cps1mis.cpp
+index 5104cf8a..092c2567 100644
+--- a/src/hbmame/drivers/cps1mis.cpp
++++ b/src/hbmame/drivers/cps1mis.cpp
+@@ -303,6 +303,70 @@ INPUT_PORTS_START( ffightae )
+ 	PORT_DIPSETTING(    0x00, DEF_STR( Test ) )
+ INPUT_PORTS_END
+ 
++// player 3 at CPS-B register 0x36 (ff2ae.key in2), coin 3 and start 3 in its byte, as on ffightae;
++// every switch Off is the factory setting
++INPUT_PORTS_START( ff2ae )
++	PORT_INCLUDE( cps1_3players )
++
++	PORT_START("DSWA")
++	CPS1_COINAGE_1( "SW(A)" )
++	PORT_DIPNAME( 0x40, 0x40, "2 Credits to Start, 1 to Continue" ) PORT_DIPLOCATION("SW(A):7")
++	PORT_DIPSETTING(    0x40, DEF_STR( Off ) )
++	PORT_DIPSETTING(    0x00, DEF_STR( On ) )
++	PORT_DIPNAME( 0x80, 0x80, "Infinite Time" )                     PORT_DIPLOCATION("SW(A):8")
++	PORT_DIPSETTING(    0x80, DEF_STR( Off ) )
++	PORT_DIPSETTING(    0x00, DEF_STR( On ) )
++
++	PORT_START("DSWB")
++	PORT_DIPNAME( 0x07, 0x07, DEF_STR( Difficulty ) )               PORT_DIPLOCATION("SW(B):1,2,3")
++	PORT_DIPSETTING(    0x04, DEF_STR( Easiest ) )
++	PORT_DIPSETTING(    0x05, DEF_STR( Easier ) )
++	PORT_DIPSETTING(    0x06, DEF_STR( Easy ) )
++	PORT_DIPSETTING(    0x07, DEF_STR( Normal ) )
++	PORT_DIPSETTING(    0x00, DEF_STR( Medium ) )
++	PORT_DIPSETTING(    0x01, DEF_STR( Hard ) )
++	PORT_DIPSETTING(    0x02, DEF_STR( Harder ) )
++	PORT_DIPSETTING(    0x03, DEF_STR( Hardest ) )
++	PORT_DIPNAME( 0x18, 0x18, "Difficulty 2" )                      PORT_DIPLOCATION("SW(B):4,5")
++	PORT_DIPSETTING(    0x10, DEF_STR( Easy ) )
++	PORT_DIPSETTING(    0x18, DEF_STR( Normal ) )
++	PORT_DIPSETTING(    0x00, DEF_STR( Hard ) )
++	PORT_DIPSETTING(    0x08, DEF_STR( Hardest ) )
++	PORT_DIPNAME( 0x60, 0x60, DEF_STR( Bonus_Life ) )               PORT_DIPLOCATION("SW(B):6,7")
++	PORT_DIPSETTING(    0x60, "100k" )
++	PORT_DIPSETTING(    0x40, "200k" )
++	PORT_DIPSETTING(    0x20, "100k and every 200k" )
++	PORT_DIPSETTING(    0x00, DEF_STR( None ) )
++	PORT_DIPNAME( 0x80, 0x80, "Players Hit Each Other" )            PORT_DIPLOCATION("SW(B):8")
++	PORT_DIPSETTING(    0x00, DEF_STR( No ) )
++	PORT_DIPSETTING(    0x80, DEF_STR( Yes ) )
++
++	PORT_START("DSWC")
++	PORT_DIPNAME( 0x03, 0x03, DEF_STR( Lives ) )                    PORT_DIPLOCATION("SW(C):1,2")
++	PORT_DIPSETTING(    0x00, "1" )
++	PORT_DIPSETTING(    0x03, "2" )
++	PORT_DIPSETTING(    0x02, "3" )
++	PORT_DIPSETTING(    0x01, "4" )
++	PORT_DIPNAME( 0x04, 0x04, DEF_STR( Free_Play ) )                PORT_DIPLOCATION("SW(C):3")
++	PORT_DIPSETTING(    0x04, DEF_STR( Off ) )
++	PORT_DIPSETTING(    0x00, DEF_STR( On ) )
++	PORT_DIPNAME( 0x08, 0x08, "Freeze" )                            PORT_DIPLOCATION("SW(C):4")
++	PORT_DIPSETTING(    0x08, DEF_STR( Off ) )
++	PORT_DIPSETTING(    0x00, DEF_STR( On ) )
++	PORT_DIPNAME( 0x10, 0x10, DEF_STR( Players ) )                  PORT_DIPLOCATION("SW(C):5")
++	PORT_DIPSETTING(    0x10, "2" )
++	PORT_DIPSETTING(    0x00, "3" )
++	PORT_DIPNAME( 0x20, 0x20, DEF_STR( Demo_Sounds ) )              PORT_DIPLOCATION("SW(C):6")
++	PORT_DIPSETTING(    0x00, DEF_STR( Off ) )
++	PORT_DIPSETTING(    0x20, DEF_STR( On ) )
++	PORT_DIPNAME( 0x40, 0x40, DEF_STR( Allow_Continue ) )           PORT_DIPLOCATION("SW(C):7")
++	PORT_DIPSETTING(    0x00, DEF_STR( No ) )
++	PORT_DIPSETTING(    0x40, DEF_STR( Yes ) )
++	PORT_DIPNAME( 0x80, 0x80, "Game Mode")                          PORT_DIPLOCATION("SW(C):8")
++	PORT_DIPSETTING(    0x80, "Game" )
++	PORT_DIPSETTING(    0x00, DEF_STR( Test ) )
++INPUT_PORTS_END
++
+ /********************************************************************
+ *
+ *  Machine Driver macro
+@@ -1185,6 +1249,47 @@ ROM_START( daimakaiknight )
+ 	ROM_LOAD( "daimakai.key", 0x00, 0x80, CRC(4d1e621d) SHA1(c3636962bee035aa0a26125d8af4826bf7f148e8) )
+ ROM_END
+ 
++/*****************************
++ Final Fight 2 Arcade Edition
++******************************/
++
++// Mega Man: The Power Battle's board (RCM63B, CPS-B-21) with player 3 at register 0x36 (ff2ae.key)
++ROM_START( ff2ae )
++	ROM_REGION( CODE_SIZE, "maincpu", 0 )
++	ROM_LOAD16_WORD_SWAP( "rcmu_23b.8f", 0x000000, 0x80000, CRC(12586ff8) SHA1(be1124770bdc750e6a009e51316b416f8cdfec46) )
++	ROM_LOAD16_WORD_SWAP( "rcmu_22b.7f", 0x080000, 0x80000, CRC(5f95a10c) SHA1(244fe577115489994ac406ce55687ce300fc0509) )
++	ROM_LOAD16_WORD_SWAP( "rcmu_21a.6f", 0x100000, 0x80000, CRC(e0554db0) SHA1(f3df2e31697d4d460c1519ea196323d562fcb9d0) )
++
++	ROM_REGION( 0x800000, "gfx", 0 )
++	ROM_LOAD64_WORD( "rcm_01.3a",  0x000000, 0x80000, CRC(d2a5c5eb) SHA1(f052968d302dfcc8d3f69d46e341f104c767b3da) )
++	ROM_LOAD64_WORD( "rcm_02.4a",  0x000002, 0x80000, CRC(17028783) SHA1(6326f77d8232f2623c4e8fb6875c975a23bd1ea6) )
++	ROM_LOAD64_WORD( "rcm_03.5a",  0x000004, 0x80000, CRC(da927311) SHA1(e8bb2a537b0871fa22397f507e20eee6036fc94f) )
++	ROM_LOAD64_WORD( "rcm_04.6a",  0x000006, 0x80000, CRC(e9e16bd2) SHA1(dbf19c39beeb19ec2d133664ecc2725f3ebaf391) )
++	ROM_LOAD64_WORD( "rcm_05.7a",  0x200000, 0x80000, CRC(88521914) SHA1(7e3de64c00226e14ce972e667e7c866129a5a79f) )
++	ROM_LOAD64_WORD( "rcm_06.8a",  0x200002, 0x80000, CRC(3143a965) SHA1(259aca817a7560e1147ca634e38ff953d9eebf57) )
++	ROM_LOAD64_WORD( "rcm_07.9a",  0x200004, 0x80000, CRC(0a16769d) SHA1(b4f9d6a853aacb5df82815c169958752b20f4e72) )
++	ROM_LOAD64_WORD( "rcm_08.10a", 0x200006, 0x80000, CRC(86c00235) SHA1(45c5a93ebfdd515aa275552aa57c5b4a8a929e2d) )
++	ROM_LOAD64_WORD( "rcm_10.3c",  0x400000, 0x80000, CRC(14897484) SHA1(b0263f96baad1f1aceba9d09e1bccb3295a3b89d) )
++	ROM_LOAD64_WORD( "rcm_11.4c",  0x400002, 0x80000, CRC(e53f7503) SHA1(5e0d5ea0557b461c901982688f123846e6102a59) )
++	ROM_LOAD64_WORD( "rcm_12.5c",  0x400004, 0x80000, CRC(cce811f8) SHA1(8a86956d429daba4b055e0178ca45bc24588e700) )
++	ROM_LOAD64_WORD( "rcm_13.6c",  0x400006, 0x80000, CRC(745f555f) SHA1(14851e38a8f198042fe83593b84804a4b9b070fe) )
++	ROM_LOAD64_WORD( "rcm_14.7c",  0x600000, 0x80000, CRC(26d7b850) SHA1(0042da7840419a086cb201606bf4b03eb554bb86) )
++	ROM_LOAD64_WORD( "rcm_15.8c",  0x600002, 0x80000, CRC(397fac74) SHA1(e6202bf73a5dacf61a6bc044b1cccb10874bf8c2) )
++	ROM_LOAD64_WORD( "rcm_16.9c",  0x600004, 0x80000, CRC(0b31018d) SHA1(744a6c825a36058997380876431ea251f867cc82) )
++	ROM_LOAD64_WORD( "rcm_17.10c", 0x600006, 0x80000, CRC(2c67ec4f) SHA1(20ce85b959b5fb2ae9f31384a75fc5d228daa9ec) )
++
++	ROM_REGION( 0x18000, "audiocpu", 0 )
++	ROM_LOAD( "rcm_09.11a", 0x00000, 0x08000, CRC(2eacff01) SHA1(924b418ec3f3d2fff0707c5ebbd4bc4fb7b95ff9) )
++	ROM_CONTINUE(           0x10000, 0x08000 )
++
++	ROM_REGION( 0x40000, "oki", 0 )
++	ROM_LOAD( "rcm_18.11c", 0x00000, 0x20000, CRC(8af13e5e) SHA1(17964a47aeaa0769076bf83c3b9249a38a56cf6c) )
++	ROM_LOAD( "rcm_19.12c", 0x20000, 0x20000, CRC(a538d251) SHA1(ed5a155e0314ae6fdad0b9f8743d179e0d41c783) )
++
++	ROM_REGION( 0x80, "control", 0 )
++	ROM_LOAD( "ff2ae.key", 0x00, 0x80, CRC(9706b199) SHA1(bf390007eac37f9f91db72ea69777c66e6486164) ) // megaman.key with in2 = 0x36
++ROM_END
++
+ /************
+  Final Fight
+ **************/
+@@ -3874,6 +3979,8 @@ GAME( 2017, ffightj1s01,   ffight,   cps1_10MHz, ffight,   cps_state, init_cps1,
+ GAME( 1990, ffightjk,      ffight,   cps1_10MHz, ffight,   cps_state, init_cps1,     ROT0, "hack", "Final Fight (Korean)", MACHINE_SUPPORTS_SAVE )
+ GAME( 2026, ffightus01,    ffight,   cps1_10MHz, ffight,   cps_state, init_cps1,     ROT0, "strygo", "Final Fight EX (USA, 2026-10-24)", MACHINE_SUPPORTS_SAVE )
+ GAME( 2026, ffightjs01,    ffight,   cps1_10MHz, ffight,   cps_state, init_cps1,     ROT0, "strygo", "Final Fight EX (Japan, 2026-10-24)", MACHINE_SUPPORTS_SAVE )
++// Final Fight 2 Arcade Edition
++GAME( 2026, ff2ae,         0,        cps1_12MHz, ff2ae,    cps_state, init_cps1,     ROT0, "AMMO", "Final Fight 2 Arcade Edition", MACHINE_SUPPORTS_SAVE )
+ // Forgotten Worlds
+ GAME( 2017, forgottnsf2,   forgottn, forgottn,   forgottn, cps_state, init_cps1,     ROT0, "Arcadefixer", "Forgotten Worlds (SF2 conversion)", MACHINE_SUPPORTS_SAVE )
+ // The King of Dragons
+diff --git a/src/hbmame/hbmame.lst b/src/hbmame/hbmame.lst
+index 6bef190f..0d9bafdd 100644
+--- a/src/hbmame/hbmame.lst
++++ b/src/hbmame/hbmame.lst
+@@ -622,6 +622,7 @@ ffightj1s01
+ ffightjk
+ ffightjs01
+ ffightus01
++ff2ae
+ forgottnsf2
+ ghoulsf2
+ kodjk

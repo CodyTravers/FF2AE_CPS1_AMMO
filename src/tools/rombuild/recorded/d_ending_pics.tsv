@@ -1,0 +1,62 @@
+# the ending's pictures (build_ending_pics.py --rom): per scene the dump it was converted from (the
+# log's label), the screen's loads, the tilemap screens BG1 ($5000 / $5400) and BG2 ($5800 / $5C00) hold
+# (the area map's page of a region, -1 empty, or a run of its rows), the logo's rows from bank $83, the
+# CGRAM loads and the palette set ($80:8E32); 'pick' gives the scene's area and the BG1 / BG2 map
+# columns kept of FF2's 512 (our choice: '-' all, 'a' a to a + 255, 'a-b')
+screen	a32_win0_0_f305992	32	ending
+page	a32_win0_0_f305992	0x5000	0
+page	a32_win0_0_f305992	0x5400	-1
+page	a32_win0_0_f305992	0x5800	2
+page	a32_win0_0_f305992	0x5c00	1
+cg	a32_win0_0_f305992	0x00	load	hud
+cg	a32_win0_0_f305992	0x20	load	title_text
+cg	a32_win0_0_f305992	0x40	set	66
+pick	a32_win0_0_f305992	32	-	-
+screen	a33_play_f306565	33	ending
+page	a33_play_f306565	0x5000	0
+page	a33_play_f306565	0x5400	-1
+page	a33_play_f306565	0x5800	-1
+page	a33_play_f306565	0x5c00	1
+cg	a33_play_f306565	0x00	load	hud
+cg	a33_play_f306565	0x20	load	title_text
+cg	a33_play_f306565	0x40	set	67
+pick	a33_play_f306565	33	-	-
+screen	a34_f307300	34	ending
+page	a34_f307300	0x5000	0
+page	a34_f307300	0x5400	-1
+page	a34_f307300	0x5800	-1
+page	a34_f307300	0x5c00	1
+cg	a34_f307300	0x00	load	hud
+cg	a34_f307300	0x20	load	title_text
+cg	a34_f307300	0x40	set	68
+pick	a34_f307300	34	0	256
+screen	a35_f311000	35	ending
+page	a35_f311000	0x5000	0
+page	a35_f311000	0x5400	-1
+page	a35_f311000	0x5800	-1
+page	a35_f311000	0x5c00	1
+cg	a35_f311000	0x00	load	hud
+cg	a35_f311000	0x20	load	title_text
+cg	a35_f311000	0x40	set	69
+pick	a35_f311000	35	0	224
+screen	a36_f312200	36	ending
+page	a36_f312200	0x5000	0
+page	a36_f312200	0x5400	-1
+page	a36_f312200	0x5800	2
+page	a36_f312200	0x5c00	1
+cg	a36_f312200	0x00	load	hud
+cg	a36_f312200	0x20	load	title_text
+cg	a36_f312200	0x40	set	70
+pick	a36_f312200	36	0	320-527
+screen	a24_f312650	24	ending_logo
+page	a24_f312650	0x5000	0	8	12
+page	a24_f312650	0x5400	-1
+page	a24_f312650	0x5800	-1
+page	a24_f312650	0x5c00	-1
+text	a24_f312650	0x83d82a	0x5aca	24
+text	a24_f312650	0x83d842	0x5aea	24
+text	a24_f312650	0x83d85a	0x5b0a	24
+cg	a24_f312650	0x00	load	hud
+cg	a24_f312650	0x20	load	bg3_e480
+cg	a24_f312650	0x40	set	53
+pick	a24_f312650	24	0	0

@@ -1,0 +1,2 @@
+# later areas' bot log later_bot_s17_3.txt (tools/bot/bot_host.c MISSCHECK=1 BGCOPY=1, tools/build/build_assets.sh): its bgcopy lines (each copy once) and MISSING lines
+bgcopy 18 1024 512 1024 512 32 13 0 1 12936

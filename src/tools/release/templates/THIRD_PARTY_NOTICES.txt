@@ -1,0 +1,108 @@
+Final Fight 2 Arcade Edition: third-party notices
+=================================================
+
+This pack holds FF2AE's own files (by AMMO, GPL-2.0-or-later: see LICENSE.txt), Capcom's
+material in the game's ROM files, and other people's software: emulators, a MiSTer core and
+libraries. This file lists each part that is not AMMO's, its licence, and where its source code
+is. THIRD-PARTY.txt gives each part's exact version, commit and checksum.
+
+SPDX-License-Identifier of FF2AE's own code: GPL-2.0-or-later
+
+
+CAPCOM'S MATERIAL
+-----------------
+The game's ROM files in this pack hold graphics, music, sound and data from Capcom's Final
+Fight 2:
+
+  Windows/MAME/roms/megaman.zip, Linux/MAME/roms/megaman.zip, macOS/MAME-*/roms/megaman.zip
+  Windows/HBMAME/roms/ff2ae.zip, Linux/HBMAME/roms/ff2ae.zip
+  MiSTer/games/mame/ff2ae.zip
+  Darksoft/games/ff2ae/
+
+The MAME set (megaman.zip) does NOT hold the ten PLD files of Capcom's Mega Man: The Power
+Battle board (buf1, ioa1, prg1, rom1, sou1, rcm63b.1a, iob1.12d, bprg1.11d, ioc1.ic7, c632.ic1),
+which MAME needs to start the set. They are Capcom's and are not in this pack: MAME users copy
+them from their own MAME megaman.zip (see README.txt).
+
+Those bytes are Capcom's. They are not AMMO's, AMMO does not license them, and no licence in
+this pack covers them. Final Fight 2, the Final Fight trademark, Mega Man: The Power Battle and
+the CPS-1 are the property of Capcom. This work is neither official nor licensed by Capcom.
+
+To build these ROM files yourself from your own copy of the game, use the ROM builder:
+https://github.com/CodyTravers/FF2AE_CPS1_AMMO
+
+
+EMULATORS, CORE AND LIBRARIES
+-----------------------------
+
+MAME 0.264
+  Where:    Windows/MAME (mame.exe, plugins/, bgfx/), Linux/MAME (mame, plugins/, bgfx/)
+  Licence:  GPL-2.0 as a whole (MAME's COPYING, beside each binary as COPYING / COPYING.txt);
+            many of its source files are also under BSD-3-Clause; bgfx is BSD-2-Clause.
+  What:     built by us from MAME's official source, tag mame0264, with the CPS-1 driver only
+            (SOURCES=src/mame/capcom/cps1.cpp). The Linux build uses the source unmodified. The
+            Windows build is a MinGW-w64 GCC cross build with one build-script line changed:
+            Windows/MAME/mame_source.diff. plugins/ and bgfx/ come from the same source tree.
+            The Windows binary also contains the MinGW-w64 runtime and GCC's runtime libraries
+            (libstdc++ and libgcc: GPL-3.0-or-later with the GCC Runtime Library Exception;
+            the MinGW-w64 runtime and winpthreads: their own permissive licences).
+  Source:   https://github.com/mamedev/mame (tag mame0264), plus mame_source.diff.
+
+SDLMAME 0.264 for macOS
+  Where:    macOS/MAME-arm64, macOS/MAME-intel
+  Licence:  GPL-2.0 (MAME's licence)
+  What:     the SDLMAME project's macOS builds of MAME 0.264 (mame0264-arm64.zip and
+            mame0264-x86.zip from https://sdlmame.lngn.net/stable/), as released; their docs/
+            folder left out.
+  Source:   MAME 0.264: https://github.com/mamedev/mame (tag mame0264).
+
+SDL2 2.30.12
+  Where:    macOS/MAME-*/Frameworks/SDL2.framework
+  Licence:  zlib
+  Source:   https://github.com/libsdl-org/SDL (release 2.30.12)
+
+HBMAME
+  Where:    Windows/HBMAME (hbmameff2ae.exe), Linux/HBMAME (hbmameff2ae)
+  Licence:  GPL-2.0 (HBMAME's COPYING, beside each binary)
+  What:     built by us from HBMAME's source, at the commit named in THIRD-PARTY.txt, with this
+            game's driver entry and a build target with only the CPS-1 drivers. The changes are
+            in hbmame_ff2ae_source.diff beside each HBMAME binary.
+  Windows:  a MinGW-w64 GCC cross build, statically linked: the binary contains the MinGW-w64
+            runtime and GCC's runtime libraries (libstdc++ and libgcc: GPL-3.0-or-later with the
+            GCC Runtime Library Exception; the MinGW-w64 runtime and winpthreads: their own
+            permissive licences). No DLL is shipped beside it: it loads only these Windows system
+            DLLs, which are part of Windows: ADVAPI32, COMCTL32, DINPUT8, DSOUND, GDI32, KERNEL32,
+            msvcrt, ole32, OLEAUT32, OPENGL32, SETUPAPI, SHCORE, SHELL32, SHLWAPI, USER32, WINMM,
+            WS2_32, WSOCK32 (.dll). Windows/MAME/mame.exe loads the same list without SHCORE.
+  Source:   https://github.com/Robbbert/hbmame (the commit in THIRD-PARTY.txt), plus
+            hbmame_ff2ae_source.diff.
+
+JTCPS1 (MiSTer core)
+  Where:    MiSTer/_Arcade/cores/jtcps1.rbf
+  Licence:  GPL-3.0
+  Author:   Jotego
+  Source:   https://github.com/jotego/jtcores
+
+Shared libraries for Linux
+  Where:    Linux/MAME/lib, Linux/HBMAME/lib
+  Licence:  each under its own licence (among them SDL2: zlib; others LGPL, MIT, BSD and similar)
+  What:     unmodified libraries from Ubuntu 24.04 packages, as the binaries were linked; the
+            file names are listed in THIRD-PARTY.txt.
+  Source:   the Ubuntu 24.04 ("noble") source packages, from https://packages.ubuntu.com/ and
+            https://launchpad.net/ubuntu/+source/<package>.
+
+
+SOURCE CODE ON REQUEST
+----------------------
+For the GPL-licensed programs in this pack that we built ourselves (MAME and HBMAME), the
+source is the upstream source named above plus the .diff files beside the binaries. In
+addition, for at least three years after AMMO last distributes this pack, AMMO will provide the
+complete corresponding source code of any GPL or LGPL program in it, at no charge beyond the
+cost of providing it. Ask through the issue tracker at
+https://github.com/CodyTravers/FF2AE_CPS1_AMMO/issues
+
+
+DARKSOFT
+--------
+The Darksoft folder holds only this game's files, in the layout Darksoft's CPS-1 Multi reads.
+No Darksoft software is included.

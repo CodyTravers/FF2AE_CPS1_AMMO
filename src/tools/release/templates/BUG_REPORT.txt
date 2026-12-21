@@ -1,0 +1,29 @@
+FINAL FIGHT 2 ARCADE EDITION - BUG REPORT (one report per bug)
+
+Build id:            @LABEL@, @NAME@
+Platform:            Windows / Linux / macOS / MiSTer / Darksoft / real CPS-1 board (which)
+Emulator / launcher: MAME (2 players / 3 players), HBMAME, MiSTer JTCPS1, Darksoft, ...
+Players in play:     1 / 2 / 3      Characters: __________________
+Where:               stage ___ area ___ (or: attract, title, select, continue, ending, test menu)
+DIP switches:        factory / changed: __________________
+
+What happened:
+
+
+What you expected:
+
+
+How to make it happen again (steps):
+1.
+2.
+3.
+Does it happen every time?  yes / sometimes / once
+
+Attachments (as many as you can):
+- screenshot: MAME / HBMAME F12 (saved in the emulator folder's snap/);
+- video: MAME / HBMAME Shift+F12 starts and stops recording (snap/); or a phone video;
+- input recording: start the game with a "Play and record" launcher, play to the bug, quit (Esc);
+  the .inp file is in the emulator folder's inp/ (name with the date and time). Send it with
+  the launcher's name (2 or 3 players). Under MAME, player 3's inputs come from the plugin and
+  are not in the recording: for a 3-player bug use HBMAME's recorder, or a video;
+- for a crash or freeze: the last screen, and what you pressed just before.

@@ -1,0 +1,45 @@
+# stage 3 (areas 7-8) and the shared fixes it needed (reactions 10 / 20, player hurt 6, $82:DFF8,
+# the charger's dust x, $09 and its bomb, the enemy score, the off-screen blocker, the grab's bar)
+# objects: stage 3 (712-719, 719r the chain's whole $0C fight) and the fixes' areas (724-744)
+objects/s2p_712 81824b
+objects/s2p_714 81824b
+objects/s2p_716 81824b
+objects/s2p_718 81824b
+objects/s2p_719 81824b
+objects/s2p_719r 81824b
+objects/s2p_724 81824b
+objects/s2p_726 81824b
+objects/s2p_732 81824b
+objects/s2p_742 81824b
+objects/s2p_744 81824b
+players/s2p_712 82a2b2
+players/s2p_716 82a2b2
+players/s2p_718 82a2b2
+players/s2p_719 82a2b2
+players/s2p_719r 82a2b2
+players/s2p_726 82a2b2
+players/s2p_736 82a2b2
+players/s2p_744 82a2b2
+player_hit/s2p_718 829bd7
+player_hit/s2p_719 829bd7
+player_hit/s2p_719r 829bd7
+enemy_hit/s2p_712 81896d
+enemy_hit/s2p_719 81896d
+enemy_hit/s2p_744 81896d
+# camera programs: 52 (710r), 2 (713, 714), 30 (714, 715r), 4 (717, 718r), 32 (719, 719r)
+camera/s2p_710 80d938
+camera/s2p_710r 80d938
+camera/s2p_713 80d938
+camera/s2p_714 80d938
+camera/s2p_715r 80d938
+camera/s2p_717 80d938
+camera/s2p_718r 80d938
+camera/s2p_719 80d938
+camera/s2p_719r 80d938
+level/s2p_710r 82967d
+level/s2p_715r 82967d
+level/s2p_717r 82967d
+level/s2p_718r 82967d
+level/s2p_719r 82967d
+level/s2p_732r 82967d
+removal/s2p_714r 80f309

@@ -1,0 +1,24 @@
+# FF2 at difficulty 0, 2 and 3 (the arcade's DIP difficulty): the chain's segment 1 (areas 2-4) with
+# $2000 / $ADD0 / $ADD1 held (record_parts.sh tools/capture/options_wrap.lua 1 109005 3000 4 d<n>
+# level objects, POKE_OPT=<n> POKE_LEVEL=1): the spawn masks, enemy levels and ramps of those games.
+# The level parts a and b leave out: 2 / 1 graphics-set keys there differ from a dump taken before
+# the area's sets change, at difficulty 1 as well (s2p_701d1a)
+stage6/objects/s2p_701d0a 81824b
+stage6/objects/s2p_701d0b 81824b
+stage6/objects/s2p_701d0c 81824b
+stage6/objects/s2p_701d0d 81824b
+stage6/objects/s2p_701d2a 81824b
+stage6/objects/s2p_701d2b 81824b
+stage6/objects/s2p_701d2c 81824b
+stage6/objects/s2p_701d2d 81824b
+stage6/objects/s2p_701d3a 81824b
+stage6/objects/s2p_701d3b 81824b
+stage6/objects/s2p_701d3c 81824b
+stage6/objects/s2p_701d3d 81824b
+stage6/level/s2p_701d0c 82967d
+stage6/level/s2p_701d0d 82967d
+stage6/level/s2p_701d2c 82967d
+stage6/level/s2p_701d2d 82967d
+stage6/level/s2p_701d3b 82967d
+stage6/level/s2p_701d3c 82967d
+stage6/level/s2p_701d3d 82967d

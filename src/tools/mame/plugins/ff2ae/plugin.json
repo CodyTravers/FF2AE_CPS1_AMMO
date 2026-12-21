@@ -1,0 +1,10 @@
+{
+  "plugin": {
+	"name": "ff2ae",
+	"description": "Final Fight 2 Arcade Edition on MAME's megaman: player 3, factory DIP switches, test switch toggle",
+	"version": "1.0",
+	"author": "AMMO",
+	"type": "plugin",
+	"start": "true"
+  }
+}

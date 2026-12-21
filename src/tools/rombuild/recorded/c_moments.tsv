@@ -1,0 +1,18 @@
+# Group C (stage cards, stage clears, the ending's text layer): the moments the converters draw, as
+# recorded run measurements (areas, and the text page FF2's code was showing; no ROM bytes, no pixels).
+# tools/convert/c_cards_rom.py reads it; tools/rombuild/c_check_cards.py checks it against the recordings.
+# screen	field	values (tab-separated)
+#
+# The ending's text layer: captures/stages_2p/seg50/dumps/a33_play_f306565 (scene $21, $ADC6 = 33), its
+# page of text ($80:C573: $83:E672, $80:C58D: at BG3 word $4CCE) typed to its end; bank $7F was the last
+# play area's (22: $ADC6 of a22_win0_0_f305796) when $80:C26F's $80:A674 sent it to VRAM word $2000.
+ending	prev_area	22
+ending	scene_area	33
+ending	page	E672	4CCE
+# The bonus stages' messages: drawn over captures/stages_2p/seg10/dumps/a06_play_f146076 (area 6, a bonus
+# stage: the HUD palettes and $82:C2F5's bonus palette).
+car	area	6
+# Area 22's clear text ($82:C718): captures/stages_2p/seg50/dumps/a22_start_f305634 (area 22).
+rescue	area	22
+# The GO sign's characters: captures/stage1_full/f06984 (stage 1 play, area 0).
+go	area	0
