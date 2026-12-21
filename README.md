@@ -218,6 +218,57 @@ Everything is written to `out/`:
 On every target the game starts as a 2-player cabinet. For 3 players, set DIP switch C5 On ("Players: 3" in HBMAME's
 and MiSTer's DIP menus), or under MAME start it with the environment variable `FF2AE_PLAYERS=3`.
 
+## DIP switches
+
+Every switch Off is the factory setting. These are the game's own names: HBMAME and MiSTer's DIP menu show them,
+and so does the test menu's "6 DIP SWITCH" screen. On a real board or a Darksoft Multi, set them on the B-board's
+switch banks A, B and C.
+
+| Switches | Setting | Choices (* = factory) |
+| --- | --- | --- |
+| A1-3 | Coin A (slots 1 and 3) | 1 coin 1 credit*, as Final Fight's sheet |
+| A4-6 | Coin B (slot 2) | 1 coin 1 credit*, as Final Fight's sheet |
+| A7 | 2 credits to start, 1 to continue | Off*, On |
+| A8 | Infinite time | Off*, On |
+| B1-3 | Difficulty | Normal* (all Off) ... Medium (all On), 8 levels |
+| B4-5 | Difficulty 2 | Normal*, Easy, Hardest, Hard |
+| B6-7 | Extra life | 100k*, 200k, 100k and every 200k, none |
+| B8 | Players hit each other | Yes* (Off), No (On) |
+| C1-2 | Lives | 2*, 3, 4, 1 |
+| C3 | Free play | Off*, On |
+| C4 | Freeze | Off*, On |
+| C5 | Players | 2* (Off), 3 (On) |
+| C6 | Demo sounds | On* (Off), Off (On) |
+| C7 | Allow continue | Yes* (Off), No (On) |
+| C8 | Game mode | Game* (Off), Test (On) |
+
+**MAME** runs the game as Mega Man, so its DIP menu shows Mega Man's names for the same switches. The `ff2ae` plugin
+makes every switch read Off (the factory settings above) unless a setting in MAME's DIP menu is changed from Mega
+Man's default; the switches of a changed setting then reach the game as the menu sets them. The test menu's DIP
+SWITCH screen shows what the game makes of them.
+
+| Mega Man's name in MAME | Switches | This game's use |
+| --- | --- | --- |
+| Coinage | A1-5 | Coin A, part of Coin B |
+| Coin slots | A6-7 | part of Coin B, 2 credits to start |
+| Unknown | A8 | Infinite time |
+| Difficulty | B1-2 | part of Difficulty |
+| Time | B3-4 | part of Difficulty, Difficulty 2 |
+| Voice | B7 | part of Extra life |
+| Unknown | B8 | Players hit each other |
+| Flip Screen, Demo Sounds | C1, C2 | Lives |
+| Allow Continue | C3 | Free play |
+| Unknown | C7 | Allow continue |
+| Game Mode | C8 | Test mode |
+
+Switches B5, B6, C4, C5 and C6 have no setting in Mega Man's sheet. For 3 players under MAME, start it with the
+environment variable `FF2AE_PLAYERS=3`. HBMAME shows this game's own sheet and is easier for DIP changes.
+
+**Test menu** (Mega Man's layout): press the test switch (F2 in MAME and HBMAME) during the attract, or set C8 On at
+power-on. Under MAME with the plugin, and in HBMAME, F2 is a toggle like a cabinet's switch: press it again to turn
+it off. 1P up/down chooses, 1P button 1 selects. Screens: 1 INPUT, 2 OUTPUT, 3 SOUND & VOICE, 4 COLOR BAR,
+5 DOT CROSS HATCH, 6 DIP SWITCH, 7 MEMORY CHECK, 8 EXIT.
+
 ## MAME and the PLD files
 
 MAME's `megaman` set includes ten PLD files from the original board. MAME will not start the set without them
