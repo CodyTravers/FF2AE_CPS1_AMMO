@@ -24,23 +24,14 @@ own `megaman.zip`), on your own computer, at build time. The
 repository and its Docker image hold only the game's source code, the conversion tools and a standard Linux
 toolchain.
 
-## What's new in 1.1
-
-- Characters no longer slide 1 pixel against the floor while the screen scrolls. Sprite positions now round the same
-  way as the background's scroll, so a standing character stays put on the ground.
-- Characters no longer jump 1 pixel when they turn around. Left-facing sprites now line up with the stretched Super NES
-  picture as closely as right-facing ones.
-- Gameplay is unchanged. Only the three program ROM files differ from 1.0; the graphics and sound ROMs are the same. To
-  update, build again with the 1.1 image (`expected_hashes.txt` lists the 1.1 files).
-
 ## Quick start: make the ROMs from the release
 
 You need an Intel or AMD PC with Windows 10/11 or Linux, Docker (on Windows: [Docker Desktop](https://www.docker.com/products/docker-desktop/), started), and your own **Final Fight 2 (USA)** Super NES ROM.
 
 1. Make a folder named `ff2ae`, and inside it a folder named `in`. Put your ROM in `in` and name it `ff2.sfc`.
    For MAME, also put your own `megaman.zip` in `in` (see "MAME and the PLD files").
-2. Download [`ff2ae-builder.tar.gz`](https://github.com/CodyTravers/FF2AE_CPS1_AMMO/releases/download/v1.1/ff2ae-builder.tar.gz)
-   from the [v1.1 release](https://github.com/CodyTravers/FF2AE_CPS1_AMMO/releases/tag/v1.1) into the `ff2ae` folder.
+2. Download [`ff2ae-builder.tar.gz`](https://github.com/CodyTravers/FF2AE_CPS1_AMMO/releases/download/v1.0/ff2ae-builder.tar.gz)
+   from the [v1.0 release](https://github.com/CodyTravers/FF2AE_CPS1_AMMO/releases/tag/v1.0) into the `ff2ae` folder.
 3. Open a terminal in the `ff2ae` folder (Windows: PowerShell) and load the builder. You only do this once:
 
    ```
@@ -167,7 +158,7 @@ docker build -t ff2ae-builder .
 
 **Or load the image file (a convenience download).** Download `ff2ae-builder.tar.gz` from this repository's Releases
 page, <https://github.com/CodyTravers/FF2AE_CPS1_AMMO/releases>, into the working folder. Its SHA-256 is
-`f684d4b6131af02d32cbaabfbc1cdbe1dcb9bde5e55f7fb37cba0393d209f4cf` (1.1). Then:
+`c9dad28a71f9daf7b3e2f4dc0d3100b70ddb3ab115cdaa594a809cc13fdf1bfd`. Then:
 
 - Windows (PowerShell, in the working folder): `docker load -i ff2ae-builder.tar.gz`
 - Linux, Docker: `docker load -i ff2ae-builder.tar.gz`

@@ -13,17 +13,6 @@ The game shows this text at power-on:
     This is a free fan game.
     AMMO does not hold any copyright over the assets and the Final Fight trademark, as these are all properties of CAPCOM.
 
-WHAT'S NEW IN 1.1
------------------
-
-- Characters no longer slide 1 pixel against the floor while the screen scrolls. Sprite
-  positions now round the same way as the background's scroll, so a standing character
-  stays put on the ground.
-- Characters no longer jump 1 pixel when they turn around. Left-facing sprites now line
-  up with the stretched Super NES picture as closely as right-facing ones.
-- Gameplay is unchanged. Only the three program ROM files differ from 1.0; the graphics
-  and sound ROMs are the same.
-
 ABOUT THIS PORT
 ---------------
 
@@ -197,27 +186,6 @@ MiSTer: pads as mapped in MiSTer ("Define joystick buttons"): Attack, Jump, Star
 is the third pad. The OSD (F12 or the pad's menu button) has the DIP switches. The core also
 takes MAME-style keys on a keyboard (P1 arrows, Ctrl, Alt; 1 / 5 start / coin).
 
-CONTINUES AND THE THREE ENDINGS
--------------------------------
-Continuing: when the last player still in play loses their last life, to the enemies or to the
-clock, the CONTINUE countdown starts at once (10 down to 0). Press Start, or button 1 or 2, with a
-credit in the machine (or with free play on) to continue, then choose a fighter in the PLAYER
-SELECT countdown. Every player who continues drops back in where the players fell, with the
-enemies, the clock and the screen as they were (after a time-out the clock starts again at 99). A
-player who runs out of lives while the others are still playing can continue from their own panel
-and drop straight back in. DIP switch C7 turns continues off; with A7 On a start costs 2 credits
-and a continue 1.
-
-The endings: on the Super NES the ending depends on the difficulty mode. In this arcade edition it
-depends on how many continues were used in the whole game, all players added together:
-
-  none          the full ending: Maki's letter, Guy on the ship and THANK YOU FOR PLAYING
-  one           the middle ending
-  two or more   the short ending
-
-With one or more continues, the last screen reads TRY WITH FEWER CONTINUES! in place of the
-Super NES's CHALLENGE THE OTHER MODE!.
-
 DIP SWITCHES
 ------------
 Every switch Off is the factory setting. The game's own sheet (HBMAME and MiSTer show these
@@ -265,6 +233,9 @@ KNOWN ISSUES
   Mega Man ROMs; these are this game's. Expected; press a key or OK to go on.
 - The HUD sometimes takes two frames to update (a split frame).
 - A wall or object that breaks can show its broken tiles 1 to 3 frames late.
+- Retu and Rolento: some animation frames are missing while they are thrown, suplexed or
+  piledriven (other bosses may be affected too).
+- A small glitch between the continue screen and a player dropping back in.
 - The two G's in "HAGGAR" above the life bar do not match.
 - HBMAME draws the darkest colour shade as black (HBMAME's own palette code for every CPS-1 game).
 - macOS: not tested by us; the binaries are not signed (see "macOS" above). Intel Macs need

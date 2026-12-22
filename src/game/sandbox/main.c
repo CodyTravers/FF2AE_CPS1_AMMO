@@ -169,11 +169,6 @@ static volatile unsigned long reg_dirty;
 #define VIEW_W 256                    /* FF2 world units on screen: x * 3 / 2 = pixels (arcade aspect) */
 #define OBJ_X0 64
 #define OBJ_Y0 16
-/* An object's screen x from d = its FF2 x - cam_x: its world x widened 3/2 rounding up, less the widened camera
- * rounding down (the scroll's (cam * 3) >> 1), = (3 d + 1 + (cam & 1)) >> 1. With the scroll's own rounding a
- * standing object keeps its place on the background while the camera moves; rounding up puts a frame widened
- * from its origin (columns 2, 1, 2, 1 ...) closest to the widened picture facing either way. */
-#define WIDEN_X(d) ((short)((((long)(short)(d)) * 3 + 1 + (cam_x & 1)) >> 1))
 #define SPR_DY 2                       /* sprites: screen y = y - height - cam_y + 2 */
 #define OBJ_FRONT 4                    /* sprite list entries kept first (the HUD portraits) */
 #define OBJ_PIECES (255 - OBJ_FRONT)   /* game pieces a list holds (256 entries with the end mark) */
@@ -1158,7 +1153,7 @@ static unsigned char held_at[P3_SLOT + 1];     /* build_objects: the slots held 
             else shake_ = (short)(O->facing ? -(short)sv_ : (short)sv_);                     \
         }                                                                                    \
         if (af_ & 2) {                                        /* the overlay, in front */    \
-            short x_ = WIDEN_X(O->ox - cam_x);                                               \
+            short x_ = (short)((((long)(short)(O->ox - cam_x)) * 3) >> 1);                   \
             dp->key = ((unsigned long)(unsigned short)((O->ov_pal << 8) | O->ov_entry_bank) << 16) | O->ov_entry; \
             dp->facing = O->facing;                                                          \
             dp->x0 = (short)(x_ + (dp->facing ? OBJ_X0 - 16 : OBJ_X0));                      \
@@ -1173,7 +1168,7 @@ static unsigned char held_at[P3_SLOT + 1];     /* build_objects: the slots held 
         }                                                                                    \
         if (af_ & 1) {                                                                       \
             uint8_t pal_ = drawn_pal(I, &O->an, O->f2d, &O->f5b);                            \
-            short x_ = WIDEN_X(O->x + shake_ - cam_x);                                       \
+            short x_ = (short)((((long)(short)(O->x + shake_ - cam_x)) * 3) >> 1);           \
             dp->key = ((unsigned long)(unsigned short)((O->f2c << 8) | O->an.frame_bank) << 16) | O->an.frame; \
             dp->facing = O->facing;                                                          \
             dp->x0 = (short)(x_ + (dp->facing ? OBJ_X0 - 16 : OBJ_X0));                      \
@@ -1229,14 +1224,14 @@ static void endfig_take(Drawn *q)
 }
 #endif
 /* the ending's sprites unwidened as its pictures and text (FF2's x 0 at screen x 64): each part's x
- * taken back from the widened WIDEN_X (floor (2 w / 3) inverts it for either camera parity); y without SPR_DY: FF2's
+ * taken back from the widened (x * 3) >> 1 (floor (2 w + 1) / 3 inverts it); y without SPR_DY: FF2's
  * line, as the ending's text and pictures (FF2's closing-words screen: with SPR_DY the figures sat 2 lines
  * below FF2's, the text on its lines) */
 static void ending_flat(Drawn *q, const Drawn *e)
 {
     for (; q < e; q++) {
         short f = q->facing ? 16 : 0;
-        long n = 2L * (q->x0 - OBJ_X0 + f);
+        long n = 2L * (q->x0 - OBJ_X0 + f) + 1;
         short x = (short)(n >= 0 ? n / 3 : -((-n + 2) / 3));
         q->x0 = (short)(x + 64 + OBJ_X0 - f);
         q->y0 = (short)(q->y0 - SPR_DY);
@@ -1307,7 +1302,6 @@ typedef struct {
     unsigned short count, hair, attr, hattr;   /* 96-102 */
     short x0, y0;                      /* 104, 106 */
     unsigned short facing;             /* 108 */
-    long xr;                           /* 110: 1 + (cam_x & 1), WIDEN_X's rounding */
 } BoCtx;
 __attribute__((used, externally_visible)) BoCtx bo_ctx = { .pal_used = &pal_used, .seen = seen_anim, .held_at = held_at, .enemies = enemies, .never_linked = never_linked,
                  .memo = memo, .hair_pal = hair_pal, .sprite_front = &sprite_front };
@@ -1317,8 +1311,7 @@ _Static_assert(__builtin_offsetof(BoCtx, dp) == 0 && __builtin_offsetof(BoCtx, s
                __builtin_offsetof(BoCtx, held_at) == 36 && __builtin_offsetof(BoCtx, enemies) == 40 &&
                __builtin_offsetof(BoCtx, never_linked) == 44 && __builtin_offsetof(BoCtx, cam_x) == 48 &&
                __builtin_offsetof(BoCtx, cam_y) == 50 && __builtin_offsetof(BoCtx, flags) == 52 &&
-               __builtin_offsetof(BoCtx, thugs) == 54 && __builtin_offsetof(BoCtx, boss_hp) == 56 &&
-               __builtin_offsetof(BoCtx, xr) == 110, "bo_enemies' BoCtx offsets");
+               __builtin_offsetof(BoCtx, thugs) == 54 && __builtin_offsetof(BoCtx, boss_hp) == 56, "bo_enemies' BoCtx offsets");
 _Static_assert(__builtin_offsetof(Enemy, base) == 0 && __builtin_offsetof(Enemy, flags) == 2 && __builtin_offsetof(Enemy, desc) == 4 &&
                __builtin_offsetof(Enemy, type) == 6 && __builtin_offsetof(Enemy, facing) == 13 && __builtin_offsetof(Enemy, x) == 16 &&
                __builtin_offsetof(Enemy, y) == 20 && __builtin_offsetof(Enemy, height) == 24 && __builtin_offsetof(Enemy, draw) == 38 &&
@@ -1429,7 +1422,6 @@ __asm__(
 "\tmove.l %d0,%d6\n"
 "\tadd.l %d0,%d0\n"
 "\tadd.l %d6,%d0\n"
-"\tadd.l bo_ctx+110,%d0\n"                /* WIDEN_X */
 "\tasr.l #1,%d0\n"
 "\tadd.w #64,%d0\n"
 "\ttst.b %d1\n"
@@ -1827,7 +1819,6 @@ static unsigned short build_objects(void)
 #ifndef BO_C
     bo_ctx.dp = dp; bo_ctx.sk_end = sk + m; bo_ctx.d = d; bo_ctx.sk = sk; bo_ctx.nparts = nparts; bo_ctx.hold_depth = hold_depth;
     bo_ctx.pal_map = cur_pal_map; bo_ctx.cam_x = cam_x; bo_ctx.cam_y = cam_y; bo_ctx.overlays = overlays;
-    bo_ctx.xr = 1 + (cam_x & 1);
     bo_ctx.flags = (unsigned short)((held ? 2 : 0) | (later || wall_seen ? 4 : 0)); bo_ctx.thugs = 0; bo_ctx.boss_hp = 0xFFFF;
     bo_enemies();
     dp = bo_ctx.dp; m = (short)(bo_ctx.sk_end - sk); overlays = bo_ctx.overlays; boss = (short)(bo_ctx.flags & 1);
